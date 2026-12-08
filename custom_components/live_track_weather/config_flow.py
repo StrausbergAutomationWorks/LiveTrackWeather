@@ -1,17 +1,17 @@
 """Config flow: nothing to ask. One entry covers the whole US.
 
-The map shows every US alert and the card decides what is on screen. The options are the poll interval;
-optionally, the user's own KNMI key for radar over the Netherlands (Weather SSOT item 278), checked with
-KNMI once when entered (left empty, the map uses RainViewer there); the places watched for alerts
-(Weather SSOT item 334): home by default, people, device trackers and zones as the user adds them, and
-the CAP severity from which an alert turns a place's entity on; airport stations only for the measured
-weather (item 350); and, for fire and smoke at the places (item 351), the user's own FIRMS and AirNow keys
-(each checked once when entered; left empty, that part is off), the fire distance and the smoke AQI; and the
-regions the map's fire detections and air-quality sites cover (D19), none by default; and the user's own
-GeoNames username (item 352 step 4b), checked once when entered, for METAR weather where NWS has no station and
-the sea's name on "Depth at ..."; left empty, GeoNames is not asked; and the user's own MET Norway Frost client ID
-(item 311), checked once when entered, for the Svalbard and Jan Mayen station markers and measured weather at places
-in Norway and Svalbard; left empty, Frost is not asked.
+The map shows every US alert and the card decides what is on screen. The options open as a menu of pages
+(Weather SSOT 9.7): each page shows and saves only its own fields, so the others are never
+resubmitted, and a new source is a new page in const.OPTION_PAGES. The pages: the poll interval; the places
+watched for alerts (Weather SSOT item 334): home by default, people, device trackers and zones as the user adds
+them, the CAP severity from which an alert turns a place's entity on, and airport stations only for the measured
+weather (item 350); fire and smoke at the places (item 351): the user's own FIRMS and AirNow keys, the fire
+distance and the smoke AQI; the map's layers: the regions the fire detections and air-quality sites cover (D19,
+none by default) and the smallest earthquake on the point layer (item 352); and one page for each of the user's
+own accounts: the KNMI key for radar over the Netherlands (item 278; left empty, RainViewer there), the GeoNames
+username (item 352 step 4b; METAR weather where NWS has no station, the sea's name on "Depth at ...") and the
+MET Norway Frost client ID (item 311; Svalbard and Jan Mayen station markers, measured weather in Norway and
+Svalbard). Each key or account is checked once with its own service when it is new; left empty, that part is off.
 """
 
 from __future__ import annotations
@@ -21,7 +21,7 @@ from typing import Any
 import voluptuous as vol
 
 from homeassistant.config_entries import ConfigEntry, ConfigFlow, ConfigFlowResult, OptionsFlow
-from homeassistant.core import callback
+from homeassistant.core import HomeAssistant, callback
 from homeassistant.helpers.selector import (BooleanSelector, EntitySelector, EntitySelectorConfig,
                                             NumberSelector, NumberSelectorConfig, NumberSelectorMode,
                                             SelectSelector, SelectSelectorConfig, SelectSelectorMode,
@@ -49,12 +49,34 @@ from .const import (
     MAP_REGIONS,
     MAX_SCAN_INTERVAL,
     MIN_SCAN_INTERVAL,
+    OPTION_PAGES,
     WATCH_DOMAINS,
 )
 from .hazards import FIRE_KM_DEFAULT, SMOKE_AQI_DEFAULT
 from .places import DEFAULT_THRESHOLD, THRESHOLDS
 
 _KEYS = (CONF_KNMI_KEY, CONF_FIRMS_KEY, CONF_AIRNOW_KEY, CONF_GEONAMES_USER, CONF_FROST_ID)
+_SECRET = TextSelector(TextSelectorConfig(type=TextSelectorType.PASSWORD))
+
+
+async def _check_key(hass: HomeAssistant, key: str, value: str) -> str | None:
+    """One request to the key's own service; an error code, or None when it works."""
+    if key == CONF_KNMI_KEY:
+        from .knmi_relay import async_check_key
+        return await async_check_key(hass, value)
+    if key == CONF_FIRMS_KEY:
+        from .hazard_keys import async_check_firms
+        return await async_check_firms(hass, value)
+    if key == CONF_AIRNOW_KEY:
+        from .hazard_keys import async_check_airnow
+        return await async_check_airnow(hass, value)
+    if key == CONF_GEONAMES_USER:
+        from .hazard_keys import async_check_geonames
+        return await async_check_geonames(hass, value)
+    if key == CONF_FROST_ID:
+        from .frost_coordinator import async_check_id
+        return await async_check_id(hass, value)
+    return None
 
 
 class LiveTrackWeatherFlow(ConfigFlow, domain=DOMAIN):
@@ -74,81 +96,123 @@ class LiveTrackWeatherFlow(ConfigFlow, domain=DOMAIN):
 
 
 class LiveTrackWeatherOptions(OptionsFlow):
+    """A menu of pages; each page saves only its own fields onto the options as they are."""
+
     async def async_step_init(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
-        errors: dict[str, str] = {}
+        return self.async_show_menu(step_id="init", menu_options=list(OPTION_PAGES))
+
+    # ------------------------------------------------------------------ the pages (one per OPTION_PAGES key)
+
+    async def async_step_polling(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
+        return await self._page("polling", user_input)
+
+    async def async_step_places(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
+        return await self._page("places", user_input)
+
+    async def async_step_fire_smoke(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
+        return await self._page("fire_smoke", user_input)
+
+    async def async_step_map_layers(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
+        return await self._page("map_layers", user_input)
+
+    async def async_step_knmi(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
+        return await self._page("knmi", user_input)
+
+    async def async_step_geonames(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
+        return await self._page("geonames", user_input)
+
+    async def async_step_frost(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
+        return await self._page("frost", user_input)
+
+    # ------------------------------------------------------------------ shared
+
+    @staticmethod
+    def _field(key: str, current: dict[str, Any]) -> tuple[Any, Any]:
+        """(voluptuous marker, selector) for one option, its default the value saved now."""
+        if key == CONF_SCAN_INTERVAL:
+            return (vol.Required(key, default=current.get(key, DEFAULT_SCAN_INTERVAL)),
+                    vol.All(vol.Coerce(int), vol.Range(min=MIN_SCAN_INTERVAL, max=MAX_SCAN_INTERVAL)))
+        if key == CONF_WATCH_HOME:
+            return vol.Required(key, default=current.get(key, DEFAULT_WATCH_HOME)), BooleanSelector()
+        if key == CONF_WATCH_ENTITIES:
+            return (vol.Optional(key, default=current.get(key, [])),
+                    EntitySelector(EntitySelectorConfig(domain=list(WATCH_DOMAINS), multiple=True)))
+        if key == CONF_ALERT_THRESHOLD:
+            return (vol.Required(key, default=current.get(key, DEFAULT_THRESHOLD)),
+                    SelectSelector(SelectSelectorConfig(options=list(THRESHOLDS), mode=SelectSelectorMode.DROPDOWN,
+                                                        translation_key=CONF_ALERT_THRESHOLD)))
+        if key == CONF_OBSERVE_AIRPORTS_ONLY:
+            return vol.Required(key, default=current.get(key, DEFAULT_OBSERVE_AIRPORTS_ONLY)), BooleanSelector()
+        if key == CONF_FIRE_KM:
+            return (vol.Required(key, default=current.get(key, FIRE_KM_DEFAULT)),
+                    NumberSelector(NumberSelectorConfig(min=5, max=150, step=1, unit_of_measurement="km",
+                                                        mode=NumberSelectorMode.BOX)))
+        if key == CONF_SMOKE_AQI:
+            return (vol.Required(key, default=current.get(key, SMOKE_AQI_DEFAULT)),
+                    NumberSelector(NumberSelectorConfig(min=25, max=300, step=1, mode=NumberSelectorMode.BOX)))
+        if key == CONF_MAP_REGIONS:
+            return (vol.Optional(key, default=current.get(key, [])),
+                    SelectSelector(SelectSelectorConfig(options=list(MAP_REGIONS), multiple=True,
+                                                        mode=SelectSelectorMode.LIST,
+                                                        translation_key=CONF_MAP_REGIONS)))
+        if key == CONF_QUAKE_MIN_MAG:
+            return vol.Optional(key), NumberSelector(NumberSelectorConfig(min=0, max=9, step=0.1,
+                                                                          mode=NumberSelectorMode.BOX))
+        if key == CONF_GEONAMES_USER:
+            return vol.Optional(key), TextSelector(TextSelectorConfig(type=TextSelectorType.TEXT))
+        if key in _KEYS:
+            return vol.Optional(key), _SECRET
+        raise KeyError(key)
+
+    @staticmethod
+    def _value(key: str, user_input: dict[str, Any]) -> Any:
+        """One submitted field as it is stored (the same conversions the single form made)."""
+        if key == CONF_WATCH_HOME:
+            return bool(user_input.get(key, DEFAULT_WATCH_HOME))
+        if key == CONF_OBSERVE_AIRPORTS_ONLY:
+            return bool(user_input.get(key, DEFAULT_OBSERVE_AIRPORTS_ONLY))
+        if key == CONF_WATCH_ENTITIES:
+            return list(user_input.get(key) or [])
+        if key == CONF_ALERT_THRESHOLD:
+            return user_input.get(key, DEFAULT_THRESHOLD)
+        if key == CONF_FIRE_KM:
+            return int(user_input.get(key, FIRE_KM_DEFAULT))
+        if key == CONF_SMOKE_AQI:
+            return int(user_input.get(key, SMOKE_AQI_DEFAULT))
+        if key == CONF_MAP_REGIONS:
+            return [r for r in MAP_REGIONS if r in (user_input.get(key) or [])]
+        return user_input[key]
+
+    async def _page(self, page: str, user_input: dict[str, Any] | None) -> ConfigFlowResult:
+        fields = OPTION_PAGES[page]
         current = dict(self.config_entry.options)
+        errors: dict[str, str] = {}
         if user_input is not None:
-            keys = {k: (user_input.get(k) or "").strip() for k in _KEYS}
-            # Each key is checked only when it is new; one request to its own service.
-            if keys[CONF_KNMI_KEY] and keys[CONF_KNMI_KEY] != (current.get(CONF_KNMI_KEY) or ""):
-                from .knmi_relay import async_check_key
-                if err := await async_check_key(self.hass, keys[CONF_KNMI_KEY]):
-                    errors[CONF_KNMI_KEY] = err
-            if keys[CONF_FIRMS_KEY] and keys[CONF_FIRMS_KEY] != (current.get(CONF_FIRMS_KEY) or ""):
-                from .hazard_keys import async_check_firms
-                if err := await async_check_firms(self.hass, keys[CONF_FIRMS_KEY]):
-                    errors[CONF_FIRMS_KEY] = err
-            if keys[CONF_AIRNOW_KEY] and keys[CONF_AIRNOW_KEY] != (current.get(CONF_AIRNOW_KEY) or ""):
-                from .hazard_keys import async_check_airnow
-                if err := await async_check_airnow(self.hass, keys[CONF_AIRNOW_KEY]):
-                    errors[CONF_AIRNOW_KEY] = err
-            if keys[CONF_GEONAMES_USER] and keys[CONF_GEONAMES_USER] != (current.get(CONF_GEONAMES_USER) or ""):
-                from .hazard_keys import async_check_geonames
-                if err := await async_check_geonames(self.hass, keys[CONF_GEONAMES_USER]):
-                    errors[CONF_GEONAMES_USER] = err
-            if keys[CONF_FROST_ID] and keys[CONF_FROST_ID] != (current.get(CONF_FROST_ID) or ""):
-                from .frost_coordinator import async_check_id
-                if err := await async_check_id(self.hass, keys[CONF_FROST_ID]):
-                    errors[CONF_FROST_ID] = err
+            data = dict(current)          # every other page's options stay exactly as they are
+            for key in fields:
+                if key in _KEYS:
+                    value = (user_input.get(key) or "").strip()
+                    if not value:
+                        data.pop(key, None)                    # left empty: that part is off
+                    elif value != (current.get(key) or ""):    # checked only when new
+                        if err := await _check_key(self.hass, key, value):
+                            errors[key] = err
+                        else:
+                            data[key] = value
+                elif key == CONF_QUAKE_MIN_MAG:
+                    # item 352: empty means every quake of the day on the map's point layer
+                    if isinstance(user_input.get(key), (int, float)):
+                        data[key] = float(user_input[key])
+                    else:
+                        data.pop(key, None)
+                else:
+                    data[key] = self._value(key, user_input)
             if not errors:
-                data = {
-                    CONF_SCAN_INTERVAL: user_input[CONF_SCAN_INTERVAL],
-                    CONF_WATCH_HOME: bool(user_input.get(CONF_WATCH_HOME, DEFAULT_WATCH_HOME)),
-                    CONF_WATCH_ENTITIES: list(user_input.get(CONF_WATCH_ENTITIES) or []),
-                    CONF_ALERT_THRESHOLD: user_input.get(CONF_ALERT_THRESHOLD, DEFAULT_THRESHOLD),
-                    CONF_OBSERVE_AIRPORTS_ONLY: bool(user_input.get(CONF_OBSERVE_AIRPORTS_ONLY,
-                                                                    DEFAULT_OBSERVE_AIRPORTS_ONLY)),
-                    CONF_FIRE_KM: int(user_input.get(CONF_FIRE_KM, FIRE_KM_DEFAULT)),
-                    CONF_SMOKE_AQI: int(user_input.get(CONF_SMOKE_AQI, SMOKE_AQI_DEFAULT)),
-                    CONF_MAP_REGIONS: [r for r in MAP_REGIONS if r in (user_input.get(CONF_MAP_REGIONS) or [])],
-                }
-                for k, v in keys.items():
-                    if v:
-                        data[k] = v
-                # item 352: empty means every quake of the day on the map's point layer
-                if isinstance(user_input.get(CONF_QUAKE_MIN_MAG), (int, float)):
-                    data[CONF_QUAKE_MIN_MAG] = float(user_input[CONF_QUAKE_MIN_MAG])
                 return self.async_create_entry(data=data)
-        schema = vol.Schema({
-            vol.Required(CONF_SCAN_INTERVAL, default=current.get(CONF_SCAN_INTERVAL, DEFAULT_SCAN_INTERVAL)): vol.All(
-                vol.Coerce(int), vol.Range(min=MIN_SCAN_INTERVAL, max=MAX_SCAN_INTERVAL)),
-            vol.Required(CONF_WATCH_HOME, default=current.get(CONF_WATCH_HOME, DEFAULT_WATCH_HOME)): BooleanSelector(),
-            vol.Optional(CONF_WATCH_ENTITIES, default=current.get(CONF_WATCH_ENTITIES, [])): EntitySelector(
-                EntitySelectorConfig(domain=list(WATCH_DOMAINS), multiple=True)),
-            vol.Required(CONF_ALERT_THRESHOLD, default=current.get(CONF_ALERT_THRESHOLD, DEFAULT_THRESHOLD)):
-                SelectSelector(SelectSelectorConfig(options=list(THRESHOLDS), mode=SelectSelectorMode.DROPDOWN,
-                                                    translation_key=CONF_ALERT_THRESHOLD)),
-            vol.Required(CONF_OBSERVE_AIRPORTS_ONLY, default=current.get(CONF_OBSERVE_AIRPORTS_ONLY,
-                                                                         DEFAULT_OBSERVE_AIRPORTS_ONLY)):
-                BooleanSelector(),
-            vol.Optional(CONF_FIRMS_KEY): TextSelector(TextSelectorConfig(type=TextSelectorType.PASSWORD)),
-            vol.Required(CONF_FIRE_KM, default=current.get(CONF_FIRE_KM, FIRE_KM_DEFAULT)): NumberSelector(
-                NumberSelectorConfig(min=5, max=150, step=1, unit_of_measurement="km", mode=NumberSelectorMode.BOX)),
-            vol.Optional(CONF_AIRNOW_KEY): TextSelector(TextSelectorConfig(type=TextSelectorType.PASSWORD)),
-            vol.Required(CONF_SMOKE_AQI, default=current.get(CONF_SMOKE_AQI, SMOKE_AQI_DEFAULT)): NumberSelector(
-                NumberSelectorConfig(min=25, max=300, step=1, mode=NumberSelectorMode.BOX)),
-            vol.Optional(CONF_MAP_REGIONS, default=current.get(CONF_MAP_REGIONS, [])): SelectSelector(
-                SelectSelectorConfig(options=list(MAP_REGIONS), multiple=True, mode=SelectSelectorMode.LIST,
-                                     translation_key=CONF_MAP_REGIONS)),
-            vol.Optional(CONF_QUAKE_MIN_MAG): NumberSelector(
-                NumberSelectorConfig(min=0, max=9, step=0.1, mode=NumberSelectorMode.BOX)),
-            vol.Optional(CONF_KNMI_KEY): TextSelector(TextSelectorConfig(type=TextSelectorType.PASSWORD)),
-            vol.Optional(CONF_GEONAMES_USER): TextSelector(TextSelectorConfig(type=TextSelectorType.TEXT)),
-            vol.Optional(CONF_FROST_ID): TextSelector(TextSelectorConfig(type=TextSelectorType.PASSWORD)),
-        })
+        schema = vol.Schema(dict(self._field(key, current) for key in fields))
         source = user_input if user_input is not None else current
-        suggested = {k: source.get(k, "") for k in _KEYS}
-        if isinstance(source.get(CONF_QUAKE_MIN_MAG), (int, float)):
+        suggested = {k: source.get(k, "") for k in fields if k in _KEYS}
+        if CONF_QUAKE_MIN_MAG in fields and isinstance(source.get(CONF_QUAKE_MIN_MAG), (int, float)):
             suggested[CONF_QUAKE_MIN_MAG] = source[CONF_QUAKE_MIN_MAG]
-        return self.async_show_form(step_id="init", errors=errors,
+        return self.async_show_form(step_id=page, errors=errors,
                                     data_schema=self.add_suggested_values_to_schema(schema, suggested))

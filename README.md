@@ -23,7 +23,7 @@ the most detail ([where it works](#where-it-works)).
 > services and hazards. Is yours missing? [Suggest it](#help-it-grow), or add
 > it yourself: we will help you do it.
 
-**Status: 0.1.5, released.** In the Marketplace's catalog ([install it
+**Status: 0.1.6, released.** In the Marketplace's catalog ([install it
 below](#install-it-step-by-step)).
 
 Original work by StrausbergAutomationWorks. Not affiliated with, or endorsed
@@ -244,6 +244,8 @@ Open **Settings → Devices & services → Live Track Weather → Configure**
 | **KNMI API key** | sharper radar over the Netherlands | empty |
 | **GeoNames username** | weather outside the US, sea names | empty |
 | **MET Norway Frost client ID** | Svalbard and Jan Mayen stations; measured weather in Norway | empty |
+
+The options are on separate pages, in the order of the table: **Polling**, **Places watched for alerts**, **Fire and smoke**, **Map layers: fire regions and earthquakes**, **Netherlands radar (KNMI key)**, **GeoNames username** and **Norway and Svalbard (MET Norway Frost client ID)**. Each page saves only its own options.
 
 Each key is checked once when you enter it, and you are told if it does not
 work. Leave a field empty to switch that part off.

@@ -26,7 +26,7 @@ les États-Unis, la Norvège et le Svalbard sont couverts avec le plus de détai
 > [Proposez-le](#aidez-le-à-grandir), ou ajoutez-le vous-même : nous vous
 > aiderons à le faire.
 
-**État : 0.1.5, publié.** Dans le catalogue du Marketplace ([l'installer
+**État : 0.1.6, publié.** Dans le catalogue du Marketplace ([l'installer
 ci-dessous](#installation-pas-à-pas)).
 
 Œuvre originale de StrausbergAutomationWorks. Sans lien avec, ni approbation
@@ -254,6 +254,8 @@ Configurer** (la roue dentée). Chaque option, en termes simples :
 | **Clé API KNMI** | un radar plus net sur les Pays-Bas | vide |
 | **Nom d'utilisateur GeoNames** | météo hors des États-Unis, noms des mers | vide |
 | **Identifiant client MET Norway Frost** | stations du Svalbard et de Jan Mayen ; météo mesurée en Norvège | vide |
+
+Les options sont réparties sur des pages, dans l'ordre du tableau : **Interrogations**, **Lieux surveillés pour les alertes**, **Feux et fumée**, **Couches de la carte : régions de feux et séismes**, **Radar sur les Pays-Bas (clé KNMI)**, **Nom d'utilisateur GeoNames** et **Norvège et Svalbard (identifiant client MET Norway Frost)**. Chaque page n'enregistre que ses propres options.
 
 Chaque clé est vérifiée une fois à la saisie, et vous êtes prévenu si elle ne
 fonctionne pas. Laissez un champ vide pour désactiver cette partie.

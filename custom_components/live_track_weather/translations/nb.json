@@ -15,36 +15,91 @@
     "step": {
       "init": {
         "title": "Alternativer for Live Track Weather",
+        "description": "Velg en side. Hver side lagrer bare sine egne innstillinger; de andre forblir som de er.",
+        "menu_options": {
+          "polling": "Henting",
+          "places": "Steder som overvåkes for farevarsler",
+          "fire_smoke": "Brann og røyk",
+          "map_layers": "Kartlag: brannregioner og jordskjelv",
+          "knmi": "Radar over Nederland (KNMI-nøkkel)",
+          "geonames": "GeoNames-brukernavn",
+          "frost": "Norge og Svalbard (MET Norway Frost klient-ID)"
+        }
+      },
+      "polling": {
+        "title": "Henting",
         "data": {
-          "scan_interval": "Sekunder mellom hentinger (60 til 900)",
-          "knmi_wms_key": "KNMI API-nøkkel for radar over Nederland (valgfritt)",
+          "scan_interval": "Sekunder mellom hentinger (60 til 900)"
+        },
+        "data_description": {
+          "scan_interval": "Hver henting laster ned omtrent 100 KB. Standarden, 180 sekunder, er omtrent 50 MB i døgnet."
+        }
+      },
+      "places": {
+        "title": "Steder som overvåkes for farevarsler",
+        "data": {
           "watch_home": "Overvåk hjemmet",
           "watch_entities": "Overvåk også disse personene, enhetssporerne eller sonene",
           "alert_threshold": "Varsler som slår på et sted",
-          "observe_airports_only": "Målt vind og temperatur bare fra flyplassstasjoner",
-          "firms_map_key": "NASA FIRMS MAP_KEY for branner nær stedene dine (valgfritt)",
-          "fire_distance_km": "En brann teller innenfor",
-          "airnow_api_key": "AirNow API-nøkkel for røyk ved stedene dine (valgfritt)",
-          "smoke_aqi": "Røyk teller fra PM2.5-AQI",
-          "fire_map_regions": "Branndeteksjoner og luftkvalitetsstasjoner på kartet",
-          "quake_min_magnitude": "Minste jordskjelv på kartets punktlag (valgfritt)",
-          "geonames_username": "GeoNames-brukernavn for vær utenfor USA og havnavn (valgfritt)",
-          "frost_client_id": "MET Norway Frost klient-ID for stasjoner på Svalbard og vær i Norge (valgfritt)"
+          "observe_airports_only": "Målt vind og temperatur bare fra flyplassstasjoner"
         },
         "data_description": {
-          "scan_interval": "Hver henting laster ned omtrent 100 KB. Standarden, 180 sekunder, er omtrent 50 MB i døgnet.",
-          "knmi_wms_key": "Din egen gratis nøkkel fra KNMIs Data Platform, for WMS-API-et (en nøkkel for Open Data-API-et virker ikke). Med den viser kartet KNMIs radar over Nederland; uten den RainViewers. Home Assistant sender KNMI høyst omtrent 24 forespørsler i timen med den, av de 1000 KNMI tillater. La feltet stå tomt for å slutte å bruke KNMI.",
           "watch_home": "\"Alert at Home\" er på mens Home Assistants hjemmeposisjon ligger innenfor et varsel; \"Forecast at Home\" er værvarselet for den; \"Wind at Home\", \"Wind gust at Home\", \"Wind direction at Home\" og \"Temperature at Home\" er det siste fra nærmeste stasjon i National Weather Service; \"Elevation at Home\" er terrenghøyden der, og \"Depth at Home\" vanndybden når stedet ligger på vann. Slå av for å fjerne alle.",
           "watch_entities": "Hver får sin egen \"Alert at ...\"-sensor, \"Forecast at ...\"-værenhet og sensorer for målt vind og temperatur, som følger den når den flytter seg. En sporer må ha koordinater; en som bare sier at den er hjemme, teller som hjemmet. Posisjonen sendes til National Weather Service (avrundet til omtrent 11 m) for å finne sonene og værvarselet, og utenfor USA eller på vann til MET Norway for værvarselet.",
           "alert_threshold": "Alle varsler ved et sted listes uansett i attributtene. Dette bestemmer hvilke av dem som slår det på, etter alvorlighetsgraden NWS og MET Norway gir hvert varsel.",
-          "observe_airports_only": "Vind- og temperatursensorene bruker nærmeste stasjon i alle nettverk National Weather Service lister: flyplasser, skogbrannvær- og statlige veistasjoner og frivillige stasjoner, som ofte ligger nærmere en campingplass. Slå på for å bruke bare flyplassstasjoner. Utenfor USA finnes ingen.",
+          "observe_airports_only": "Vind- og temperatursensorene bruker nærmeste stasjon i alle nettverk National Weather Service lister: flyplasser, skogbrannvær- og statlige veistasjoner og frivillige stasjoner, som ofte ligger nærmere en campingplass. Slå på for å bruke bare flyplassstasjoner. Utenfor USA finnes ingen."
+        }
+      },
+      "fire_smoke": {
+        "title": "Brann og røyk",
+        "data": {
+          "firms_map_key": "NASA FIRMS MAP_KEY for branner nær stedene dine (valgfritt)",
+          "fire_distance_km": "En brann teller innenfor",
+          "airnow_api_key": "AirNow API-nøkkel for røyk ved stedene dine (valgfritt)",
+          "smoke_aqi": "Røyk teller fra PM2.5-AQI"
+        },
+        "data_description": {
           "firms_map_key": "Din egen gratis nøkkel fra NASA FIRMS (firms.modaps.eosdis.nasa.gov/api/map_key). Med den slår \"Alert at ...\" seg på ved en satellittdeteksjon av brann nær stedet; fabrikker, raffinerier, fakler og andre faste varmekilder NASA har klassifisert, er utelatt. Hvert steds område sendes til NASA med nøkkelen din hvert 15. minutt. La feltet stå tomt for å stoppe.",
           "fire_distance_km": "Langt nok unna til å rekke å pakke og flytte seg. Deteksjoner når Home Assistant 2 til 4 timer etter at satellitten har passert, og en rask skogbrann går 10 km/t eller mer; standarden er 50 km.",
           "airnow_api_key": "Din egen gratis nøkkel fra AirNow (docs.airnowapi.org). Med den slår \"Alert at ...\" seg på når nærmeste svevestøvmåler (PM2.5) innenfor 50 miles når AQI-verdien nedenfor; bare steder i USA. Hvert steds posisjon sendes til AirNow hvert 30. minutt. La feltet stå tomt for å stoppe.",
-          "smoke_aqi": "Rett før pusten blir et problem: AQI 101 er usunt for personer med astma eller lungesykdom, så standarden er 90.",
-          "fire_map_regions": "Tegner hver satellittdeteksjon av brann det siste døgnet i regionene du velger (NASA FIRMS, VIIRS; krever FIRMS-nøkkelen over, og faste varmekilder er utelatt), og hver svevestøvmåler (PM2.5), farget etter AQI (AirNow; krever AirNow-nøkkelen; bare USA og Canada). Hver er ett lag som kartets lagvelger kan skjule. Hele verden er omtrent 5 MB fra NASA i timen; velges ingen, tegnes ingen av dem.",
-          "quake_min_magnitude": "Alle jordskjelv USGS lister for det siste døgnet, tegnes: M4,5 og over, og alle skjelv folk har meldt at de kjente, som markører du kan klikke på; resten som små prikker på ett lag som kartets lagvelger kan skjule. Angi en styrke for å utelate prikkene under den (markørene blir). Tomt: alle skjelv. Omtrent 240 i døgnet i hele verden, de fleste i California, Nevada og Alaska.",
-          "geonames_username": "Din egen gratis GeoNames-konto (geonames.org/login; når den er bekreftet, slå på de gratis webtjenestene på kontosiden). Med den kommer \"Wind at ...\" og \"Temperature at ...\", der National Weather Service ikke har noen stasjon, fra nærmeste flyplass' METAR-melding via GeoNames, og \"Depth at ...\" navngir havet; utenfor USA, Canada og Norge skiller den også vann fra land for \"Depth at ...\". Hvert steds posisjon sendes til GeoNames (avrundet til omtrent 11 m) med brukernavnet ditt, for været hvert 5. minutt eller sjeldnere med mange steder (innenfor halvparten av GeoNames' 10 000 gratis poeng i døgnet), og én gang per høydekontroll på vann. La feltet stå tomt for å slutte å bruke GeoNames.",
+          "smoke_aqi": "Rett før pusten blir et problem: AQI 101 er usunt for personer med astma eller lungesykdom, så standarden er 90."
+        }
+      },
+      "map_layers": {
+        "title": "Kartlag: brannregioner og jordskjelv",
+        "data": {
+          "fire_map_regions": "Branndeteksjoner og luftkvalitetsstasjoner på kartet",
+          "quake_min_magnitude": "Minste jordskjelv på kartets punktlag (valgfritt)"
+        },
+        "data_description": {
+          "fire_map_regions": "Tegner hver satellittdeteksjon av brann det siste døgnet i regionene du velger (NASA FIRMS, VIIRS; krever FIRMS-nøkkelen på siden Brann og røyk, og faste varmekilder er utelatt), og hver svevestøvmåler (PM2.5), farget etter AQI (AirNow; krever AirNow-nøkkelen; bare USA og Canada). Hver er ett lag som kartets lagvelger kan skjule. Hele verden er omtrent 5 MB fra NASA i timen; velges ingen, tegnes ingen av dem.",
+          "quake_min_magnitude": "Alle jordskjelv USGS lister for det siste døgnet, tegnes: M4,5 og over, og alle skjelv folk har meldt at de kjente, som markører du kan klikke på; resten som små prikker på ett lag som kartets lagvelger kan skjule. Angi en styrke for å utelate prikkene under den (markørene blir). Tomt: alle skjelv. Omtrent 240 i døgnet i hele verden, de fleste i California, Nevada og Alaska."
+        }
+      },
+      "knmi": {
+        "title": "Radar over Nederland (KNMI-nøkkel)",
+        "data": {
+          "knmi_wms_key": "KNMI API-nøkkel for radar over Nederland (valgfritt)"
+        },
+        "data_description": {
+          "knmi_wms_key": "Din egen gratis nøkkel fra KNMIs Data Platform, for WMS-API-et (en nøkkel for Open Data-API-et virker ikke). Med den viser kartet KNMIs radar over Nederland; uten den RainViewers. Home Assistant sender KNMI høyst omtrent 24 forespørsler i timen med den, av de 1000 KNMI tillater. La feltet stå tomt for å slutte å bruke KNMI."
+        }
+      },
+      "geonames": {
+        "title": "GeoNames-brukernavn",
+        "data": {
+          "geonames_username": "GeoNames-brukernavn for vær utenfor USA og havnavn (valgfritt)"
+        },
+        "data_description": {
+          "geonames_username": "Din egen gratis GeoNames-konto (geonames.org/login; når den er bekreftet, slå på de gratis webtjenestene på kontosiden). Med den kommer \"Wind at ...\" og \"Temperature at ...\", der National Weather Service ikke har noen stasjon, fra nærmeste flyplass' METAR-melding via GeoNames, og \"Depth at ...\" navngir havet; utenfor USA, Canada og Norge skiller den også vann fra land for \"Depth at ...\". Hvert steds posisjon sendes til GeoNames (avrundet til omtrent 11 m) med brukernavnet ditt, for været hvert 5. minutt eller sjeldnere med mange steder (innenfor halvparten av GeoNames' 10 000 gratis poeng i døgnet), og én gang per høydekontroll på vann. La feltet stå tomt for å slutte å bruke GeoNames."
+        }
+      },
+      "frost": {
+        "title": "Norge og Svalbard (MET Norway Frost klient-ID)",
+        "data": {
+          "frost_client_id": "MET Norway Frost klient-ID for stasjoner på Svalbard og vær i Norge (valgfritt)"
+        },
+        "data_description": {
           "frost_client_id": "Din egen gratis klient-ID fra MET Norways Frost (frost.met.no/auth/requestCredentials.html; bare klient-ID-en trengs). Med den viser kartet en blågrønn prikk for hver værstasjon på Svalbard og Jan Mayen som melder temperatur og vind, merket med temperaturen og med de siste målingene når du klikker; og i Norge og på Svalbard kommer \"Wind at ...\" og \"Temperature at ...\" fra de nærmeste Frost-stasjonene, foran GeoNames. Hvert slikt steds posisjon sendes til Frost (avrundet til omtrent 11 m) for å finne de nærmeste stasjonene, én gang og etter hver flytting på mer enn 1 km; målingene deres hentes hvert 10. minutt, og kartets hvert 10. minutt. La feltet stå tomt for å slutte å bruke Frost."
         }
       }

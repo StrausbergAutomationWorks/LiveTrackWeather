@@ -15,36 +15,91 @@
     "step": {
       "init": {
         "title": "Live Track Weather options",
+        "description": "Choose a page. Each page saves only its own settings; the others stay as they are.",
+        "menu_options": {
+          "polling": "Polling",
+          "places": "Places watched for alerts",
+          "fire_smoke": "Fire and smoke",
+          "map_layers": "Map layers: fire regions and earthquakes",
+          "knmi": "Netherlands radar (KNMI key)",
+          "geonames": "GeoNames username",
+          "frost": "Norway and Svalbard (MET Norway Frost client ID)"
+        }
+      },
+      "polling": {
+        "title": "Polling",
         "data": {
-          "scan_interval": "Seconds between polls (60 to 900)",
-          "knmi_wms_key": "KNMI API key for radar over the Netherlands (optional)",
+          "scan_interval": "Seconds between polls (60 to 900)"
+        },
+        "data_description": {
+          "scan_interval": "Each poll downloads about 100 KB. The default, 180 seconds, is about 50 MB a day."
+        }
+      },
+      "places": {
+        "title": "Places watched for alerts",
+        "data": {
           "watch_home": "Watch home",
           "watch_entities": "Also watch these people, device trackers or zones",
           "alert_threshold": "Alerts that turn a place on",
-          "observe_airports_only": "Measured wind and temperature from airport stations only",
-          "firms_map_key": "NASA FIRMS MAP_KEY for fires near your places (optional)",
-          "fire_distance_km": "A fire counts within",
-          "airnow_api_key": "AirNow API key for smoke at your places (optional)",
-          "smoke_aqi": "Smoke counts from PM2.5 AQI",
-          "fire_map_regions": "Fire detections and air-quality sites on the map",
-          "quake_min_magnitude": "Smallest earthquake on the map's point layer (optional)",
-          "geonames_username": "GeoNames username for weather outside the US and sea names (optional)",
-          "frost_client_id": "MET Norway Frost client ID for Svalbard stations and weather in Norway (optional)"
+          "observe_airports_only": "Measured wind and temperature from airport stations only"
         },
         "data_description": {
-          "scan_interval": "Each poll downloads about 100 KB. The default, 180 seconds, is about 50 MB a day.",
-          "knmi_wms_key": "Your own free key from KNMI's Data Platform, for its WMS API (an Open Data API key does not work). With it, the map shows KNMI's radar over the Netherlands; without it, RainViewer's. Home Assistant asks KNMI for at most about 24 requests an hour with it, of the 1,000 KNMI allows. Leave empty to stop using KNMI.",
           "watch_home": "\"Alert at Home\" is on while Home Assistant's home location is inside an alert; \"Forecast at Home\" is its forecast; \"Wind at Home\", \"Wind gust at Home\", \"Wind direction at Home\" and \"Temperature at Home\" are the latest from the nearest National Weather Service station; \"Elevation at Home\" is the ground elevation there, and \"Depth at Home\" the water's depth when it is on water. Switch off to drop them all.",
           "watch_entities": "Each gets its own \"Alert at ...\" sensor, \"Forecast at ...\" weather entity and measured wind and temperature sensors, which follow it as it moves. A tracker needs coordinates; one that only says it is home counts as home. Its location is sent to the National Weather Service (rounded to about 11 m) to learn its zones and forecast, and outside the US or on water to MET Norway for its forecast.",
           "alert_threshold": "Every alert at a place is listed in its attributes either way. This sets which of them turn it on, by the severity NWS and MET Norway give each alert.",
-          "observe_airports_only": "The wind and temperature sensors use the nearest station of any network the National Weather Service lists: airports, fire-weather and state road stations, and volunteer stations, which are often closer to a campground. Switch on to use airport stations only. Outside the US there are none.",
+          "observe_airports_only": "The wind and temperature sensors use the nearest station of any network the National Weather Service lists: airports, fire-weather and state road stations, and volunteer stations, which are often closer to a campground. Switch on to use airport stations only. Outside the US there are none."
+        }
+      },
+      "fire_smoke": {
+        "title": "Fire and smoke",
+        "data": {
+          "firms_map_key": "NASA FIRMS MAP_KEY for fires near your places (optional)",
+          "fire_distance_km": "A fire counts within",
+          "airnow_api_key": "AirNow API key for smoke at your places (optional)",
+          "smoke_aqi": "Smoke counts from PM2.5 AQI"
+        },
+        "data_description": {
           "firms_map_key": "Your own free key from NASA FIRMS (firms.modaps.eosdis.nasa.gov/api/map_key). With it, \"Alert at ...\" turns on for a satellite fire detection near the place; mills, refineries, flares and other standing heat sources NASA has classified are left out. Each place's area is sent to NASA with your key every 15 minutes. Leave empty to stop.",
           "fire_distance_km": "Far enough to pack up and move. Detections reach Home Assistant 2 to 4 hours after the satellite passes, and a fast wildfire runs 10 km/h or more; the default is 50 km.",
           "airnow_api_key": "Your own free key from AirNow (docs.airnowapi.org). With it, \"Alert at ...\" turns on when the closest fine-particle (PM2.5) monitor within 50 miles reaches the AQI below; US places only. Each place's location is sent to AirNow every 30 minutes. Leave empty to stop.",
-          "smoke_aqi": "Just before breathing becomes a problem: AQI 101 is unhealthy for people with asthma or lung disease, so the default is 90.",
-          "fire_map_regions": "Draws every satellite fire detection of the last 24 hours in the regions you choose (NASA FIRMS, VIIRS; needs the FIRMS key above, and standing heat sources are left out), and every fine-particle (PM2.5) monitor, coloured by its AQI (AirNow; needs the AirNow key; the US and Canada only). Each is one layer the map's layer control can hide. The world is about 5 MB from NASA every hour; none chosen, neither is drawn.",
-          "quake_min_magnitude": "Every earthquake USGS lists for the last 24 hours is drawn: M4.5 and up, and any quake people reported feeling, as markers you can click; the rest as small dots on one layer the map's layer control can hide. Set a magnitude to leave out the dots below it (the markers stay). Empty: every quake. About 240 a day worldwide, most in California, Nevada and Alaska.",
-          "geonames_username": "Your own free GeoNames account (geonames.org/login; after confirming it, enable the free web services on its account page). With it, where the National Weather Service has no station, \"Wind at ...\" and \"Temperature at ...\" come from the nearest airport's METAR report through GeoNames, and \"Depth at ...\" names the sea; outside the US, Canada and Norway it also tells water from land for \"Depth at ...\". Each place's location is sent to GeoNames (rounded to about 11 m) with your username, for the weather every 5 minutes or less often with many places (within half GeoNames' 10,000 free credits a day), and once per elevation check on water. Leave empty to stop using GeoNames.",
+          "smoke_aqi": "Just before breathing becomes a problem: AQI 101 is unhealthy for people with asthma or lung disease, so the default is 90."
+        }
+      },
+      "map_layers": {
+        "title": "Map layers: fire regions and earthquakes",
+        "data": {
+          "fire_map_regions": "Fire detections and air-quality sites on the map",
+          "quake_min_magnitude": "Smallest earthquake on the map's point layer (optional)"
+        },
+        "data_description": {
+          "fire_map_regions": "Draws every satellite fire detection of the last 24 hours in the regions you choose (NASA FIRMS, VIIRS; needs the FIRMS key on the Fire and smoke page, and standing heat sources are left out), and every fine-particle (PM2.5) monitor, coloured by its AQI (AirNow; needs the AirNow key; the US and Canada only). Each is one layer the map's layer control can hide. The world is about 5 MB from NASA every hour; none chosen, neither is drawn.",
+          "quake_min_magnitude": "Every earthquake USGS lists for the last 24 hours is drawn: M4.5 and up, and any quake people reported feeling, as markers you can click; the rest as small dots on one layer the map's layer control can hide. Set a magnitude to leave out the dots below it (the markers stay). Empty: every quake. About 240 a day worldwide, most in California, Nevada and Alaska."
+        }
+      },
+      "knmi": {
+        "title": "Netherlands radar (KNMI key)",
+        "data": {
+          "knmi_wms_key": "KNMI API key for radar over the Netherlands (optional)"
+        },
+        "data_description": {
+          "knmi_wms_key": "Your own free key from KNMI's Data Platform, for its WMS API (an Open Data API key does not work). With it, the map shows KNMI's radar over the Netherlands; without it, RainViewer's. Home Assistant asks KNMI for at most about 24 requests an hour with it, of the 1,000 KNMI allows. Leave empty to stop using KNMI."
+        }
+      },
+      "geonames": {
+        "title": "GeoNames username",
+        "data": {
+          "geonames_username": "GeoNames username for weather outside the US and sea names (optional)"
+        },
+        "data_description": {
+          "geonames_username": "Your own free GeoNames account (geonames.org/login; after confirming it, enable the free web services on its account page). With it, where the National Weather Service has no station, \"Wind at ...\" and \"Temperature at ...\" come from the nearest airport's METAR report through GeoNames, and \"Depth at ...\" names the sea; outside the US, Canada and Norway it also tells water from land for \"Depth at ...\". Each place's location is sent to GeoNames (rounded to about 11 m) with your username, for the weather every 5 minutes or less often with many places (within half GeoNames' 10,000 free credits a day), and once per elevation check on water. Leave empty to stop using GeoNames."
+        }
+      },
+      "frost": {
+        "title": "Norway and Svalbard (MET Norway Frost client ID)",
+        "data": {
+          "frost_client_id": "MET Norway Frost client ID for Svalbard stations and weather in Norway (optional)"
+        },
+        "data_description": {
           "frost_client_id": "Your own free client ID from MET Norway's Frost (frost.met.no/auth/requestCredentials.html; only the client ID is needed). With it, the map shows a teal dot for each weather station in Svalbard and Jan Mayen that reports temperature and wind, labelled with the temperature and showing the latest readings when clicked; and in Norway and Svalbard \"Wind at ...\" and \"Temperature at ...\" come from the nearest Frost stations, ahead of GeoNames. Each such place's location is sent to Frost (rounded to about 11 m) to find its nearest stations, once and after each move of more than 1 km; their readings are asked every 10 minutes, and the map's every 10 minutes. Leave empty to stop using Frost."
         }
       }

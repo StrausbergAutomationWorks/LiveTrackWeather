@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 DOMAIN = "live_track_weather"
-VERSION = "0.1.5"
+VERSION = "0.1.6"
 
 USER_AGENT = (
     f"LiveTrackWeather/{VERSION} "
@@ -213,3 +213,17 @@ KNMI_RELAY_ID = "knmi"
 KNMI_TILE_PATH = f"/api/{DOMAIN}/radar/knmi"
 # CC BY 4.0 (the dataset's page, read 2026-10-28). Cut and resized here, so "modified".
 KNMI_ATTRIBUTION = "Radar: KNMI, CC BY 4.0, modified"
+
+
+# The options' pages (config_flow.py): page -> its fields, in the order shown. Each page saves only its own fields, so
+# a new source is a new page here, with its step in config_flow.py and its texts under options.step.<page> in
+# strings.json and every translation (Weather SSOT 9.7).
+OPTION_PAGES: dict[str, tuple[str, ...]] = {
+    "polling": (CONF_SCAN_INTERVAL,),
+    "places": (CONF_WATCH_HOME, CONF_WATCH_ENTITIES, CONF_ALERT_THRESHOLD, CONF_OBSERVE_AIRPORTS_ONLY),
+    "fire_smoke": (CONF_FIRMS_KEY, CONF_FIRE_KM, CONF_AIRNOW_KEY, CONF_SMOKE_AQI),
+    "map_layers": (CONF_MAP_REGIONS, CONF_QUAKE_MIN_MAG),
+    "knmi": (CONF_KNMI_KEY,),
+    "geonames": (CONF_GEONAMES_USER,),
+    "frost": (CONF_FROST_ID,),
+}

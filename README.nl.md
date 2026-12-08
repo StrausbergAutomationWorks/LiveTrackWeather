@@ -24,7 +24,7 @@ wereld; de VS, Noorwegen en Spitsbergen zijn het meest gedetailleerd gedekt
 > gevaren toe. Ontbreekt de jouwe? [Stel het voor](#help-het-groeien), of voeg
 > het zelf toe: we helpen je daarbij.
 
-**Status: 0.1.5, uitgebracht.** In de catalogus van de Marketplace ([installeer
+**Status: 0.1.6, uitgebracht.** In de catalogus van de Marketplace ([installeer
 het hieronder](#installeren-stap-voor-stap)).
 
 Eigen werk van StrausbergAutomationWorks. Niet verbonden met, of
@@ -252,6 +252,8 @@ Configureer** (het tandwiel). Elke optie in gewone woorden:
 | **KNMI-API-sleutel** | scherpere radar boven Nederland | leeg |
 | **GeoNames-gebruikersnaam** | weer buiten de VS, namen van zeeën | leeg |
 | **MET Norway Frost-client-ID** | stations op Spitsbergen en Jan Mayen; gemeten weer in Noorwegen | leeg |
+
+De opties staan op aparte pagina's, in de volgorde van de tabel: **Opvragen**, **Plaatsen bewaakt op waarschuwingen**, **Brand en rook**, **Kaartlagen: brandregio's en aardbevingen**, **Radar boven Nederland (KNMI-sleutel)**, **GeoNames-gebruikersnaam** en **Noorwegen en Spitsbergen (MET Norway Frost-client-ID)**. Elke pagina bewaart alleen haar eigen opties.
 
 Elke sleutel wordt één keer gecontroleerd als je hem invult, en je hoort het
 als hij niet werkt. Laat een veld leeg om dat deel uit te zetten.

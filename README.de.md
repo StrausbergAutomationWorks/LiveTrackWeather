@@ -24,7 +24,7 @@ am ausführlichsten sind die USA, Norwegen und Svalbard abgedeckt
 > Gefahren hinzu. Fehlt Ihres? [Schlagen Sie es vor](#helfen-sie-mit-es-zu-erweitern),
 > oder fügen Sie es selbst hinzu: Wir helfen Ihnen dabei.
 
-**Status: 0.1.5, veröffentlicht.** Im Katalog des Marketplace ([Installation
+**Status: 0.1.6, veröffentlicht.** Im Katalog des Marketplace ([Installation
 unten](#installation-schritt-für-schritt)).
 
 Eigenes Werk von StrausbergAutomationWorks. Nicht verbunden mit oder
@@ -256,6 +256,8 @@ Konfigurieren** (das Zahnrad). Jede Option in einfachen Worten:
 | **KNMI-API-Schlüssel** | schärferes Radar über den Niederlanden | leer |
 | **GeoNames-Benutzername** | Wetter außerhalb der USA, Meeresnamen | leer |
 | **MET Norway Frost Client-ID** | Stationen auf Svalbard und Jan Mayen; gemessenes Wetter in Norwegen | leer |
+
+Die Optionen liegen auf einzelnen Seiten, in der Reihenfolge der Tabelle: **Abfragen**, **Für Warnungen überwachte Orte**, **Brände und Rauch**, **Kartenebenen: Brandregionen und Erdbeben**, **Radar über den Niederlanden (KNMI-Schlüssel)**, **GeoNames-Benutzername** und **Norwegen und Svalbard (MET Norway Frost Client-ID)**. Jede Seite speichert nur ihre eigenen Optionen.
 
 Jeder Schlüssel wird einmal bei der Eingabe geprüft, und Sie erfahren, wenn
 er nicht funktioniert. Lassen Sie ein Feld leer, um diesen Teil abzuschalten.

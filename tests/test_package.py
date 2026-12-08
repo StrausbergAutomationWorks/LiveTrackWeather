@@ -54,3 +54,46 @@ class TestPackage(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+class TestOptionPages(unittest.TestCase):
+    """The options' menu (Weather SSOT 9.7): const.OPTION_PAGES, config_flow.py's steps and every language's texts agree."""
+
+    def setUp(self):
+        from _load import load
+        self.pages = load("const").OPTION_PAGES
+        self.files = [COMP / "strings.json"] + sorted((COMP / "translations").glob("*.json"))
+
+    def test_config_flow_has_a_step_per_page(self):
+        src = (COMP / "config_flow.py").read_text(encoding="utf-8")
+        steps = re.findall(r"async def async_step_(\w+)\(", src)
+        self.assertEqual(steps, ["user", "init"] + list(self.pages))
+        for page in self.pages:
+            self.assertIn(f'return await self._page("{page}", user_input)', src)
+
+    def test_every_field_on_exactly_one_page(self):
+        fields = [f for v in self.pages.values() for f in v]
+        self.assertEqual(len(fields), len(set(fields)))
+
+    def test_every_language_names_every_page_and_field(self):
+        for f in self.files:
+            steps = json.loads(f.read_text(encoding="utf-8"))["options"]["step"]
+            self.assertEqual(list(steps), ["init"] + list(self.pages), f.name)
+            self.assertEqual(list(steps["init"]["menu_options"]), list(self.pages), f.name)
+            self.assertTrue(steps["init"]["description"].strip(), f.name)
+            for page, fields in self.pages.items():
+                self.assertTrue(steps["init"]["menu_options"][page].strip(), (f.name, page))
+                self.assertEqual(steps[page]["title"], steps["init"]["menu_options"][page], (f.name, page))
+                self.assertEqual(set(steps[page]["data"]), set(fields), (f.name, page))
+                self.assertTrue(set(steps[page].get("data_description", {})) <= set(fields), (f.name, page))
+
+    def test_translations_have_the_options_keys_of_strings(self):
+        def paths(o, pre=""):
+            out = set()
+            if isinstance(o, dict):
+                for k, v in o.items():
+                    out |= {pre + "/" + k} | paths(v, pre + "/" + k)
+            return out
+        ref = paths(json.loads((COMP / "strings.json").read_text(encoding="utf-8"))["options"])
+        for f in self.files[1:]:
+            self.assertEqual(paths(json.loads(f.read_text(encoding="utf-8"))["options"]), ref, f.name)
+

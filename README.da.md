@@ -23,7 +23,7 @@ detaljeret ([hvor den virker](#hvor-den-virker)).
 > [Foreslå det](#hjælp-den-med-at-vokse), eller tilføj det selv: vi hjælper
 > dig med det.
 
-**Status: 0.1.5, udgivet.** I Marketplaces katalog ([installer den
+**Status: 0.1.6, udgivet.** I Marketplaces katalog ([installer den
 nedenfor](#installation-trin-for-trin)).
 
 Eget værk af StrausbergAutomationWorks. Ikke tilknyttet eller godkendt af
@@ -247,6 +247,8 @@ Konfigurér** (tandhjulet). Hver indstilling med almindelige ord:
 | **KNMI API-nøgle** | skarpere radar over Nederlandene | tom |
 | **GeoNames-brugernavn** | vejr uden for USA, havnavne | tom |
 | **MET Norway Frost klient-ID** | stationer på Svalbard og Jan Mayen; målt vejr i Norge | tom |
+
+Indstillingerne ligger på hver sin side, i tabellens rækkefølge: **Hentning**, **Steder, der overvåges for varsler**, **Brand og røg**, **Kortlag: brandregioner og jordskælv**, **Radar over Nederlandene (KNMI-nøgle)**, **GeoNames-brugernavn** og **Norge og Svalbard (MET Norway Frost klient-ID)**. Hver side gemmer kun sine egne indstillinger.
 
 Hver nøgle kontrolleres én gang, når du skriver den, og du får besked, hvis
 den ikke virker. Lad et felt stå tomt for at slå den del fra.

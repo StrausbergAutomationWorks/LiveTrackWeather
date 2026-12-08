@@ -24,7 +24,7 @@ y Svalbard son los que tienen más detalle ([dónde funciona](#dónde-funciona))
 > meteorológicos y peligros. ¿Falta el tuyo? [Sugiérelo](#ayúdanos-a-hacerlo-crecer),
 > o añádelo tú mismo: te ayudaremos a hacerlo.
 
-**Estado: 0.1.5, publicado.** En el catálogo del Marketplace ([instálalo más
+**Estado: 0.1.6, publicado.** En el catálogo del Marketplace ([instálalo más
 abajo](#instalación-paso-a-paso)).
 
 Obra original de StrausbergAutomationWorks. Sin relación con, ni respaldo de,
@@ -251,6 +251,8 @@ Abre **Configuración → Dispositivos y servicios → Live Track Weather → Co
 | **Clave API de KNMI** | radar más nítido sobre los Países Bajos | vacía |
 | **Usuario de GeoNames** | tiempo fuera de EE. UU., nombres de mares | vacío |
 | **ID de cliente de MET Norway Frost** | estaciones de Svalbard y Jan Mayen; tiempo medido en Noruega | vacío |
+
+Las opciones están en páginas separadas, en el orden de la tabla: **Consultas**, **Lugares vigilados para avisos**, **Incendios y humo**, **Capas del mapa: regiones de incendios y terremotos**, **Radar sobre los Países Bajos (clave de KNMI)**, **Usuario de GeoNames** y **Noruega y Svalbard (ID de cliente de MET Norway Frost)**. Cada página guarda solo sus propias opciones.
 
 Cada clave se comprueba una vez al introducirla, y se te avisa si no funciona.
 Deja un campo vacío para desactivar esa parte.

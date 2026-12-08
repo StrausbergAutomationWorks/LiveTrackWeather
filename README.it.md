@@ -24,7 +24,7 @@ dettaglio ([dove funziona](#dove-funziona)).
 > meteo e pericoli. Manca il tuo? [Suggeriscilo](#aiutaci-a-farlo-crescere),
 > o aggiungilo tu: ti aiuteremo a farlo.
 
-**Stato: 0.1.5, pubblicato.** Nel catalogo del Marketplace ([installalo più
+**Stato: 0.1.6, pubblicato.** Nel catalogo del Marketplace ([installalo più
 sotto](#installazione-passo-dopo-passo)).
 
 Opera originale di StrausbergAutomationWorks. Non affiliato a, né approvato
@@ -250,6 +250,8 @@ Configura** (l'ingranaggio). Ogni opzione, in parole semplici:
 | **Chiave API KNMI** | radar più nitido sui Paesi Bassi | vuoto |
 | **Nome utente GeoNames** | meteo fuori dagli Stati Uniti, nomi dei mari | vuoto |
 | **ID client MET Norway Frost** | stazioni delle Svalbard e di Jan Mayen; meteo misurato in Norvegia | vuoto |
+
+Le opzioni sono su pagine separate, nell'ordine della tabella: **Interrogazioni**, **Luoghi sorvegliati per gli avvisi**, **Incendi e fumo**, **Strati della mappa: regioni degli incendi e terremoti**, **Radar sui Paesi Bassi (chiave KNMI)**, **Nome utente GeoNames** e **Norvegia e Svalbard (ID client MET Norway Frost)**. Ogni pagina salva solo le proprie opzioni.
 
 Ogni chiave viene controllata una volta quando la inserisci, e ti viene detto
 se non funziona. Lascia un campo vuoto per disattivare quella parte.

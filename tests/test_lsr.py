@@ -176,7 +176,7 @@ class TestWinterRules(unittest.TestCase):
     def test_kinds_whatever_the_case(self):
         cases = {"SNOW": "snow_new", "Heavy Snow": "snow_new", "snow squall": "snow_new", "Blizzard": "blizzard_new",
                  "SLEET": "sleet_new", "Heavy Sleet": "sleet_new", "Freezing Rain": "ice_new",
-                 "FREEZING DRIZZLE": "ice_new", "Snow/Ice Dmg": "damage_new", "Extreme Cold": "cold_new",
+                 "FREEZING DRIZZLE": "ice_new", "Snow/Ice Dmg": "damage_new", "Snow/Ice Damage": "damage_new", "Extreme Cold": "cold_new",
                  "WIND CHILL": "cold_new", "Extr Wind Chill": "cold_new", "Freeze": "cold_new",
                  "Avalanche": "avalanche_new", "Ice Jam": "ice_jam_new", "ICE JAM FLOODING": "ice_jam_new"}
         for d, style in cases.items():

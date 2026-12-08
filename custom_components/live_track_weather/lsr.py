@@ -17,7 +17,9 @@ whatever the case).
 
 WINTER (item 353; Lee 02:5x: its own checkbox; snow and ice, plus cold, avalanche and ice jam): the spellings MEASURED
 in IEM's archive of the same NWS products (bin\\ltw353_probe.py, five storm days 2021-2025) and, for Snow, in NWS's
-service; FREEZING DRIZZLE seen in neither (INFERRED); FREEZE put under cold here.
+service; FREEZING DRIZZLE seen in neither (INFERRED); FREEZE put under cold here. SNOW/ICE DAMAGE: the products'
+spelling since 2026-11-26 in IEM's archive (SNOW/ICE DMG before; both kept), MEASURED 2026-12-08; how NWS's service
+spells it was not seen (it title-cases, matched whatever the case).
 
 Drawn (chosen here, Lee may change): SPC's colours for the storm types (tornado red, wind blue, hail green), teal for
 flooding; NWS's hazard colours for snow, blizzard, ice and cold, every winter dot with a thin dark ring (Lee 03:14); a
@@ -104,7 +106,7 @@ WINTER = ReportSet(
     "winter_reports",
     {"SNOW": "snow", "HEAVY SNOW": "snow", "SNOW SQUALL": "snow", "BLIZZARD": "blizzard",
      "SLEET": "sleet", "HEAVY SLEET": "sleet", "FREEZING RAIN": "ice", "FREEZING DRIZZLE": "ice", "ICE STORM": "ice",
-     "SNOW/ICE DMG": "damage", "EXTREME COLD": "cold", "WIND CHILL": "cold", "EXTR WIND CHILL": "cold",
+     "SNOW/ICE DMG": "damage", "SNOW/ICE DAMAGE": "damage", "EXTREME COLD": "cold", "WIND CHILL": "cold", "EXTR WIND CHILL": "cold",
      "FREEZE": "cold", "AVALANCHE": "avalanche", "ICE JAM": "ice_jam", "ICE JAM FLOODING": "ice_jam"},
     {
         "snow": ("#7B68EE", "Snow report", 4, 6),

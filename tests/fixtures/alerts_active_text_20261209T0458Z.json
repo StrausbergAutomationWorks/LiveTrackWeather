@@ -1,0 +1,1984 @@
+{
+"updated":"2026-12-09T04:54:26+00:00",
+"features":[
+{
+"geometry":null,
+"properties":{
+"id":"urn:oid:2.49.0.1.840.0-KEEPALIVE-9664",
+"status":"Test",
+"messageType":"Alert",
+"event":"Test Message",
+"affectedZones":[
+"https://api.weather.gov/zones/county/MDC031"
+],
+"headline":null,
+"description":"Monitoring message only. Please disregard.",
+"instruction":"Monitoring message only. Please disregard.",
+"areaDesc":"Montgomery",
+"senderName":"NWS",
+"sent":"2026-12-09T04:53:32+00:00",
+"effective":"2026-12-09T04:53:32+00:00",
+"onset":null,
+"expires":"2026-12-09T05:03:32+00:00",
+"ends":null,
+"severity":"Unknown"
+}
+},
+{
+"geometry":{
+"type":"Polygon",
+"coordinates":[
+[
+[
+-110.89,
+45.19
+],
+[
+-110.96,
+45.17
+],
+[
+-110.93,
+45.2
+],
+[
+-110.94,
+45.22
+],
+[
+-110.9,
+45.24
+],
+[
+-110.9,
+45.3
+],
+[
+-110.92,
+45.31
+],
+[
+-110.76,
+45.39
+],
+[
+-110.77,
+45.44
+],
+[
+-110.73,
+45.5
+],
+[
+-110.76,
+45.51
+],
+[
+-110.73,
+45.52
+],
+[
+-110.78,
+45.57
+],
+[
+-110.72,
+45.55
+],
+[
+-110.68,
+45.59
+],
+[
+-110.49,
+45.58
+],
+[
+-110.61,
+45.34
+],
+[
+-110.68,
+45.34
+],
+[
+-110.89,
+45.19
+]
+]
+]
+},
+"properties":{
+"id":"urn:oid:2.49.0.1.840.0.c6a7b7865d1aaea3f6e4d5af544aa15310908322.001.1",
+"status":"Actual",
+"messageType":"Alert",
+"event":"Special Weather Statement",
+"affectedZones":[
+"https://api.weather.gov/zones/forecast/MTZ064"
+],
+"headline":"Special Weather Statement issued December 8 at 9:23PM MST by NWS Billings MT",
+"description":"Southerly wind gusts of 35 to 50 mph are occurring in the Paradise\nValley this evening. The strongest winds are occurring over northern\nportions of the Paradise Valley. These gusty winds may impact travel\nalong Highway 89 at times. Winds quickly strengthen around\nLivingston, Montana where a High Wind Warning is in effect.",
+"instruction":"Monitor the weather situation closely and be alert for threatening\nweather conditions.",
+"areaDesc":"Paradise Valley",
+"senderName":"NWS Billings MT",
+"sent":"2026-12-08T21:23:00-07:00",
+"effective":"2026-12-08T21:23:00-07:00",
+"onset":"2026-12-08T21:23:00-07:00",
+"expires":"2026-12-09T00:15:00-07:00",
+"ends":null,
+"severity":"Moderate"
+}
+},
+{
+"geometry":{
+"type":"Polygon",
+"coordinates":[
+[
+[
+-85.83,
+39.05
+],
+[
+-85.99,
+38.86
+],
+[
+-86.13,
+38.77
+],
+[
+-86.2,
+38.79
+],
+[
+-86.04,
+38.93
+],
+[
+-85.87,
+39.06
+],
+[
+-85.83,
+39.05
+]
+]
+]
+},
+"properties":{
+"id":"urn:oid:2.49.0.1.840.0.a0a58927ae66200293714a5530109c34704cf9ba.001.1",
+"status":"Actual",
+"messageType":"Update",
+"event":"Flood Warning",
+"affectedZones":[
+"https://api.weather.gov/zones/county/INC071",
+"https://api.weather.gov/zones/county/INC093",
+"https://api.weather.gov/zones/county/INC175"
+],
+"headline":"Flood Warning issued December 8 at 10:07PM EST until December 9 at 9:00PM EST by NWS Indianapolis IN",
+"description":"...The Flood Warning continues for the following rivers in Indiana...\n\nEast Fork White River at Seymour.\n\n.Widespread rainfall in recent days has created elevated streamflows\nacross portions of central Indiana, including bringing the East Fork\nWhite River at Seymour into minor flood. The river is past crest as\nof late Tuesday evening, and will steadily fall in the coming days.\nThe river will fall below flood stage by Wednesday afternoon.\n\n* WHAT...Minor flooding is occurring and minor flooding is forecast.\n\n* WHERE...East Fork White River at Seymour.\n\n* WHEN...Until Wednesday evening.\n\n* IMPACTS...At 13.5 feet, Lowland flood continues. County Road 700 E\nbegins to flood.\n\n* ADDITIONAL DETAILS...\n- At 9:45 PM EST Tuesday the stage was 13.3 feet.\n- Recent Activity...The maximum river stage in the 24 hours ending\nat 9:45 PM EST Tuesday was 14.3 feet.\n- Forecast...The river is expected to fall below flood stage late\ntomorrow morning and continue falling to 6.3 feet Sunday evening.\n- Flood stage is 12.0 feet.\n- http://www.weather.gov/safety/flood",
+"instruction":"Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe especially cautious at night when it is harder to recognize the\ndangers of flooding.\n\nAdditional information is available at www.weather.gov/ind.\n\nThe next statement will be issued before 100 PM EST Wednesday\nafternoon.",
+"areaDesc":"Jackson, IN; Lawrence, IN; Washington, IN",
+"senderName":"NWS Indianapolis IN",
+"sent":"2026-12-08T22:07:00-05:00",
+"effective":"2026-12-08T22:07:00-05:00",
+"onset":"2026-12-08T22:07:00-05:00",
+"expires":"2026-12-09T13:00:00-05:00",
+"ends":"2026-12-09T21:00:00-05:00",
+"severity":"Severe"
+}
+},
+{
+"geometry":{
+"type":"Polygon",
+"coordinates":[
+[
+[
+-90.06,
+32.91
+],
+[
+-89.9,
+33.14
+],
+[
+-89.81,
+33.3
+],
+[
+-89.63,
+33.22
+],
+[
+-89.87,
+32.85
+],
+[
+-90.06,
+32.91
+]
+]
+]
+},
+"properties":{
+"id":"urn:oid:2.49.0.1.840.0.74032aa5efd21d16e82cca9e33e50a0a5501f83b.001.1",
+"status":"Actual",
+"messageType":"Update",
+"event":"Flood Warning",
+"affectedZones":[
+"https://api.weather.gov/zones/county/MSC007",
+"https://api.weather.gov/zones/county/MSC051"
+],
+"headline":"Flood Warning issued December 8 at 8:25PM CST until December 11 at 12:00AM CST by NWS Jackson MS",
+"description":"...The Flood Warning continues for the following rivers in\nMississippi...\n\nBig Black River At West affecting Holmes and Attala Counties.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Big Black River at West.\n\n* WHEN...Until late Thursday night.\n\n* ADDITIONAL DETAILS...\n- At 7:45 PM CST Tuesday the stage was 12.1 feet.\n- Bankfull stage is 12.0 feet.\n- Forecast...The river is expected to rise above flood stage late\ntomorrow morning to a crest of 16.0 feet tomorrow evening. It\nwill then fall below flood stage Thursday morning.\n- Flood stage is 15.0 feet.",
+"instruction":"Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nMotorists should not attempt to drive around barricades or drive cars\nthrough flooded areas.\n\nAdditional information is available at www.water.noaa.gov/wfo/jan\n\nThe next statement will be issued Wednesday morning at 900 AM CST.",
+"areaDesc":"Attala, MS; Holmes, MS",
+"senderName":"NWS Jackson MS",
+"sent":"2026-12-08T20:25:00-06:00",
+"effective":"2026-12-08T20:25:00-06:00",
+"onset":"2026-12-08T20:25:00-06:00",
+"expires":"2026-12-09T09:00:00-06:00",
+"ends":"2026-12-11T00:00:00-06:00",
+"severity":"Severe"
+}
+},
+{
+"geometry":{
+"type":"Polygon",
+"coordinates":[
+[
+[
+-88.36,
+35.48
+],
+[
+-88.05,
+35.48
+],
+[
+-88.05,
+35.27
+],
+[
+-88.23,
+35.14
+],
+[
+-88.23,
+35.01
+],
+[
+-88.38,
+35.01
+],
+[
+-88.36,
+35.48
+]
+]
+]
+},
+"properties":{
+"id":"urn:oid:2.49.0.1.840.0.5eff03d3ead893e0e7898972d41c1a395e1a313c.001.1",
+"status":"Actual",
+"messageType":"Update",
+"event":"Flood Advisory",
+"affectedZones":[
+"https://api.weather.gov/zones/county/TNC039",
+"https://api.weather.gov/zones/county/TNC071"
+],
+"headline":"Flood Advisory issued December 8 at 7:34PM CST until December 13 at 12:00AM CST by NWS Memphis TN",
+"description":"...The Flood Advisory continues for the following rivers in\nTennessee...\n\nTennessee River at Savannah\n\nFor the Tennessee River...including Pickwick Dam, Savannah, Saltillo,\nPerryville, Johnsonville...elevated river levels are forecast.\n\n* WHAT...Flooding caused by excessive rainfall continues.\n\n* WHERE...Tennessee River at Savannah.\n\n* WHEN...Until late Saturday night.\n\n* IMPACTS...At 368.0 feet, House lots on the north end of Emerald\nLane at Hooker's Bend are beginning to flood. Water is backing into\nmost sloughs.\n\n* ADDITIONAL DETAILS...\n- At 6:00 PM CST Tuesday the stage was 365.3 feet.\n- Forecast...The river is expected to rise to a crest of 367.8 feet\nearly Thursday afternoon.\n- Action stage is 365.0 feet.\n- Flood stage is 370.0 feet.\n- http://www.weather.gov/safety/flood",
+"instruction":"If you encounter a flooded roadway, turn around and find an\nalternative route.\n\nAdditional information is available at weather.gov/memphis.\n\nThe next statement will be issued as conditions warrant.",
+"areaDesc":"Decatur, TN; Hardin, TN",
+"senderName":"NWS Memphis TN",
+"sent":"2026-12-08T19:34:00-06:00",
+"effective":"2026-12-08T19:34:00-06:00",
+"onset":"2026-12-08T19:34:00-06:00",
+"expires":"2026-12-09T07:45:00-06:00",
+"ends":"2026-12-13T00:00:00-06:00",
+"severity":"Minor"
+}
+},
+{
+"geometry":{
+"type":"Polygon",
+"coordinates":[
+[
+[
+-88.29,
+34.09
+],
+[
+-88.21,
+34.09
+],
+[
+-88.26,
+33.73
+],
+[
+-88.43,
+33.65
+],
+[
+-88.44,
+33.7
+],
+[
+-88.39,
+33.75
+],
+[
+-88.29,
+34.09
+]
+]
+]
+},
+"properties":{
+"id":"urn:oid:2.49.0.1.840.0.1a67bdf3162c7ac43bd5541344240f629307cb09.001.1",
+"status":"Actual",
+"messageType":"Update",
+"event":"Flood Warning",
+"affectedZones":[
+"https://api.weather.gov/zones/county/MSC087",
+"https://api.weather.gov/zones/county/MSC095"
+],
+"headline":"Flood Warning issued December 8 at 7:31PM CST until December 10 at 10:00AM CST by NWS Memphis TN",
+"description":"...The Flood Warning is extended for the following rivers in\nMississippi...\n\nButtahatchie River near Aberdeen\n\nFor the Buttahatchie River...including Aberdeen...Minor flooding is\nforecast.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Buttahatchie River near Aberdeen.\n\n* WHEN...From Wednesday afternoon to Thursday morning.\n\n* IMPACTS...At 13.0 feet, Lowland near the river is flooded.\n\n* ADDITIONAL DETAILS...\n- At 6:30 PM CST Tuesday the stage was 11.4 feet.\n- Bankfull stage is 13.0 feet.\n- Forecast...The river is expected to rise above flood stage early\ntomorrow afternoon to a crest of 13.5 feet tomorrow evening. It\nwill then fall below flood stage early Thursday morning.\n- Flood stage is 13.0 feet.\n- http://www.weather.gov/safety/flood",
+"instruction":"Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nStay tuned to further developments by listening to your local radio,\ntelevision, or NOAA Weather Radio for further information.\n\nAdditional information is available at weather.gov/memphis.\n\nThe next statement will be issued as conditions warrant.",
+"areaDesc":"Lowndes, MS; Monroe, MS",
+"senderName":"NWS Memphis TN",
+"sent":"2026-12-08T19:31:00-06:00",
+"effective":"2026-12-08T19:31:00-06:00",
+"onset":"2026-12-09T13:00:00-06:00",
+"expires":"2026-12-09T13:45:00-06:00",
+"ends":"2026-12-10T10:00:00-06:00",
+"severity":"Severe"
+}
+},
+{
+"geometry":null,
+"properties":{
+"id":"urn:oid:2.49.0.1.840.0.b045d5c3b0bc7497fbf2213935b9fb210121b62e.032.1",
+"status":"Actual",
+"messageType":"Alert",
+"event":"Small Craft Advisory",
+"affectedZones":[
+"https://api.weather.gov/zones/forecast/PKZ761"
+],
+"headline":"Small Craft Advisory issued December 8 at 4:26PM AKST until December 10 at 5:00AM AKST by NWS Anchorage AK",
+"description":"Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The\nAlaska Peninsula Waters and the Aleutian Islands up to 100 nm out.\n\nWind forecasts reflect the predominant speed and direction\nexpected. Sea forecasts represent an average of the highest\none-third of the combined wind wave and swell height.\n\n.TONIGHT...NW wind 15 kt increasing to 25 kt after midnight. Seas\n4 ft. Freezing spray.\n.WED...NW wind 30 kt. Seas 10 ft. Freezing spray.\n.WED NIGHT...NW wind 30 kt becoming N 20 kt after midnight. Seas\n10 ft. Freezing spray.\n.THU...NE wind 20 kt. Seas 4 ft.\n.THU NIGHT...E wind 25 kt. Seas 3 ft.\n.FRI THROUGH SAT...S wind 20 kt. Seas 5 ft.\n.SUN...W wind 25 kt. Seas 7 ft.",
+"instruction":null,
+"areaDesc":"Bristol Bay from Port Heiden to Cape Chichagof out to 15 NM",
+"senderName":"NWS Anchorage AK",
+"sent":"2026-12-08T16:26:00-09:00",
+"effective":"2026-12-08T16:26:00-09:00",
+"onset":"2026-12-09T05:00:00-09:00",
+"expires":"2026-12-09T05:30:00-09:00",
+"ends":"2026-12-10T05:00:00-09:00",
+"severity":"Minor"
+}
+},
+{
+"geometry":null,
+"properties":{
+"id":"urn:oid:2.49.0.1.840.0.b045d5c3b0bc7497fbf2213935b9fb210121b62e.004.1",
+"status":"Actual",
+"messageType":"Alert",
+"event":"Gale Warning",
+"affectedZones":[
+"https://api.weather.gov/zones/forecast/PKZ752"
+],
+"headline":"Gale Warning issued December 8 at 4:26PM AKST until December 9 at 5:00PM AKST by NWS Anchorage AK",
+"description":"Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The\nAlaska Peninsula Waters and the Aleutian Islands up to 100 nm out.\n\nWind forecasts reflect the predominant speed and direction\nexpected. Sea forecasts represent an average of the highest\none-third of the combined wind wave and swell height.\n\n.TONIGHT...NW wind 20 kt increasing to 30 kt after midnight. Seas\n5 ft.\n.WED...NW wind 35 kt. Seas 6 ft.\n.WED NIGHT...NW wind 25 kt diminishing to 15 kt after midnight.\nSeas 4 ft.\n.THU...SE wind 25 kt. Seas 3 ft.\n.THU NIGHT...S wind 20 kt. Seas 6 ft.\n.FRI THROUGH SAT...SW wind 25 kt. Seas 10 ft.\n.SUN...NW wind 20 kt. Seas 6 ft.",
+"instruction":null,
+"areaDesc":"Castle Cape to Cape Tolstoi out to 15 NM",
+"senderName":"NWS Anchorage AK",
+"sent":"2026-12-08T16:26:00-09:00",
+"effective":"2026-12-08T16:26:00-09:00",
+"onset":"2026-12-09T05:00:00-09:00",
+"expires":"2026-12-09T05:30:00-09:00",
+"ends":"2026-12-09T17:00:00-09:00",
+"severity":"Moderate"
+}
+},
+{
+"geometry":null,
+"properties":{
+"id":"urn:oid:2.49.0.1.840.0.b045d5c3b0bc7497fbf2213935b9fb210121b62e.002.1",
+"status":"Actual",
+"messageType":"Alert",
+"event":"Gale Warning",
+"affectedZones":[
+"https://api.weather.gov/zones/forecast/PKZ750"
+],
+"headline":"Gale Warning issued December 8 at 4:26PM AKST until December 10 at 5:00AM AKST by NWS Anchorage AK",
+"description":"Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The\nAlaska Peninsula Waters and the Aleutian Islands up to 100 nm out.\n\nWind forecasts reflect the predominant speed and direction\nexpected. Sea forecasts represent an average of the highest\none-third of the combined wind wave and swell height.\n\n.TONIGHT...NW wind 15 kt increasing to 30 kt after midnight. Seas\n7 ft.\n.WED...NW wind 35 kt. Seas 8 ft. Freezing spray.\n.WED NIGHT...NW wind 35 kt. Seas 8 ft. Freezing spray.\n.THU...W wind 30 kt. Seas 6 ft.\n.THU NIGHT...SE wind 25 kt. Seas 7 ft.\n.FRI...S wind 25 kt. Seas 8 ft.\n.SAT...SW wind 25 kt. Seas 13 ft.\n.SUN...NW wind 25 kt. Seas 9 ft.",
+"instruction":null,
+"areaDesc":"Sitkinak to Castle Cape out to 15 NM",
+"senderName":"NWS Anchorage AK",
+"sent":"2026-12-08T16:26:00-09:00",
+"effective":"2026-12-08T16:26:00-09:00",
+"onset":"2026-12-09T05:00:00-09:00",
+"expires":"2026-12-09T05:30:00-09:00",
+"ends":"2026-12-10T05:00:00-09:00",
+"severity":"Moderate"
+}
+},
+{
+"geometry":null,
+"properties":{
+"id":"urn:oid:2.49.0.1.840.0.b045d5c3b0bc7497fbf2213935b9fb210121b62e.009.1",
+"status":"Actual",
+"messageType":"Alert",
+"event":"Gale Warning",
+"affectedZones":[
+"https://api.weather.gov/zones/forecast/PKZ757"
+],
+"headline":"Gale Warning issued December 8 at 4:26PM AKST until December 9 at 5:00PM AKST by NWS Anchorage AK",
+"description":"Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The\nAlaska Peninsula Waters and the Aleutian Islands up to 100 nm out.\n\nWind forecasts reflect the predominant speed and direction\nexpected. Sea forecasts represent an average of the highest\none-third of the combined wind wave and swell height.\n\n.TONIGHT...NW wind 30 kt. Seas 10 ft. Freezing spray.\n.WED...NW wind 35 kt. Seas 13 ft. Snow showers. Freezing spray.\n.WED NIGHT...NW wind 30 kt becoming N 20 kt after midnight. Seas\n10 ft. Freezing spray.\n.THU...E wind 30 kt. Seas 5 ft.\n.THU NIGHT...SE wind 30 kt. Seas 7 ft.\n.FRI...S wind 25 kt. Seas 12 ft.\n.SAT...SW wind 25 kt. Seas 10 ft.\n.SUN...NW wind 20 kt. Seas 8 ft.",
+"instruction":null,
+"areaDesc":"Port Heiden to Nelson Lagoon from 15 to 60 NM",
+"senderName":"NWS Anchorage AK",
+"sent":"2026-12-08T16:26:00-09:00",
+"effective":"2026-12-08T16:26:00-09:00",
+"onset":"2026-12-09T05:00:00-09:00",
+"expires":"2026-12-09T05:30:00-09:00",
+"ends":"2026-12-09T17:00:00-09:00",
+"severity":"Moderate"
+}
+},
+{
+"geometry":null,
+"properties":{
+"id":"urn:oid:2.49.0.1.840.0.b045d5c3b0bc7497fbf2213935b9fb210121b62e.031.1",
+"status":"Actual",
+"messageType":"Alert",
+"event":"Gale Warning",
+"affectedZones":[
+"https://api.weather.gov/zones/forecast/PKZ760"
+],
+"headline":"Gale Warning issued December 8 at 4:26PM AKST until December 9 at 5:00PM AKST by NWS Anchorage AK",
+"description":"Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The\nAlaska Peninsula Waters and the Aleutian Islands up to 100 nm out.\n\nWind forecasts reflect the predominant speed and direction\nexpected. Sea forecasts represent an average of the highest\none-third of the combined wind wave and swell height.\n\n.TONIGHT...NW wind 15 kt increasing to 30 kt after midnight. Seas\n6 ft. Freezing spray.\n.WED...NW wind 35 kt. Seas 11 ft. Freezing spray.\n.WED NIGHT...NW wind 30 kt becoming N 20 kt after midnight. Seas\n10 ft. Freezing spray.\n.THU...E wind 25 kt. Seas 5 ft.\n.THU NIGHT...E wind 35 kt. Seas 8 ft.\n.FRI...S wind 25 kt. Seas 8 ft.\n.SAT...S wind 20 kt. Seas 7 ft.\n.SUN...NW wind 20 kt. Seas 7 ft.",
+"instruction":null,
+"areaDesc":"Bristol Bay greater than 15 NM",
+"senderName":"NWS Anchorage AK",
+"sent":"2026-12-08T16:26:00-09:00",
+"effective":"2026-12-08T16:26:00-09:00",
+"onset":"2026-12-09T05:00:00-09:00",
+"expires":"2026-12-09T05:30:00-09:00",
+"ends":"2026-12-09T17:00:00-09:00",
+"severity":"Moderate"
+}
+},
+{
+"geometry":{
+"type":"Polygon",
+"coordinates":[
+[
+[
+-81.39,
+28.9
+],
+[
+-81.5,
+29.08
+],
+[
+-81.42,
+29.1
+],
+[
+-81.31,
+28.93
+],
+[
+-81.39,
+28.9
+]
+]
+]
+},
+"properties":{
+"id":"urn:oid:2.49.0.1.840.0.e6c43148eadfba9790c1d13675b5911e55b87301.001.1",
+"status":"Actual",
+"messageType":"Update",
+"event":"Flood Warning",
+"affectedZones":[
+"https://api.weather.gov/zones/county/FLC069",
+"https://api.weather.gov/zones/county/FLC127"
+],
+"headline":"Flood Warning issued December 8 at 8:20PM EST by NWS Melbourne FL",
+"description":"...The Flood Warning continues for the following rivers in Florida...\n\nSt Johns River Near Deland affecting Lake and Volusia Counties.\n\n.Prior heavy rainfall working through the St Johns River basin has\ncaused water levels at DeLand to exceed previous record flood stage.\nThe river is forecast to decline very slowly, and it will be several\nweeks before levels drop below Major Flood Stage.\n\nFor the St. Johns River...including Deland...Major flooding is\nforecast.\n\n* WHAT...Major flooding is occurring and forecast. The crest around\n6.51 feet on December 2, 2026, exceeded the previous flood of\nrecord.\n\n* WHERE...St Johns River near Deland.\n\n* WHEN...Until further notice.\n\n* IMPACTS...At 5.3 feet, Major flooding occurs to many structures and\nmarinas along the river and in the Hontoon Island area.\n\n* ADDITIONAL DETAILS...\n- At 7:30 PM EST Tuesday the stage was 6.3 feet.\n- Bankfull stage is 3.5 feet.\n- Recent Activity...The maximum river stage in the 24 hours ending\nat 7:30 PM EST Tuesday was 6.4 feet.\n- Forecast...The river is expected to decline very slowly to around\n6.1 feet next week, and remain in Major Flood Stage for several\nweeks.\n- Flood stage is 4.0 feet.\n- http://www.weather.gov/safety/flood",
+"instruction":"Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nMotorists should not attempt to drive around barricades or drive cars\nthrough flooded areas.\n\nCaution is urged when walking near riverbanks.\n\nAdditional information is available at www.weather.gov.\n\nThe next statement will be issued Wednesday afternoon at noon EST.",
+"areaDesc":"Lake, FL; Volusia, FL",
+"senderName":"NWS Melbourne FL",
+"sent":"2026-12-08T20:20:00-05:00",
+"effective":"2026-12-08T20:20:00-05:00",
+"onset":"2026-12-08T20:20:00-05:00",
+"expires":"2026-12-09T12:00:00-05:00",
+"ends":null,
+"severity":"Severe"
+}
+},
+{
+"geometry":{
+"type":"Polygon",
+"coordinates":[
+[
+[
+-81.23,
+28.7
+],
+[
+-81.39,
+28.9
+],
+[
+-81.31,
+28.93
+],
+[
+-81.17,
+28.79
+],
+[
+-81.23,
+28.7
+]
+]
+]
+},
+"properties":{
+"id":"urn:oid:2.49.0.1.840.0.1611c59831339527366a8f024ca1c02733cbec1a.001.1",
+"status":"Actual",
+"messageType":"Update",
+"event":"Flood Warning",
+"affectedZones":[
+"https://api.weather.gov/zones/county/FLC117"
+],
+"headline":"Flood Warning issued December 8 at 8:19PM EST by NWS Melbourne FL",
+"description":"...The Flood Warning continues for the following rivers in Florida...\n\nSt Johns River Near Sanford affecting Seminole County.\n\n.Prior heavy rainfall working through the St Johns River basin caused\nwater levels at Sanford to exceed the previous record flood stage.\nThe river is forecast to continue to decline very slowly, and it will\nbe several weeks before levels drop below Major Flood Stage.\n\nFor the St. Johns River...including Sanford...Major flooding is\nforecast.\n\n* WHAT...Major flooding is occurring and forecast. The crest around\n9.24 feet on December 1, 2026, exceeded the previous flood of\nrecord.\n\n* WHERE...St Johns River near Sanford.\n\n* WHEN...Until further notice.\n\n* IMPACTS...At 9.0 feet, Flooding becomes more significant to the\nSanford waterfront area. Water approaches low lying areas on the\nwaterfront.\n\n* ADDITIONAL DETAILS...\n- At 7:30 PM EST Tuesday the stage was 8.9 feet.\n- Bankfull stage is 4.2 feet.\n- Recent Activity...The maximum river stage in the 24 hours ending\nat 7:30 PM EST Tuesday was 9.0 feet.\n- Forecast...The river is expected to decline very slowly to around\n8.6 feet next week, and remain in Major Flood Stage for the\nseveral weeks.\n- Flood stage is 5.5 feet.\n- http://www.weather.gov/safety/flood",
+"instruction":"Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nMotorists should not attempt to drive around barricades or drive cars\nthrough flooded areas.\n\nCaution is urged when walking near riverbanks.\n\nAdditional information is available at www.weather.gov.\n\nThe next statement will be issued Wednesday afternoon at noon EST.",
+"areaDesc":"Seminole, FL",
+"senderName":"NWS Melbourne FL",
+"sent":"2026-12-08T20:19:00-05:00",
+"effective":"2026-12-08T20:19:00-05:00",
+"onset":"2026-12-08T20:19:00-05:00",
+"expires":"2026-12-09T12:00:00-05:00",
+"ends":null,
+"severity":"Severe"
+}
+},
+{
+"geometry":{
+"type":"Polygon",
+"coordinates":[
+[
+[
+-81.23,
+28.7
+],
+[
+-81.17,
+28.79
+],
+[
+-81,
+28.73
+],
+[
+-80.9,
+28.54
+],
+[
+-81.23,
+28.7
+]
+]
+]
+},
+"properties":{
+"id":"urn:oid:2.49.0.1.840.0.bc5e3127640d867c57b95f8bc0885122d4c5b5e5.001.1",
+"status":"Actual",
+"messageType":"Update",
+"event":"Flood Warning",
+"affectedZones":[
+"https://api.weather.gov/zones/county/FLC117"
+],
+"headline":"Flood Warning issued December 8 at 8:18PM EST by NWS Melbourne FL",
+"description":"...The Flood Warning continues for the following rivers in Florida...\n\nSt Johns River Near Above Lake Harney affecting Seminole County.\n\n.Heavy rainfall near and upstream of Lake Harney near Geneva caused\nwater levels on the St Johns River to crest above the previous record\nflood stage. The river is forecast to continue a very slowly decline,\nand it will be several weeks before levels drop below Major Flood\nStage.\n\nFor the St. Johns River...including Above Lake Harney...Major\nflooding is forecast.\n\n* WHAT...Major flooding is occurring and forecast. The crest around\n13.23 feet on November 25, 2026, exceeded the previous flood of\nrecord.\n\n* WHERE...St Johns River near Above Lake Harney.\n\n* WHEN...Until further notice.\n\n* IMPACTS...At 10.8 feet, Water covers State Road 46 and it may\nbecome impassable near Jungle Road and Prevatt Road. Standing water\non secondary roads near the river deepens to more than three feet\nin some areas. Flooding becomes more significant to structures and\nmarinas from above Lake Harney to the Lake Jesup area.\n\n* ADDITIONAL DETAILS...\n- At 7:30 PM EST Tuesday the stage was 12.1 feet.\n- Bankfull stage is 6.0 feet.\n- Recent Activity...The maximum river stage in the 24 hours ending\nat 7:30 PM EST Tuesday was 12.2 feet.\n- Forecast...The river is expected to decline very slowly to around\n11.70 feet next week, and remain in Major Flood Stage for several\nweeks.\n- Flood stage is 8.0 feet.\n- http://www.weather.gov/safety/flood",
+"instruction":"Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nMotorists should not attempt to drive around barricades or drive cars\nthrough flooded areas.\n\nCaution is urged when walking near riverbanks.\n\nAdditional information is available at www.weather.gov.\n\nThe next statement will be issued Wednesday afternoon at noon EST.",
+"areaDesc":"Seminole, FL",
+"senderName":"NWS Melbourne FL",
+"sent":"2026-12-08T20:18:00-05:00",
+"effective":"2026-12-08T20:18:00-05:00",
+"onset":"2026-12-08T20:18:00-05:00",
+"expires":"2026-12-09T12:00:00-05:00",
+"ends":null,
+"severity":"Severe"
+}
+},
+{
+"geometry":{
+"type":"Polygon",
+"coordinates":[
+[
+[
+-80.99,
+28.54
+],
+[
+-80.9,
+28.55
+],
+[
+-80.8,
+28.35
+],
+[
+-80.72,
+28.05
+],
+[
+-80.99,
+28.54
+]
+]
+]
+},
+"properties":{
+"id":"urn:oid:2.49.0.1.840.0.6cfb6e8f88a109d3e7548c036fb48f129c36f4cc.001.1",
+"status":"Actual",
+"messageType":"Update",
+"event":"Flood Warning",
+"affectedZones":[
+"https://api.weather.gov/zones/county/FLC009"
+],
+"headline":"Flood Warning issued December 8 at 8:17PM EST by NWS Melbourne FL",
+"description":"...The Flood Warning continues for the following rivers in Florida...\n\nSt Johns River Near Cocoa 9w affecting Brevard County.\n\n.Water levels on the St Johns River near Cocoa continue a slow\ndecline through Major Flood Stage after heavy rainfall brought record\nexceeding flooding. A fall into Moderate Flood Stage looks possible\nsometime next week. However, controlled discharges into the river\ncould periodically slow the rate of decline.\n\nFor the St. Johns River...including Cocoa 9w...Major flooding is\nforecast.\n\n* WHAT...Major flooding is occurring and Major to Moderate flooding\nis forecast. The crest around 18.77 feet on November 21, 2026,\nexceeded the previous flood of record.\n\n* WHERE...St Johns River near Cocoa 9w.\n\n* WHEN...Until further notice.\n\n* IMPACTS...At 17.2 feet, Water enters homes along the St Johns River\nin the Lake Poinsett area west of Cocoa, also low lying homes in\nthe Silver Pines subdivision in Rockledge and the Shakespeare Park\narea of Cocoa. Providence Road area west of Cocoa becomes\nimpassable, cutting off access to homes in the Mullet Lane and Bass\nRoad area. Docks flooded and water in parking lot at Lone Cabbage\nFish Camp.\n\n* ADDITIONAL DETAILS...\n- At 7:15 PM EST Tuesday the stage was 17.3 feet.\n- Bankfull stage is 15.8 feet.\n- Recent Activity...The maximum river stage in the 24 hours ending\nat 7:15 PM EST Tuesday was 17.4 feet.\n- Forecast...The river is forecast to slowly decline through Major\nFlood stage this week, and looks to drop below 17.0 ft into\nModerate Flood Stage sometime next week. However, controlled\ndischarges into the river may periodically slow the rate of\ndecline.\n- Flood stage is 16.0 feet.\n- http://www.weather.gov/safety/flood",
+"instruction":"Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nMotorists should not attempt to drive around barricades or drive cars\nthrough flooded areas.\n\nCaution is urged when walking near riverbanks.\n\nAdditional information is available at www.weather.gov.\n\nThe next statement will be issued Wednesday afternoon at 1215 PM EST.",
+"areaDesc":"Brevard, FL",
+"senderName":"NWS Melbourne FL",
+"sent":"2026-12-08T20:17:00-05:00",
+"effective":"2026-12-08T20:17:00-05:00",
+"onset":"2026-12-08T20:17:00-05:00",
+"expires":"2026-12-09T12:15:00-05:00",
+"ends":null,
+"severity":"Severe"
+}
+},
+{
+"geometry":{
+"type":"Polygon",
+"coordinates":[
+[
+[
+-81.5,
+29.08
+],
+[
+-81.69,
+29.32
+],
+[
+-81.57,
+29.35
+],
+[
+-81.42,
+29.1
+],
+[
+-81.5,
+29.08
+]
+]
+]
+},
+"properties":{
+"id":"urn:oid:2.49.0.1.840.0.81acfdc6a24335e61b85f43cefa8339b8e5add4b.001.1",
+"status":"Actual",
+"messageType":"Update",
+"event":"Flood Warning",
+"affectedZones":[
+"https://api.weather.gov/zones/county/FLC069",
+"https://api.weather.gov/zones/county/FLC127"
+],
+"headline":"Flood Warning issued December 8 at 8:14PM EST by NWS Melbourne FL",
+"description":"...The Flood Warning continues for the following rivers in Florida...\n\nSt Johns River Near Astor affecting Lake and Volusia Counties.\n\n.Water levels on the St Johns River at Astor are forecast to continue\na very slow decline in Major Flood Stage this week as upstream heavy\nrainfall drains through the basin. Developing northerly winds late\nthis week will also further slow the rate of decline.\n\nFor the St. Johns River...including Astor...Major flooding is\nforecast.\n\n* WHAT...Major flooding is occurring and forecast.\n\n* WHERE...St Johns River near Astor.\n\n* WHEN...Until further notice.\n\n* IMPACTS...At 4.0 feet, Major flooding occurs with water entering\nmany structures on canals and along the river. Long duration\nflooding will occur, with levels taking weeks to months to return\nbelow flood stage. Water rescues will be necessary. River Road\nbecomes inaccessible, with 1 to 2 feet water depth in numerous\nhomes on Wildhog, Possum, Bonnet and Snail roads. Roads along Blue\nCreek are inaccessible with major flooding of homes on Otter,\nBranch and Chestnut roads. Camp South Moon Road and Juno Trail are\ninaccessible.\n\n* ADDITIONAL DETAILS...\n- At 7:30 PM EST Tuesday the stage was 4.1 feet.\n- Bankfull stage is 2.0 feet.\n- Recent Activity...The maximum river stage in the 24 hours ending\nat 7:30 PM EST Tuesday was 4.1 feet.\n- Forecast...The river is forecast to very slowly decline to while\nremaining just above 4 feet in Major Flood Stage through at least\nearly next week.\n- Flood stage is 2.3 feet.\n- http://www.weather.gov/safety/flood",
+"instruction":"Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nMotorists should not attempt to drive around barricades or drive cars\nthrough flooded areas.\n\nCaution is urged when walking near riverbanks.\n\nAdditional information is available at www.weather.gov.\n\nThe next statement will be issued Wednesday afternoon at noon EST.",
+"areaDesc":"Lake, FL; Volusia, FL",
+"senderName":"NWS Melbourne FL",
+"sent":"2026-12-08T20:14:00-05:00",
+"effective":"2026-12-08T20:14:00-05:00",
+"onset":"2026-12-08T20:14:00-05:00",
+"expires":"2026-12-09T12:00:00-05:00",
+"ends":null,
+"severity":"Severe"
+}
+},
+{
+"geometry":null,
+"properties":{
+"id":"urn:oid:2.49.0.1.840.0.76af4a36832df86414de7def7bf9d3b0da680de3.001.2",
+"status":"Actual",
+"messageType":"Update",
+"event":"Gale Warning",
+"affectedZones":[
+"https://api.weather.gov/zones/forecast/PKZ641"
+],
+"headline":"Gale Warning issued December 8 at 3:32PM AKST until December 9 at 3:00PM AKST by NWS Juneau AK",
+"description":"* WHAT...For the Small Craft Advisory, seas 10 to 15 ft. For the\nGale Warning, south winds 25 to 35 kt with gusts up to 40 kt\nand seas 13 to 18 ft expected.\n\n* WHERE...Dixon Entrance to Cape Decision out to 15 NM.\n\n* WHEN...For the Small Craft Advisory, until 9 PM AKST this\nevening. For the Gale Warning, from 9 PM this evening to 3 PM\nAKST Wednesday.\n\n* IMPACTS...Strong winds will cause hazardous seas which could\ncapsize or damage vessels and reduce visibility.",
+"instruction":"Mariners should alter plans to avoid these hazardous conditions.\nRemain in port, seek safe harbor, alter course, and/or secure the\nvessel for hazardous conditions.",
+"areaDesc":"Dixon Entrance to Cape Decision out to 15 NM",
+"senderName":"NWS Juneau AK",
+"sent":"2026-12-08T15:32:00-09:00",
+"effective":"2026-12-08T15:32:00-09:00",
+"onset":"2026-12-08T21:00:00-09:00",
+"expires":"2026-12-08T23:45:00-09:00",
+"ends":"2026-12-09T15:00:00-09:00",
+"severity":"Moderate"
+}
+},
+{
+"geometry":null,
+"properties":{
+"id":"urn:oid:2.49.0.1.840.0.76af4a36832df86414de7def7bf9d3b0da680de3.001.1",
+"status":"Actual",
+"messageType":"Update",
+"event":"Small Craft Advisory",
+"affectedZones":[
+"https://api.weather.gov/zones/forecast/PKZ641"
+],
+"headline":"Small Craft Advisory issued December 8 at 3:32PM AKST until December 8 at 9:00PM AKST by NWS Juneau AK",
+"description":"* WHAT...For the Small Craft Advisory, seas 10 to 15 ft. For the\nGale Warning, south winds 25 to 35 kt with gusts up to 40 kt\nand seas 13 to 18 ft expected.\n\n* WHERE...Dixon Entrance to Cape Decision out to 15 NM.\n\n* WHEN...For the Small Craft Advisory, until 9 PM AKST this\nevening. For the Gale Warning, from 9 PM this evening to 3 PM\nAKST Wednesday.\n\n* IMPACTS...Strong winds will cause hazardous seas which could\ncapsize or damage vessels and reduce visibility.",
+"instruction":"Mariners should alter plans to avoid these hazardous conditions.\nRemain in port, seek safe harbor, alter course, and/or secure the\nvessel for hazardous conditions.",
+"areaDesc":"Dixon Entrance to Cape Decision out to 15 NM",
+"senderName":"NWS Juneau AK",
+"sent":"2026-12-08T15:32:00-09:00",
+"effective":"2026-12-08T15:32:00-09:00",
+"onset":"2026-12-08T15:32:00-09:00",
+"expires":"2026-12-08T23:45:00-09:00",
+"ends":"2026-12-08T21:00:00-09:00",
+"severity":"Minor"
+}
+},
+{
+"geometry":null,
+"properties":{
+"id":"urn:oid:2.49.0.1.840.0.805da775a792f24891da068009867859d744e823.002.1",
+"status":"Actual",
+"messageType":"Alert",
+"event":"Gale Warning",
+"affectedZones":[
+"https://api.weather.gov/zones/forecast/PKZ641"
+],
+"headline":"Gale Warning issued December 8 at 3:32PM AKST until December 9 at 5:00PM AKST by NWS Juneau AK",
+"description":"Southeast Alaska Coastal Waters from Dixon Entrance to\nCape Suckling out 100 NM\n\nWind forecasts reflect the predominant speed and direction\nexpected. Seas forecasts represent the average of the highest\none-third of the combined windwave and swell height.\n\n.TONIGHT...S wind 20 kt increasing to 35 kt late. Seas 17 ft.\nRain.\n.WED...S wind 35 kt becoming W in the afternoon. Seas\n18 ft. Rain. Slight chance of thunderstorms in the afternoon.\n.WED NIGHT...W wind 20 kt. Seas 15 ft. Slight chance of\nthunderstorms in the evening.\n.THU...W wind 15 kt. Seas 12 ft. W swell.\n.THU NIGHT...NW wind 15 kt. Seas 12 ft. W swell.\n.FRI...SE gale to 35 kt. Seas 12 ft.\n.SAT...SW gale to 45 kt. Seas 13 ft.\n.SUN...S gale to 45 kt. Seas 13 ft.",
+"instruction":null,
+"areaDesc":"Dixon Entrance to Cape Decision out to 15 NM",
+"senderName":"NWS Juneau AK",
+"sent":"2026-12-08T15:32:00-09:00",
+"effective":"2026-12-08T15:32:00-09:00",
+"onset":"2026-12-08T15:00:00-09:00",
+"expires":"2026-12-09T09:45:00-09:00",
+"ends":"2026-12-09T17:00:00-09:00",
+"severity":"Moderate"
+}
+},
+{
+"geometry":{
+"type":"Polygon",
+"coordinates":[
+[
+[
+-91.33,
+35.1
+],
+[
+-91.28,
+35.22
+],
+[
+-91.23,
+35.39
+],
+[
+-91.13,
+35.38
+],
+[
+-91.17,
+35.21
+],
+[
+-91.22,
+35.08
+],
+[
+-91.33,
+35.1
+]
+]
+]
+},
+"properties":{
+"id":"urn:oid:2.49.0.1.840.0.794c4297ca843b03fed1702e6a2db401af59d2dd.001.1",
+"status":"Actual",
+"messageType":"Update",
+"event":"Flood Warning",
+"affectedZones":[
+"https://api.weather.gov/zones/county/ARC067",
+"https://api.weather.gov/zones/county/ARC147"
+],
+"headline":"Flood Warning issued December 8 at 6:26PM CST by NWS Little Rock AR",
+"description":"...The Flood Warning continues for the following rivers in\nArkansas...\n\nCache River Near Patterson affecting Jackson and Woodruff Counties.\n\nFor the Cache River...including Patterson...Minor flooding is\nforecast.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Cache River near Patterson.\n\n* WHEN...From Wednesday evening until further notice.\n\n* IMPACTS...At 10.0 feet, Pastureland and cropland not protected by\nlevees in Jackson and Woodruff counties affected. Water is over\nportions of State Highway 37 and deep along the shoulders of State\nHighway 18 near Grubbs. Water over portions of Woodruff County Road\n775 north of State Highway 260.\n\n* ADDITIONAL DETAILS...\n- At 6:15 PM CST Tuesday the stage was 6.9 feet.\n- Bankfull stage is 9.0 feet.\n- Forecast...The river is expected to rise above flood stage late\nWednesday evening and continue rising to 10.0 feet Saturday\nmorning. Additional rises are possible thereafter.\n- Flood stage is 9.0 feet.\n- Flood History...This crest compares to a previous crest of 10.0\nfeet on 03/28/2022.\n- http://www.weather.gov/safety/flood",
+"instruction":"Motorists should not attempt to drive around barricades or drive cars\nthrough flooded areas.\n\nCaution is urged when walking near riverbanks.\n\nRiver forecasts are based on current conditions and rainfall\nforecasted to occur over the next 24 hours. During periods of\nflooding...Evening forecasts are reissued with updated rainfall\nforecasts.\n\nObserved and forecasted stage data plots are available on our\nAdvanced Hydrologic Prediction Service web page at...\nwww.weather.gov/lzk\n\nUnder the Current Conditions section...Select River and Lakes AHPS.\n\nThe next statement will be issued Wednesday morning at 630 AM CST.",
+"areaDesc":"Jackson, AR; Woodruff, AR",
+"senderName":"NWS Little Rock AR",
+"sent":"2026-12-08T18:26:00-06:00",
+"effective":"2026-12-08T18:26:00-06:00",
+"onset":"2026-12-09T21:00:00-06:00",
+"expires":"2026-12-09T06:30:00-06:00",
+"ends":null,
+"severity":"Severe"
+}
+},
+{
+"geometry":null,
+"properties":{
+"id":"urn:oid:2.49.0.1.840.0.1e71108530e6fb293cbddd4b415efb151be08885.001.1",
+"status":"Actual",
+"messageType":"Alert",
+"event":"Special Weather Statement",
+"affectedZones":[
+"https://api.weather.gov/zones/forecast/MNZ001",
+"https://api.weather.gov/zones/forecast/MNZ002",
+"https://api.weather.gov/zones/forecast/MNZ003",
+"https://api.weather.gov/zones/forecast/MNZ004",
+"https://api.weather.gov/zones/forecast/MNZ005",
+"https://api.weather.gov/zones/forecast/MNZ006",
+"https://api.weather.gov/zones/forecast/MNZ007",
+"https://api.weather.gov/zones/forecast/MNZ008",
+"https://api.weather.gov/zones/forecast/MNZ009",
+"https://api.weather.gov/zones/forecast/MNZ013",
+"https://api.weather.gov/zones/forecast/MNZ014",
+"https://api.weather.gov/zones/forecast/MNZ015",
+"https://api.weather.gov/zones/forecast/MNZ016",
+"https://api.weather.gov/zones/forecast/MNZ017",
+"https://api.weather.gov/zones/forecast/MNZ022",
+"https://api.weather.gov/zones/forecast/MNZ023",
+"https://api.weather.gov/zones/forecast/MNZ024",
+"https://api.weather.gov/zones/forecast/MNZ027",
+"https://api.weather.gov/zones/forecast/MNZ028",
+"https://api.weather.gov/zones/forecast/MNZ029",
+"https://api.weather.gov/zones/forecast/MNZ030",
+"https://api.weather.gov/zones/forecast/MNZ031",
+"https://api.weather.gov/zones/forecast/MNZ032",
+"https://api.weather.gov/zones/forecast/MNZ040",
+"https://api.weather.gov/zones/forecast/NDZ006",
+"https://api.weather.gov/zones/forecast/NDZ007",
+"https://api.weather.gov/zones/forecast/NDZ008",
+"https://api.weather.gov/zones/forecast/NDZ014",
+"https://api.weather.gov/zones/forecast/NDZ015",
+"https://api.weather.gov/zones/forecast/NDZ016",
+"https://api.weather.gov/zones/forecast/NDZ024",
+"https://api.weather.gov/zones/forecast/NDZ026",
+"https://api.weather.gov/zones/forecast/NDZ027",
+"https://api.weather.gov/zones/forecast/NDZ028",
+"https://api.weather.gov/zones/forecast/NDZ029",
+"https://api.weather.gov/zones/forecast/NDZ030",
+"https://api.weather.gov/zones/forecast/NDZ038",
+"https://api.weather.gov/zones/forecast/NDZ039",
+"https://api.weather.gov/zones/forecast/NDZ049",
+"https://api.weather.gov/zones/forecast/NDZ052",
+"https://api.weather.gov/zones/forecast/NDZ053",
+"https://api.weather.gov/zones/forecast/NDZ054"
+],
+"headline":"Special Weather Statement issued December 8 at 3:31PM CST by NWS Grand Forks ND",
+"description":"A light wintry mix may lead to slippery travel conditions across\nportions of eastern North Dakota into northwest and west-central\nMinnesota Wednesday morning. A glaze of ice and snowfall less\nthan 1 inch may occur. This may impact the morning commute.\nPrepare for winter driving conditions and slippery surfaces. Allow\nextra time to reach your destination, and check the latest\nforecast and current road conditions before you depart on your\ncommute. Don't use cruise control. Be especially careful around\nstop lights, school bus stops, and intersections.\n\nCheck road conditions...\nBy Phone: call 511\nWebsite for North Dakota: travel.dot.nd.gov\nWebsite for Minnesota: 511mn.org",
+"instruction":null,
+"areaDesc":"West Polk; Norman; Clay; Kittson; Roseau; Lake Of The Woods; West Marshall; East Marshall; North Beltrami; Pennington; Red Lake; East Polk; North Clearwater; South Beltrami; Mahnomen; South Clearwater; Hubbard; West Becker; East Becker; Wilkin; West Otter Tail; East Otter Tail; Wadena; Grant; Towner; Cavalier; Pembina; Benson; Ramsey; Eastern Walsh County; Eddy; Nelson; Grand Forks; Griggs; Steele; Traill; Barnes; Cass; Ransom; Sargent; Richland; Western Walsh County",
+"senderName":"NWS Grand Forks ND",
+"sent":"2026-12-08T15:31:00-06:00",
+"effective":"2026-12-08T15:31:00-06:00",
+"onset":"2026-12-08T15:31:00-06:00",
+"expires":"2026-12-09T03:15:00-06:00",
+"ends":null,
+"severity":"Moderate"
+}
+},
+{
+"geometry":{
+"type":"Polygon",
+"coordinates":[
+[
+[
+-110.68,
+35.04
+],
+[
+-110.68,
+35.13
+],
+[
+-110.72,
+35.16
+],
+[
+-110.75,
+35.16
+],
+[
+-110.79,
+35.22
+],
+[
+-110.85,
+35.25
+],
+[
+-110.96,
+35.26
+],
+[
+-111.03,
+35.34
+],
+[
+-111.02,
+35.35
+],
+[
+-110.96,
+35.3
+],
+[
+-110.87,
+35.3
+],
+[
+-110.79,
+35.28
+],
+[
+-110.73,
+35.23
+],
+[
+-110.68,
+35.21
+],
+[
+-110.64,
+35.16
+],
+[
+-110.64,
+35.04
+],
+[
+-110.68,
+35.04
+]
+]
+]
+},
+"properties":{
+"id":"urn:oid:2.49.0.1.840.0.36c8e08fac6558e508bb9a4e404b870283e5f95b.001.1",
+"status":"Actual",
+"messageType":"Update",
+"event":"Flood Warning",
+"affectedZones":[
+"https://api.weather.gov/zones/county/AZC005",
+"https://api.weather.gov/zones/county/AZC017"
+],
+"headline":"Flood Warning issued December 8 at 11:24AM MST until December 9 at 2:00PM MST by NWS Flagstaff AZ",
+"description":"* WHAT...Flooding caused by excessive rainfall continues.\n\n* WHERE...the Little Colorado River near Birdsprings.\n\n* WHEN...Until 200 PM MST Wednesday.\n\n* IMPACTS...Flooding over the approaches to the Navajo Route 71\nbridge near Birdsprings. Flooding is still being reported by local\nemergency management.\n\n* ADDITIONAL DETAILS...\n- At 1116 AM MST, the Little Colorado at Winslow river gauge is\ncontinuing to gradually drop, but stage is still above 13 feet.\nRiver levels are forecast to gradually fall below 13 feet near\nWinslow at 9 PM MST, but it will take additional 18 hours for\nwater levels to drop below 13 feet at Birdsprings, so flooding\nimpacts will remain possible through 2 PM MST Wednesday.\n- This includes the following creeks, washes and rivers...\nLittle Colorado River. Flooding impacts will continue, but no\nadditional rainfall is expected through at least Saturday.\n- For Little Colorado at Winslow:\nAt 10:00am MST the stage was 13.46 feet.\nFlood Stage is 19.0 feet.\nForecast: River levels are forecast to fall below 13 feet 9 PM\nMST this evening at Winslow.\n- Some locations that will experience flooding include...\nBirdsprings.\n- Additional information is available at weather.gov/flagstaff.",
+"instruction":"Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nStay away or be swept away! The banks of creeks and washes are\nunstable and unsafe during any flooding event.\n\nLow water crossings will become dangerous in heavy rain. Do not\nattempt to cross flooded roads. Find an alternate route.",
+"areaDesc":"Coconino, AZ; Navajo, AZ",
+"senderName":"NWS Flagstaff AZ",
+"sent":"2026-12-08T11:24:00-07:00",
+"effective":"2026-12-08T11:24:00-07:00",
+"onset":"2026-12-08T11:24:00-07:00",
+"expires":"2026-12-09T14:00:00-07:00",
+"ends":"2026-12-09T14:00:00-07:00",
+"severity":"Severe"
+}
+},
+{
+"geometry":null,
+"properties":{
+"id":"urn:oid:2.49.0.1.840.0.22dbcd0554b99f9689e85e328542550aaf857a5c.002.1",
+"status":"Actual",
+"messageType":"Alert",
+"event":"Gale Warning",
+"affectedZones":[
+"https://api.weather.gov/zones/forecast/PKZ641"
+],
+"headline":"Gale Warning issued December 8 at 3:35AM AKST until December 9 at 5:00PM AKST by NWS Juneau AK",
+"description":"Southeast Alaska Coastal Waters from Dixon Entrance to\nCape Suckling out 100 NM\n\nWind forecasts reflect the predominant speed and direction\nexpected. Seas forecasts represent the average of the highest\none-third of the combined windwave and swell height.\n\n.TODAY...SW wind 15 kt. Seas 16 ft. W swell. Rain.\n.TONIGHT...SE wind 35 kt. Seas 16 ft. Rain.\n.WED...SE wind 35 kt becoming SW 30 kt. Seas 17 ft. Rain.\n.WED NIGHT...SW wind 25 kt. Seas 15 ft. W swell. Rain.\n.THU...W wind 15 kt. Seas 12 ft.\n.FRI...SE gale to 35 kt. Seas 12 ft.\n.SAT...SW gale to 45 kt. Seas 13 ft.",
+"instruction":null,
+"areaDesc":"Dixon Entrance to Cape Decision out to 15 NM",
+"senderName":"NWS Juneau AK",
+"sent":"2026-12-08T03:35:00-09:00",
+"effective":"2026-12-08T03:35:00-09:00",
+"onset":"2026-12-08T03:00:00-09:00",
+"expires":"2026-12-08T21:45:00-09:00",
+"ends":"2026-12-09T17:00:00-09:00",
+"severity":"Moderate"
+}
+},
+{
+"geometry":null,
+"properties":{
+"id":"urn:oid:2.49.0.1.840.0.e4e44fe6c31cb97c588e57b4a2d6096c33d3c1eb.004.1",
+"status":"Actual",
+"messageType":"Alert",
+"event":"Gale Warning",
+"affectedZones":[
+"https://api.weather.gov/zones/forecast/PKZ752"
+],
+"headline":"Gale Warning issued December 8 at 3:08AM AKST until December 9 at 5:00PM AKST by NWS Anchorage AK",
+"description":"Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The\nAlaska Peninsula Waters and the Aleutian Islands up to 100 nm out.\n\nWind forecasts reflect the predominant speed and direction\nexpected. Sea forecasts represent an average of the highest\none-third of the combined wind wave and swell height.\n\n.TODAY...NW wind 20 kt. Seas 7 ft.\n.TONIGHT...NW wind 20 kt increasing to 30 kt after midnight. Seas\n5 ft.\n.WED...NW wind 35 kt. Seas 6 ft.\n.WED NIGHT...NW wind 25 kt. Seas 4 ft.\n.THU...S wind 20 kt. Seas 6 ft.\n.FRI...SW wind 30 kt. Seas 8 ft.\n.SAT...SW wind 25 kt. Seas 11 ft.",
+"instruction":null,
+"areaDesc":"Castle Cape to Cape Tolstoi out to 15 NM",
+"senderName":"NWS Anchorage AK",
+"sent":"2026-12-08T03:08:00-09:00",
+"effective":"2026-12-08T03:08:00-09:00",
+"onset":"2026-12-09T05:00:00-09:00",
+"expires":"2026-12-08T16:00:00-09:00",
+"ends":"2026-12-09T17:00:00-09:00",
+"severity":"Moderate"
+}
+},
+{
+"geometry":null,
+"properties":{
+"id":"urn:oid:2.49.0.1.840.0.e4e44fe6c31cb97c588e57b4a2d6096c33d3c1eb.009.1",
+"status":"Actual",
+"messageType":"Alert",
+"event":"Gale Warning",
+"affectedZones":[
+"https://api.weather.gov/zones/forecast/PKZ757"
+],
+"headline":"Gale Warning issued December 8 at 3:08AM AKST until December 9 at 5:00PM AKST by NWS Anchorage AK",
+"description":"Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The\nAlaska Peninsula Waters and the Aleutian Islands up to 100 nm out.\n\nWind forecasts reflect the predominant speed and direction\nexpected. Sea forecasts represent an average of the highest\none-third of the combined wind wave and swell height.\n\n.TODAY...NW wind 20 kt. Seas 6 ft.\n.TONIGHT...NW wind 30 kt. Seas 10 ft. Freezing spray.\n.WED...NW wind 35 kt. Seas 13 ft. Snow showers. Freezing spray.\n.WED NIGHT...NW wind 30 kt. Seas 10 ft.\n.THU...E wind 30 kt. Seas 7 ft.\n.FRI...S wind 25 kt. Seas 11 ft.\n.SAT...SW wind 25 kt. Seas 10 ft.",
+"instruction":null,
+"areaDesc":"Port Heiden to Nelson Lagoon from 15 to 60 NM",
+"senderName":"NWS Anchorage AK",
+"sent":"2026-12-08T03:08:00-09:00",
+"effective":"2026-12-08T03:08:00-09:00",
+"onset":"2026-12-09T05:00:00-09:00",
+"expires":"2026-12-08T16:00:00-09:00",
+"ends":"2026-12-09T17:00:00-09:00",
+"severity":"Moderate"
+}
+},
+{
+"geometry":null,
+"properties":{
+"id":"urn:oid:2.49.0.1.840.0.e4e44fe6c31cb97c588e57b4a2d6096c33d3c1eb.031.1",
+"status":"Actual",
+"messageType":"Alert",
+"event":"Gale Warning",
+"affectedZones":[
+"https://api.weather.gov/zones/forecast/PKZ760"
+],
+"headline":"Gale Warning issued December 8 at 3:08AM AKST until December 9 at 5:00PM AKST by NWS Anchorage AK",
+"description":"Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The\nAlaska Peninsula Waters and the Aleutian Islands up to 100 nm out.\n\nWind forecasts reflect the predominant speed and direction\nexpected. Sea forecasts represent an average of the highest\none-third of the combined wind wave and swell height.\n\n.TODAY...N wind 15 kt. Seas 3 ft.\n.TONIGHT...NW wind 15 kt increasing to 30 kt after midnight. Seas\n6 ft. Freezing spray.\n.WED...NW wind 35 kt. Seas 11 ft. Freezing spray.\n.WED NIGHT...NW wind 30 kt. Seas 10 ft.\n.THU...E wind 35 kt. Seas 7 ft.\n.FRI...S wind 30 kt. Seas 8 ft.\n.SAT...S wind 20 kt. Seas 7 ft.",
+"instruction":null,
+"areaDesc":"Bristol Bay greater than 15 NM",
+"senderName":"NWS Anchorage AK",
+"sent":"2026-12-08T03:08:00-09:00",
+"effective":"2026-12-08T03:08:00-09:00",
+"onset":"2026-12-09T05:00:00-09:00",
+"expires":"2026-12-08T16:00:00-09:00",
+"ends":"2026-12-09T17:00:00-09:00",
+"severity":"Moderate"
+}
+},
+{
+"geometry":null,
+"properties":{
+"id":"urn:oid:2.49.0.1.840.0.e4e44fe6c31cb97c588e57b4a2d6096c33d3c1eb.002.1",
+"status":"Actual",
+"messageType":"Alert",
+"event":"Gale Warning",
+"affectedZones":[
+"https://api.weather.gov/zones/forecast/PKZ750"
+],
+"headline":"Gale Warning issued December 8 at 3:08AM AKST until December 9 at 5:00PM AKST by NWS Anchorage AK",
+"description":"Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The\nAlaska Peninsula Waters and the Aleutian Islands up to 100 nm out.\n\nWind forecasts reflect the predominant speed and direction\nexpected. Sea forecasts represent an average of the highest\none-third of the combined wind wave and swell height.\n\n.TODAY...NW wind 15 kt. Seas 8 ft.\n.TONIGHT...NW wind 15 kt increasing to 30 kt after midnight. Seas\n7 ft.\n.WED...NW wind 35 kt. Seas 8 ft. Freezing spray.\n.WED NIGHT...NW wind 35 kt. Seas 8 ft.\n.THU...SW wind 30 kt. Seas 7 ft.\n.FRI...S wind 25 kt. Seas 8 ft.\n.SAT...SW wind 25 kt. Seas 13 ft.",
+"instruction":null,
+"areaDesc":"Sitkinak to Castle Cape out to 15 NM",
+"senderName":"NWS Anchorage AK",
+"sent":"2026-12-08T03:08:00-09:00",
+"effective":"2026-12-08T03:08:00-09:00",
+"onset":"2026-12-09T05:00:00-09:00",
+"expires":"2026-12-08T16:00:00-09:00",
+"ends":"2026-12-09T17:00:00-09:00",
+"severity":"Moderate"
+}
+},
+{
+"geometry":null,
+"properties":{
+"id":"urn:oid:2.49.0.1.840.0.e4e44fe6c31cb97c588e57b4a2d6096c33d3c1eb.032.1",
+"status":"Actual",
+"messageType":"Alert",
+"event":"Small Craft Advisory",
+"affectedZones":[
+"https://api.weather.gov/zones/forecast/PKZ761"
+],
+"headline":"Small Craft Advisory issued December 8 at 3:08AM AKST until December 9 at 5:00PM AKST by NWS Anchorage AK",
+"description":"Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The\nAlaska Peninsula Waters and the Aleutian Islands up to 100 nm out.\n\nWind forecasts reflect the predominant speed and direction\nexpected. Sea forecasts represent an average of the highest\none-third of the combined wind wave and swell height.\n\n.TODAY...W wind 15 kt. Seas 3 ft.\n.TONIGHT...NW wind 15 kt increasing to 25 kt after midnight. Seas\n4 ft. Freezing spray.\n.WED...NW wind 30 kt. Seas 10 ft. Freezing spray.\n.WED NIGHT...N wind 30 kt. Seas 10 ft.\n.THU...E wind 20 kt. Seas 4 ft.\n.FRI THROUGH SAT...S wind 20 kt. Seas 5 ft.",
+"instruction":null,
+"areaDesc":"Bristol Bay from Port Heiden to Cape Chichagof out to 15 NM",
+"senderName":"NWS Anchorage AK",
+"sent":"2026-12-08T03:08:00-09:00",
+"effective":"2026-12-08T03:08:00-09:00",
+"onset":"2026-12-08T17:00:00-09:00",
+"expires":"2026-12-08T16:00:00-09:00",
+"ends":"2026-12-09T17:00:00-09:00",
+"severity":"Minor"
+}
+},
+{
+"geometry":null,
+"properties":{
+"id":"urn:oid:2.49.0.1.840.0.0971ac5f6e001b9522767ec943f597288202f8e5.009.1",
+"status":"Actual",
+"messageType":"Alert",
+"event":"Small Craft Advisory",
+"affectedZones":[
+"https://api.weather.gov/zones/forecast/PKZ757"
+],
+"headline":"Small Craft Advisory issued December 7 at 3:42PM AKST until December 9 at 5:00AM AKST by NWS Anchorage AK",
+"description":"Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The\nAlaska Peninsula Waters and the Aleutian Islands up to 100 nm out.\n\nWind forecasts reflect the predominant speed and direction\nexpected. Sea forecasts represent an average of the highest\none-third of the combined wind wave and swell height.\n\n.TONIGHT...NW wind 15 kt. Seas 6 ft.\n.TUE...NW wind 20 kt. Seas 6 ft.\n.TUE NIGHT...NW wind 30 kt. Seas 10 ft. Freezing spray.\n.WED AND WED NIGHT...NW wind 35 kt. Seas 13 ft.\n.THU...E wind 30 kt. Seas 8 ft.\n.FRI...S wind 25 kt. Seas 10 ft.\n.SAT...SW wind 20 kt. Seas 12 ft.",
+"instruction":null,
+"areaDesc":"Port Heiden to Nelson Lagoon from 15 to 60 NM",
+"senderName":"NWS Anchorage AK",
+"sent":"2026-12-07T15:42:00-09:00",
+"effective":"2026-12-07T15:42:00-09:00",
+"onset":"2026-12-08T17:00:00-09:00",
+"expires":"2026-12-08T04:30:00-09:00",
+"ends":"2026-12-09T05:00:00-09:00",
+"severity":"Minor"
+}
+},
+{
+"geometry":null,
+"properties":{
+"id":"urn:oid:2.49.0.1.840.0.0971ac5f6e001b9522767ec943f597288202f8e5.004.1",
+"status":"Actual",
+"messageType":"Alert",
+"event":"Gale Warning",
+"affectedZones":[
+"https://api.weather.gov/zones/forecast/PKZ752"
+],
+"headline":"Gale Warning issued December 7 at 3:42PM AKST until December 9 at 5:00AM AKST by NWS Anchorage AK",
+"description":"Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The\nAlaska Peninsula Waters and the Aleutian Islands up to 100 nm out.\n\nWind forecasts reflect the predominant speed and direction\nexpected. Sea forecasts represent an average of the highest\none-third of the combined wind wave and swell height.\n\n.TONIGHT...W wind 20 kt. Seas 7 ft.\n.TUE...NW wind 20 kt. Seas 6 ft.\n.TUE NIGHT...NW wind 20 kt increasing to 35 kt after midnight. Seas 5 ft.\n.WED...NW wind 35 kt. Seas 6 ft.\n.WED NIGHT...NW wind 30 kt. Seas 5 ft.\n.THU...SE wind 25 kt. Seas 4 ft.\n.FRI...SW wind 25 kt. Seas 8 ft.\n.SAT...SW wind 25 kt. Seas 13 ft.",
+"instruction":null,
+"areaDesc":"Castle Cape to Cape Tolstoi out to 15 NM",
+"senderName":"NWS Anchorage AK",
+"sent":"2026-12-07T15:42:00-09:00",
+"effective":"2026-12-07T15:42:00-09:00",
+"onset":"2026-12-08T17:00:00-09:00",
+"expires":"2026-12-08T04:30:00-09:00",
+"ends":"2026-12-09T05:00:00-09:00",
+"severity":"Moderate"
+}
+},
+{
+"geometry":null,
+"properties":{
+"id":"urn:oid:2.49.0.1.840.0.0971ac5f6e001b9522767ec943f597288202f8e5.031.1",
+"status":"Actual",
+"messageType":"Alert",
+"event":"Small Craft Advisory",
+"affectedZones":[
+"https://api.weather.gov/zones/forecast/PKZ760"
+],
+"headline":"Small Craft Advisory issued December 7 at 3:42PM AKST until December 9 at 5:00AM AKST by NWS Anchorage AK",
+"description":"Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The\nAlaska Peninsula Waters and the Aleutian Islands up to 100 nm out.\n\nWind forecasts reflect the predominant speed and direction\nexpected. Sea forecasts represent an average of the highest\none-third of the combined wind wave and swell height.\n\n.TONIGHT...N wind 10 kt increasing to 15 kt after midnight. Seas 3 ft.\n.TUE...NW wind 15 kt. Seas 3 ft.\n.TUE NIGHT...NW wind 15 kt increasing to 30 kt after midnight.\nSeas 6 ft. Freezing spray.\n.WED AND WED NIGHT...NW wind 35 kt. Seas 11 ft.\n.THU...E wind 30 kt. Seas 7 ft.\n.FRI...SE wind 30 kt. Seas 8 ft.\n.SAT...S wind 20 kt. Seas 11 ft.",
+"instruction":null,
+"areaDesc":"Bristol Bay greater than 15 NM",
+"senderName":"NWS Anchorage AK",
+"sent":"2026-12-07T15:42:00-09:00",
+"effective":"2026-12-07T15:42:00-09:00",
+"onset":"2026-12-08T17:00:00-09:00",
+"expires":"2026-12-08T04:30:00-09:00",
+"ends":"2026-12-09T05:00:00-09:00",
+"severity":"Minor"
+}
+},
+{
+"geometry":null,
+"properties":{
+"id":"urn:oid:2.49.0.1.840.0.0971ac5f6e001b9522767ec943f597288202f8e5.002.1",
+"status":"Actual",
+"messageType":"Alert",
+"event":"Small Craft Advisory",
+"affectedZones":[
+"https://api.weather.gov/zones/forecast/PKZ750"
+],
+"headline":"Small Craft Advisory issued December 7 at 3:42PM AKST until December 9 at 5:00AM AKST by NWS Anchorage AK",
+"description":"Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The\nAlaska Peninsula Waters and the Aleutian Islands up to 100 nm out.\n\nWind forecasts reflect the predominant speed and direction\nexpected. Sea forecasts represent an average of the highest\none-third of the combined wind wave and swell height.\n\n.TONIGHT...W wind 15 kt. Seas 8 ft.\n.TUE...W wind 15 kt. Seas 8 ft.\n.TUE NIGHT...NW wind 15 kt increasing to 30 kt after midnight. Seas 7 ft.\n.WED AND WED NIGHT...NW wind 35 kt. Seas 8 ft.\n.THU...SW wind 30 kt. Seas 6 ft.\n.FRI...S wind 25 kt. Seas 9 ft.\n.SAT...SW wind 20 kt. Seas 16 ft.",
+"instruction":null,
+"areaDesc":"Sitkinak to Castle Cape out to 15 NM",
+"senderName":"NWS Anchorage AK",
+"sent":"2026-12-07T15:42:00-09:00",
+"effective":"2026-12-07T15:42:00-09:00",
+"onset":"2026-12-08T05:00:00-09:00",
+"expires":"2026-12-08T04:30:00-09:00",
+"ends":"2026-12-09T05:00:00-09:00",
+"severity":"Minor"
+}
+},
+{
+"geometry":null,
+"properties":{
+"id":"urn:oid:2.49.0.1.840.0.0971ac5f6e001b9522767ec943f597288202f8e5.032.1",
+"status":"Actual",
+"messageType":"Alert",
+"event":"Small Craft Advisory",
+"affectedZones":[
+"https://api.weather.gov/zones/forecast/PKZ761"
+],
+"headline":"Small Craft Advisory issued December 7 at 3:42PM AKST until December 9 at 5:00AM AKST by NWS Anchorage AK",
+"description":"Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The\nAlaska Peninsula Waters and the Aleutian Islands up to 100 nm out.\n\nWind forecasts reflect the predominant speed and direction\nexpected. Sea forecasts represent an average of the highest\none-third of the combined wind wave and swell height.\n\n.TONIGHT...NW wind 10 kt becoming W after midnight. Seas 2 ft.\n.TUE...W wind 15 kt. Seas 3 ft.\n.TUE NIGHT...NW wind 15 kt increasing to 25 kt after midnight.\nSeas 4 ft. Freezing spray.\n.WED AND WED NIGHT...N wind 30 kt. Seas 10 ft.\n.THU...E wind 25 kt. Seas 4 ft.\n.FRI...SE wind 25 kt. Seas 6 ft.\n.SAT...S wind 20 kt. Seas 11 ft.",
+"instruction":null,
+"areaDesc":"Bristol Bay from Port Heiden to Cape Chichagof out to 15 NM",
+"senderName":"NWS Anchorage AK",
+"sent":"2026-12-07T15:42:00-09:00",
+"effective":"2026-12-07T15:42:00-09:00",
+"onset":"2026-12-08T17:00:00-09:00",
+"expires":"2026-12-08T04:30:00-09:00",
+"ends":"2026-12-09T05:00:00-09:00",
+"severity":"Minor"
+}
+},
+{
+"geometry":{
+"type":"Polygon",
+"coordinates":[
+[
+[
+-112.26,
+33.39
+],
+[
+-112.35,
+33.39
+],
+[
+-112.4,
+33.41
+],
+[
+-112.55,
+33.37
+],
+[
+-112.79,
+33.32
+],
+[
+-112.78,
+33.21
+],
+[
+-112.74,
+33.18
+],
+[
+-112.71,
+33.05
+],
+[
+-112.77,
+33.03
+],
+[
+-112.85,
+33.06
+],
+[
+-113.01,
+33.08
+],
+[
+-113.03,
+33.06
+],
+[
+-112.98,
+33.02
+],
+[
+-112.74,
+32.97
+],
+[
+-112.67,
+33
+],
+[
+-112.69,
+33.2
+],
+[
+-112.75,
+33.23
+],
+[
+-112.74,
+33.3
+],
+[
+-112.38,
+33.37
+],
+[
+-112.26,
+33.38
+],
+[
+-112.26,
+33.39
+]
+]
+]
+},
+"properties":{
+"id":"urn:oid:2.49.0.1.840.0.f1087c06111a13387351df3ff1683b16f90821af.001.1",
+"status":"Actual",
+"messageType":"Update",
+"event":"Flood Warning",
+"affectedZones":[
+"https://api.weather.gov/zones/county/AZC013"
+],
+"headline":"Flood Warning issued December 7 at 9:41AM MST until December 10 at 11:00AM MST by NWS Phoenix AZ",
+"description":"* WHAT...Flooding caused by upstream dam release continues.\n\n* WHERE...Maricopa County in south central Arizona...\n\n* WHEN...Until 1100 AM MST Thursday.\n\n* IMPACTS...Flooding of the Gila River downstream of the confluence\nwith the Salt River and adjacent low-lying and flood-prone\nlocations is occurring.\n\n* ADDITIONAL DETAILS...\n- At 916 AM MST, upstream dam releases are causing flooding in the\nwarned area due to last week's heavy rainfall.\n- Flooding is occurring along the Salt and Gila Rivers.\n- Some locations that will experience flooding include...\nGoodyear, Painted Rock Dam, Palo Verde, Liberty and Arlington.\n- - Adjacent farmland and mostly dirt roads and low water\ncrossings along the Gila River from the confluence with the Salt\nRiver downstream to Painted Rock Reservoir.\n- http://www.weather.gov/safety/flood",
+"instruction":"Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe aware of your surroundings and do not drive on flooded roads.",
+"areaDesc":"Maricopa, AZ",
+"senderName":"NWS Phoenix AZ",
+"sent":"2026-12-07T09:41:00-07:00",
+"effective":"2026-12-07T09:41:00-07:00",
+"onset":"2026-12-07T09:41:00-07:00",
+"expires":"2026-12-10T11:00:00-07:00",
+"ends":"2026-12-10T11:00:00-07:00",
+"severity":"Severe"
+}
+},
+{
+"geometry":{
+"type":"Polygon",
+"coordinates":[
+[
+[
+-111.63,
+33.81
+],
+[
+-111.66,
+33.8
+],
+[
+-111.65,
+33.78
+],
+[
+-111.65,
+33.62
+],
+[
+-111.66,
+33.57
+],
+[
+-111.65,
+33.55
+],
+[
+-111.67,
+33.55
+],
+[
+-111.67,
+33.56
+],
+[
+-111.69,
+33.61
+],
+[
+-111.68,
+33.65
+],
+[
+-111.67,
+33.7
+],
+[
+-111.66,
+33.73
+],
+[
+-111.68,
+33.76
+],
+[
+-111.67,
+33.78
+],
+[
+-111.67,
+33.81
+],
+[
+-111.65,
+33.81
+],
+[
+-111.63,
+33.82
+],
+[
+-111.63,
+33.81
+]
+]
+]
+},
+"properties":{
+"id":"urn:oid:2.49.0.1.840.0.5a96278ccfd3b308ec6cc55d3439de7f306bffd2.001.1",
+"status":"Actual",
+"messageType":"Update",
+"event":"Flood Warning",
+"affectedZones":[
+"https://api.weather.gov/zones/county/AZC013"
+],
+"headline":"Flood Warning issued December 7 at 9:41AM MST until December 10 at 11:00AM MST by NWS Phoenix AZ",
+"description":"* WHAT...Flooding caused by upstream dam release continues.\n\n* WHERE...Maricopa County in south central Arizona...\n\n* WHEN...Until 1100 AM MST Thursday.\n\n* IMPACTS...Flooding of rivers, creeks, streams, and other low-lying\nand flood-prone locations is occurring.\n\n* ADDITIONAL DETAILS...\n- At 916 AM MST, upstream releases from Bartlett Dam remain around\n6000 cfs. These releases will continue to make recreation\ndangerous in and along the Verde River.\n- Some locations that will experience flooding include...\nRio Verde and Fort McDowell.\n- http://www.weather.gov/safety/flood",
+"instruction":"Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nFlooding is occurring or is imminent. It is important to know where\nyou are relative to streams, rivers, or creeks which can become\nkillers in heavy rains. Campers and hikers should avoid streams or\ncreeks.",
+"areaDesc":"Maricopa, AZ",
+"senderName":"NWS Phoenix AZ",
+"sent":"2026-12-07T09:41:00-07:00",
+"effective":"2026-12-07T09:41:00-07:00",
+"onset":"2026-12-07T09:41:00-07:00",
+"expires":"2026-12-10T11:00:00-07:00",
+"ends":"2026-12-10T11:00:00-07:00",
+"severity":"Severe"
+}
+},
+{
+"geometry":{
+"type":"Polygon",
+"coordinates":[
+[
+[
+-111.95,
+33.44
+],
+[
+-111.95,
+33.43
+],
+[
+-111.98,
+33.42
+],
+[
+-112.02,
+33.41
+],
+[
+-112.08,
+33.41
+],
+[
+-112.1,
+33.4
+],
+[
+-112.15,
+33.4
+],
+[
+-112.18,
+33.39
+],
+[
+-112.26,
+33.38
+],
+[
+-112.26,
+33.39
+],
+[
+-112.16,
+33.41
+],
+[
+-112.14,
+33.42
+],
+[
+-112.1,
+33.42
+],
+[
+-112.07,
+33.43
+],
+[
+-112.03,
+33.42
+],
+[
+-111.98,
+33.44
+],
+[
+-111.95,
+33.44
+]
+]
+]
+},
+"properties":{
+"id":"urn:oid:2.49.0.1.840.0.de225ca891a7c5fa7836c2cb2feda7900ab04721.001.1",
+"status":"Actual",
+"messageType":"Update",
+"event":"Flood Warning",
+"affectedZones":[
+"https://api.weather.gov/zones/county/AZC013"
+],
+"headline":"Flood Warning issued December 7 at 9:41AM MST until December 10 at 11:00AM MST by NWS Phoenix AZ",
+"description":"* WHAT...Flooding caused by upstream dam release continues.\n\n* WHERE...Maricopa County in south central Arizona...\n\n* WHEN...Until 1100 AM MST Thursday.\n\n* IMPACTS...Flooding of low water crossings across the Salt River\ndownstream of Tempe Town Lake is occurring.\n\n* ADDITIONAL DETAILS...\n- At 916 AM MST, water releases from Tempe Town Lake Dam will\ncontinue to cause flooding in the warned area, impacting low\nwater crossings downstream of Tempe Town Lake.\n- http://www.weather.gov/safety/flood",
+"instruction":"Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.",
+"areaDesc":"Maricopa, AZ",
+"senderName":"NWS Phoenix AZ",
+"sent":"2026-12-07T09:41:00-07:00",
+"effective":"2026-12-07T09:41:00-07:00",
+"onset":"2026-12-07T09:41:00-07:00",
+"expires":"2026-12-10T11:00:00-07:00",
+"ends":"2026-12-10T11:00:00-07:00",
+"severity":"Severe"
+}
+},
+{
+"geometry":{
+"type":"Polygon",
+"coordinates":[
+[
+[
+-111.67,
+33.55
+],
+[
+-111.65,
+33.55
+],
+[
+-111.67,
+33.51
+],
+[
+-111.69,
+33.51
+],
+[
+-111.69,
+33.52
+],
+[
+-111.68,
+33.53
+],
+[
+-111.67,
+33.55
+]
+]
+]
+},
+"properties":{
+"id":"urn:oid:2.49.0.1.840.0.64a21d6f71ef7d2529e514d91c545db592805560.001.1",
+"status":"Actual",
+"messageType":"Update",
+"event":"Flood Warning",
+"affectedZones":[
+"https://api.weather.gov/zones/county/AZC013"
+],
+"headline":"Flood Warning issued December 7 at 9:41AM MST until December 10 at 11:00AM MST by NWS Phoenix AZ",
+"description":"* WHAT...Flooding caused by upstream dam release continues.\n\n* WHERE...Maricopa County in south central Arizona...\n\n* WHEN...Until 1100 AM MST Thursday.\n\n* IMPACTS...Flooding of rivers, creeks, streams, and other low-lying\nand flood-prone locations is occurring.\n\n* ADDITIONAL DETAILS...\n- At 916 AM MST, upstream releases from Bartlett Dam into the Verde\nRiver will continue to make recreation dangerous along the Salt\nRiver down to Granite Reef Dam.\n- Some locations that will experience flooding include...\nRecreational areas along the Salt River between the Verde River\nconfluence and Granite Reef Dam.\n- http://www.weather.gov/safety/flood",
+"instruction":"Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nFlooding is occurring or is imminent. It is important to know where\nyou are relative to streams, rivers, or creeks which can become\nkillers in heavy rains. Campers and hikers should avoid streams or\ncreeks.",
+"areaDesc":"Maricopa, AZ",
+"senderName":"NWS Phoenix AZ",
+"sent":"2026-12-07T09:41:00-07:00",
+"effective":"2026-12-07T09:41:00-07:00",
+"onset":"2026-12-07T09:41:00-07:00",
+"expires":"2026-12-10T11:00:00-07:00",
+"ends":"2026-12-10T11:00:00-07:00",
+"severity":"Severe"
+}
+},
+{
+"geometry":{
+"type":"Polygon",
+"coordinates":[
+[
+[
+-111.69,
+33.52
+],
+[
+-111.69,
+33.51
+],
+[
+-111.73,
+33.48
+],
+[
+-111.8,
+33.48
+],
+[
+-111.86,
+33.44
+],
+[
+-111.89,
+33.43
+],
+[
+-111.91,
+33.43
+],
+[
+-111.91,
+33.44
+],
+[
+-111.89,
+33.44
+],
+[
+-111.86,
+33.45
+],
+[
+-111.84,
+33.47
+],
+[
+-111.81,
+33.49
+],
+[
+-111.8,
+33.5
+],
+[
+-111.78,
+33.5
+],
+[
+-111.75,
+33.49
+],
+[
+-111.7,
+33.52
+],
+[
+-111.69,
+33.52
+]
+]
+]
+},
+"properties":{
+"id":"urn:oid:2.49.0.1.840.0.3dd2d8cba99df2614e2efae649a4499bdca6ef13.001.1",
+"status":"Actual",
+"messageType":"Update",
+"event":"Flood Warning",
+"affectedZones":[
+"https://api.weather.gov/zones/county/AZC013"
+],
+"headline":"Flood Warning issued December 7 at 9:41AM MST until December 10 at 11:00AM MST by NWS Phoenix AZ",
+"description":"* WHAT...Flooding caused by upstream dam release continues.\n\n* WHERE...Maricopa County in south central Arizona...\n\n* WHEN...Until 1100 AM MST Thursday.\n\n* IMPACTS...Flooding of low water crossings across the Salt River\nupstream of Tempe Town Lake is occurring.\n\n* ADDITIONAL DETAILS...\n- At 916 AM MST, water releases from Granite Reef Dam will continue\nto cause flooding in the warned area, impacting low water\ncrossings upstream of Tempe Town Lake.\n- Some locations that will experience flooding include...Salt River\nbetween Granite Reef Dam and Tempe Town Lake.\n- http://www.weather.gov/safety/flood",
+"instruction":"Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.",
+"areaDesc":"Maricopa, AZ",
+"senderName":"NWS Phoenix AZ",
+"sent":"2026-12-07T09:41:00-07:00",
+"effective":"2026-12-07T09:41:00-07:00",
+"onset":"2026-12-07T09:41:00-07:00",
+"expires":"2026-12-10T11:00:00-07:00",
+"ends":"2026-12-10T11:00:00-07:00",
+"severity":"Severe"
+}
+},
+{
+"geometry":null,
+"properties":{
+"id":"urn:oid:2.49.0.1.840.0.c6d412135d0181ef5fde09c206726531d2df430c.002.1",
+"status":"Actual",
+"messageType":"Alert",
+"event":"Small Craft Advisory",
+"affectedZones":[
+"https://api.weather.gov/zones/forecast/PKZ641"
+],
+"headline":"Small Craft Advisory issued December 6 at 12:02AM AKST until December 13 at 5:00PM AKST by NWS Juneau AK",
+"description":"Southeast Alaska Coastal Waters from Dixon Entrance to\nCape Suckling out 100 NM\n\nWind forecasts reflect the predominant speed and direction\nexpected. Seas forecasts represent the average of the highest\none-third of the combined windwave and swell height.\n\nUPDATED\n\n...SMALL CRAFT ADVISORY THROUGH LATE SUNDAY...\n\n.REST OF TONIGHT...SW wind 25 kt. Seas 15 ft.\n.SUN...S wind 25 kt. Seas 14 ft. Rain.\n.SUN NIGHT...S wind 20 kt increasing to 30 kt late. Seas\n14 ft. Rain.\n.MON...S wind 25 kt. Seas 14 ft. SW swell. Rain.\n.MON NIGHT...SW wind 25 kt. Seas 16 ft. SW swell. Rain.\n.TUE...S wind 25 kt. Seas 15 ft.\n.WED...S wind 25 kt. Seas 15 ft.\n.THU...W wind 20 kt. Seas 14 ft.",
+"instruction":null,
+"areaDesc":"Dixon Entrance to Cape Decision out to 15 NM",
+"senderName":"NWS Juneau AK",
+"sent":"2026-12-06T00:02:00-09:00",
+"effective":"2026-12-06T00:02:00-09:00",
+"onset":"2026-12-06T00:00:00-09:00",
+"expires":"2026-12-06T18:15:00-09:00",
+"ends":"2026-12-13T17:00:00-09:00",
+"severity":"Minor"
+}
+},
+{
+"geometry":null,
+"properties":{
+"id":"urn:oid:2.49.0.1.840.0.a64ac374d4a395538a3ffe330ae4e3204a1b4b3c.002.2",
+"status":"Actual",
+"messageType":"Alert",
+"event":"Small Craft Advisory",
+"affectedZones":[
+"https://api.weather.gov/zones/forecast/PKZ750"
+],
+"headline":"Small Craft Advisory issued December 5 at 4:34AM AKST until December 12 at 5:00PM AKST by NWS Anchorage AK",
+"description":"Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The\nAlaska Peninsula Waters and the Aleutian Islands up to 100 nm out.\n\nWind forecasts reflect the predominant speed and direction\nexpected. Sea forecasts represent an average of the highest\none-third of the combined wind wave and swell height.\n\n.TONIGHT...Variable wind 10 kt. Seas 6 ft.\n.SAT...E wind 15 kt becoming SE 25 kt in the afternoon. Seas 6 ft.\n.SAT NIGHT...SE wind 25 kt. Seas 6 ft. Rain.\n.SUN...SE wind 30 kt. Seas 12 ft.\n.SUN NIGHT...SE wind 30 kt. Seas 18 ft.\n.MON...SW wind 20 kt. Seas 12 ft.\n.TUE...W wind 20 kt. Seas 10 ft.\n.WED...NW wind 25 kt. Seas 7 ft.",
+"instruction":null,
+"areaDesc":"Sitkinak to Castle Cape out to 15 NM",
+"senderName":"NWS Anchorage AK",
+"sent":"2026-12-05T04:34:00-09:00",
+"effective":"2026-12-05T04:34:00-09:00",
+"onset":"2026-12-12T05:00:00-09:00",
+"expires":"2026-12-05T17:30:00-09:00",
+"ends":"2026-12-12T17:00:00-09:00",
+"severity":"Minor"
+}
+},
+{
+"geometry":null,
+"properties":{
+"id":"urn:oid:2.49.0.1.840.0.a64ac374d4a395538a3ffe330ae4e3204a1b4b3c.032.2",
+"status":"Actual",
+"messageType":"Alert",
+"event":"Small Craft Advisory",
+"affectedZones":[
+"https://api.weather.gov/zones/forecast/PKZ761"
+],
+"headline":"Small Craft Advisory issued December 5 at 4:34AM AKST until December 12 at 5:00PM AKST by NWS Anchorage AK",
+"description":"Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The\nAlaska Peninsula Waters and the Aleutian Islands up to 100 nm out.\n\nWind forecasts reflect the predominant speed and direction\nexpected. Sea forecasts represent an average of the highest\none-third of the combined wind wave and swell height.\n\n.TONIGHT...SE wind 10 kt. Seas 3 ft.\n.SAT...E wind 25 kt. Seas 3 ft.\n.SAT NIGHT...E wind 25 kt. Seas 3 ft.\n.SUN AND SUN NIGHT...E wind 25 kt. Seas 6 ft.\n.MON...SE wind 15 kt. Seas 3 ft.\n.TUE...NW wind 20 kt. Seas 4 ft.\n.WED...NW wind 25 kt. Seas 6 ft.",
+"instruction":null,
+"areaDesc":"Bristol Bay from Port Heiden to Cape Chichagof out to 15 NM",
+"senderName":"NWS Anchorage AK",
+"sent":"2026-12-05T04:34:00-09:00",
+"effective":"2026-12-05T04:34:00-09:00",
+"onset":"2026-12-12T05:00:00-09:00",
+"expires":"2026-12-05T17:30:00-09:00",
+"ends":"2026-12-12T17:00:00-09:00",
+"severity":"Minor"
+}
+},
+{
+"geometry":null,
+"properties":{
+"id":"urn:oid:2.49.0.1.840.0.a64ac374d4a395538a3ffe330ae4e3204a1b4b3c.031.1",
+"status":"Actual",
+"messageType":"Alert",
+"event":"Small Craft Advisory",
+"affectedZones":[
+"https://api.weather.gov/zones/forecast/PKZ760"
+],
+"headline":"Small Craft Advisory issued December 5 at 4:34AM AKST until December 12 at 5:00PM AKST by NWS Anchorage AK",
+"description":"Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The\nAlaska Peninsula Waters and the Aleutian Islands up to 100 nm out.\n\nWind forecasts reflect the predominant speed and direction\nexpected. Sea forecasts represent an average of the highest\none-third of the combined wind wave and swell height.\n\n.TONIGHT...S wind 10 kt. Seas 4 ft.\n.SAT...SE wind 20 kt becoming E 30 kt in the afternoon. Seas 6 ft.\n.SAT NIGHT...E wind 30 kt. Seas 6 ft.\n.SUN...E wind 30 kt. Seas 8 ft.\n.SUN NIGHT...E wind 35 kt. Seas 10 ft.\n.MON...E wind 15 kt. Seas 6 ft.\n.TUE...NW wind 20 kt. Seas 5 ft.\n.WED...NW wind 25 kt. Seas 7 ft.",
+"instruction":null,
+"areaDesc":"Bristol Bay greater than 15 NM",
+"senderName":"NWS Anchorage AK",
+"sent":"2026-12-05T04:34:00-09:00",
+"effective":"2026-12-05T04:34:00-09:00",
+"onset":"2026-12-12T05:00:00-09:00",
+"expires":"2026-12-05T17:30:00-09:00",
+"ends":"2026-12-12T17:00:00-09:00",
+"severity":"Minor"
+}
+},
+{
+"geometry":null,
+"properties":{
+"id":"urn:oid:2.49.0.1.840.0.a64ac374d4a395538a3ffe330ae4e3204a1b4b3c.009.1",
+"status":"Actual",
+"messageType":"Alert",
+"event":"Gale Warning",
+"affectedZones":[
+"https://api.weather.gov/zones/forecast/PKZ757"
+],
+"headline":"Gale Warning issued December 5 at 4:34AM AKST until December 12 at 5:00PM AKST by NWS Anchorage AK",
+"description":"Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The\nAlaska Peninsula Waters and the Aleutian Islands up to 100 nm out.\n\nWind forecasts reflect the predominant speed and direction\nexpected. Sea forecasts represent an average of the highest\none-third of the combined wind wave and swell height.\n\n.TONIGHT...SE wind 15 kt. Seas 5 ft.\n.SAT...SE wind 25 kt increasing to 40 kt in the afternoon. Seas\n7 ft.\n.SAT NIGHT...SE wind 35 kt becoming S 25 kt after midnight. Seas\n8 ft.\n.SUN...E wind 30 kt. Seas 9 ft.\n.SUN NIGHT...E wind 25 kt. Seas 12 ft.\n.MON...W wind 15 kt. Seas 5 ft.\n.TUE...NW wind 20 kt. Seas 6 ft.\n.WED...NW wind 25 kt. Seas 9 ft.",
+"instruction":null,
+"areaDesc":"Port Heiden to Nelson Lagoon from 15 to 60 NM",
+"senderName":"NWS Anchorage AK",
+"sent":"2026-12-05T04:34:00-09:00",
+"effective":"2026-12-05T04:34:00-09:00",
+"onset":"2026-12-12T05:00:00-09:00",
+"expires":"2026-12-05T17:30:00-09:00",
+"ends":"2026-12-12T17:00:00-09:00",
+"severity":"Moderate"
+}
+},
+{
+"geometry":null,
+"properties":{
+"id":"urn:oid:2.49.0.1.840.0.a64ac374d4a395538a3ffe330ae4e3204a1b4b3c.004.2",
+"status":"Actual",
+"messageType":"Alert",
+"event":"Small Craft Advisory",
+"affectedZones":[
+"https://api.weather.gov/zones/forecast/PKZ752"
+],
+"headline":"Small Craft Advisory issued December 5 at 4:34AM AKST until December 12 at 5:00PM AKST by NWS Anchorage AK",
+"description":"Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The\nAlaska Peninsula Waters and the Aleutian Islands up to 100 nm out.\n\nWind forecasts reflect the predominant speed and direction\nexpected. Sea forecasts represent an average of the highest\none-third of the combined wind wave and swell height.\n\n.TONIGHT...Variable wind 10 kt. Seas 5 ft.\n.SAT...SE wind 30 kt. Seas 9 ft. Rain.\n.SAT NIGHT...S wind 25 kt in the evening becoming variable 10 kt.\nSeas 9 ft.\n.SUN...E wind 30 kt. Seas 15 ft.\n.SUN NIGHT...SW wind 20 kt. Seas 20 ft.\n.MON...W wind 20 kt. Seas 12 ft.\n.TUE THROUGH WED...NW wind 20 kt. Seas 7 ft.",
+"instruction":null,
+"areaDesc":"Castle Cape to Cape Tolstoi out to 15 NM",
+"senderName":"NWS Anchorage AK",
+"sent":"2026-12-05T04:34:00-09:00",
+"effective":"2026-12-05T04:34:00-09:00",
+"onset":"2026-12-12T05:00:00-09:00",
+"expires":"2026-12-05T17:30:00-09:00",
+"ends":"2026-12-12T17:00:00-09:00",
+"severity":"Minor"
+}
+},
+{
+"geometry":null,
+"properties":{
+"id":"urn:oid:2.49.0.1.840.0.a64ac374d4a395538a3ffe330ae4e3204a1b4b3c.004.1",
+"status":"Actual",
+"messageType":"Alert",
+"event":"Small Craft Advisory",
+"affectedZones":[
+"https://api.weather.gov/zones/forecast/PKZ752"
+],
+"headline":"Small Craft Advisory issued December 5 at 4:34AM AKST until December 12 at 5:00PM AKST by NWS Anchorage AK",
+"description":"Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The\nAlaska Peninsula Waters and the Aleutian Islands up to 100 nm out.\n\nWind forecasts reflect the predominant speed and direction\nexpected. Sea forecasts represent an average of the highest\none-third of the combined wind wave and swell height.\n\n.TONIGHT...Variable wind 10 kt. Seas 5 ft.\n.SAT...SE wind 30 kt. Seas 9 ft. Rain.\n.SAT NIGHT...S wind 25 kt in the evening becoming variable 10 kt.\nSeas 9 ft.\n.SUN...E wind 30 kt. Seas 15 ft.\n.SUN NIGHT...SW wind 20 kt. Seas 20 ft.\n.MON...W wind 20 kt. Seas 12 ft.\n.TUE THROUGH WED...NW wind 20 kt. Seas 7 ft.",
+"instruction":null,
+"areaDesc":"Castle Cape to Cape Tolstoi out to 15 NM",
+"senderName":"NWS Anchorage AK",
+"sent":"2026-12-05T04:34:00-09:00",
+"effective":"2026-12-05T04:34:00-09:00",
+"onset":"2026-12-12T05:00:00-09:00",
+"expires":"2026-12-05T17:30:00-09:00",
+"ends":"2026-12-12T17:00:00-09:00",
+"severity":"Minor"
+}
+},
+{
+"geometry":null,
+"properties":{
+"id":"urn:oid:2.49.0.1.840.0.a64ac374d4a395538a3ffe330ae4e3204a1b4b3c.009.2",
+"status":"Actual",
+"messageType":"Alert",
+"event":"Gale Warning",
+"affectedZones":[
+"https://api.weather.gov/zones/forecast/PKZ757"
+],
+"headline":"Gale Warning issued December 5 at 4:34AM AKST until December 12 at 5:00PM AKST by NWS Anchorage AK",
+"description":"Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The\nAlaska Peninsula Waters and the Aleutian Islands up to 100 nm out.\n\nWind forecasts reflect the predominant speed and direction\nexpected. Sea forecasts represent an average of the highest\none-third of the combined wind wave and swell height.\n\n.TONIGHT...SE wind 15 kt. Seas 5 ft.\n.SAT...SE wind 25 kt increasing to 40 kt in the afternoon. Seas\n7 ft.\n.SAT NIGHT...SE wind 35 kt becoming S 25 kt after midnight. Seas\n8 ft.\n.SUN...E wind 30 kt. Seas 9 ft.\n.SUN NIGHT...E wind 25 kt. Seas 12 ft.\n.MON...W wind 15 kt. Seas 5 ft.\n.TUE...NW wind 20 kt. Seas 6 ft.\n.WED...NW wind 25 kt. Seas 9 ft.",
+"instruction":null,
+"areaDesc":"Port Heiden to Nelson Lagoon from 15 to 60 NM",
+"senderName":"NWS Anchorage AK",
+"sent":"2026-12-05T04:34:00-09:00",
+"effective":"2026-12-05T04:34:00-09:00",
+"onset":"2026-12-12T05:00:00-09:00",
+"expires":"2026-12-05T17:30:00-09:00",
+"ends":"2026-12-12T17:00:00-09:00",
+"severity":"Moderate"
+}
+},
+{
+"geometry":null,
+"properties":{
+"id":"urn:oid:2.49.0.1.840.0.a64ac374d4a395538a3ffe330ae4e3204a1b4b3c.031.2",
+"status":"Actual",
+"messageType":"Alert",
+"event":"Small Craft Advisory",
+"affectedZones":[
+"https://api.weather.gov/zones/forecast/PKZ760"
+],
+"headline":"Small Craft Advisory issued December 5 at 4:34AM AKST until December 12 at 5:00PM AKST by NWS Anchorage AK",
+"description":"Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The\nAlaska Peninsula Waters and the Aleutian Islands up to 100 nm out.\n\nWind forecasts reflect the predominant speed and direction\nexpected. Sea forecasts represent an average of the highest\none-third of the combined wind wave and swell height.\n\n.TONIGHT...S wind 10 kt. Seas 4 ft.\n.SAT...SE wind 20 kt becoming E 30 kt in the afternoon. Seas 6 ft.\n.SAT NIGHT...E wind 30 kt. Seas 6 ft.\n.SUN...E wind 30 kt. Seas 8 ft.\n.SUN NIGHT...E wind 35 kt. Seas 10 ft.\n.MON...E wind 15 kt. Seas 6 ft.\n.TUE...NW wind 20 kt. Seas 5 ft.\n.WED...NW wind 25 kt. Seas 7 ft.",
+"instruction":null,
+"areaDesc":"Bristol Bay greater than 15 NM",
+"senderName":"NWS Anchorage AK",
+"sent":"2026-12-05T04:34:00-09:00",
+"effective":"2026-12-05T04:34:00-09:00",
+"onset":"2026-12-12T05:00:00-09:00",
+"expires":"2026-12-05T17:30:00-09:00",
+"ends":"2026-12-12T17:00:00-09:00",
+"severity":"Minor"
+}
+},
+{
+"geometry":null,
+"properties":{
+"id":"urn:oid:2.49.0.1.840.0.a64ac374d4a395538a3ffe330ae4e3204a1b4b3c.032.1",
+"status":"Actual",
+"messageType":"Alert",
+"event":"Small Craft Advisory",
+"affectedZones":[
+"https://api.weather.gov/zones/forecast/PKZ761"
+],
+"headline":"Small Craft Advisory issued December 5 at 4:34AM AKST until December 12 at 5:00PM AKST by NWS Anchorage AK",
+"description":"Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The\nAlaska Peninsula Waters and the Aleutian Islands up to 100 nm out.\n\nWind forecasts reflect the predominant speed and direction\nexpected. Sea forecasts represent an average of the highest\none-third of the combined wind wave and swell height.\n\n.TONIGHT...SE wind 10 kt. Seas 3 ft.\n.SAT...E wind 25 kt. Seas 3 ft.\n.SAT NIGHT...E wind 25 kt. Seas 3 ft.\n.SUN AND SUN NIGHT...E wind 25 kt. Seas 6 ft.\n.MON...SE wind 15 kt. Seas 3 ft.\n.TUE...NW wind 20 kt. Seas 4 ft.\n.WED...NW wind 25 kt. Seas 6 ft.",
+"instruction":null,
+"areaDesc":"Bristol Bay from Port Heiden to Cape Chichagof out to 15 NM",
+"senderName":"NWS Anchorage AK",
+"sent":"2026-12-05T04:34:00-09:00",
+"effective":"2026-12-05T04:34:00-09:00",
+"onset":"2026-12-12T05:00:00-09:00",
+"expires":"2026-12-05T17:30:00-09:00",
+"ends":"2026-12-12T17:00:00-09:00",
+"severity":"Minor"
+}
+},
+{
+"geometry":null,
+"properties":{
+"id":"urn:oid:2.49.0.1.840.0.a64ac374d4a395538a3ffe330ae4e3204a1b4b3c.002.1",
+"status":"Actual",
+"messageType":"Alert",
+"event":"Small Craft Advisory",
+"affectedZones":[
+"https://api.weather.gov/zones/forecast/PKZ750"
+],
+"headline":"Small Craft Advisory issued December 5 at 4:34AM AKST until December 12 at 5:00PM AKST by NWS Anchorage AK",
+"description":"Coastal Waters Forecast for Southwest Alaska+Bristol Bay+The\nAlaska Peninsula Waters and the Aleutian Islands up to 100 nm out.\n\nWind forecasts reflect the predominant speed and direction\nexpected. Sea forecasts represent an average of the highest\none-third of the combined wind wave and swell height.\n\n.TONIGHT...Variable wind 10 kt. Seas 6 ft.\n.SAT...E wind 15 kt becoming SE 25 kt in the afternoon. Seas 6 ft.\n.SAT NIGHT...SE wind 25 kt. Seas 6 ft. Rain.\n.SUN...SE wind 30 kt. Seas 12 ft.\n.SUN NIGHT...SE wind 30 kt. Seas 18 ft.\n.MON...SW wind 20 kt. Seas 12 ft.\n.TUE...W wind 20 kt. Seas 10 ft.\n.WED...NW wind 25 kt. Seas 7 ft.",
+"instruction":null,
+"areaDesc":"Sitkinak to Castle Cape out to 15 NM",
+"senderName":"NWS Anchorage AK",
+"sent":"2026-12-05T04:34:00-09:00",
+"effective":"2026-12-05T04:34:00-09:00",
+"onset":"2026-12-12T05:00:00-09:00",
+"expires":"2026-12-05T17:30:00-09:00",
+"ends":"2026-12-12T17:00:00-09:00",
+"severity":"Minor"
+}
+}
+]
+}

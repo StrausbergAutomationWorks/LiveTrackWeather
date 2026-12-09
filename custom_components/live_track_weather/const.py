@@ -84,6 +84,9 @@ MAP_POLL_S = 1800           # FIRMS regenerates its files hourly (measured), Air
 MAP_STATIC_REFRESH_S = 30 * 86400
 MAP_KEEP_S = 3 * 3600       # the last good file is served this long through failures, then the layer goes
 MAP_POINTS_PATH = f"/api/{DOMAIN}/points"
+# Click text for the US alerts' zones, fetched on a click (contract D12 as amended 2026-12-08, item 367). The path
+# never changes, so the sensor's attributes do not change with the text.
+ZONE_INFO_PATH = f"/api/{DOMAIN}/zone_info"
 MAP_STATIC_STORE_KEY = "saw_firms_static_cells"   # SAW-neutral: a cache of a public dataset
 AIRNOW_DATA_URL = "https://www.airnowapi.org/aq/data/"
 AIRNOW_URL = "https://www.airnowapi.org/aq/observation/current/ziplatlong/"  # the latLong service: 410 since 2026-10-01

@@ -60,6 +60,22 @@ def _round(c: Any) -> Any:
     return c
 
 
+def _utc(t: datetime | None) -> str | None:
+    return t.strftime("%Y-%m-%d %H:%M UTC") if t else None
+
+
+def outlook_info(event: str, level: int, issued: datetime | None, valid: datetime | None,
+                 expire: datetime | None) -> dict[str, str]:
+    """One outlook area's `info` (contract D12, Weather SSOT item 367). It changes only when SPC reissues."""
+    lines = [f"Severe thunderstorm risk, level {level} of 5"]
+    if valid and expire:
+        lines.append(f"Valid {_utc(valid)} to {_utc(expire)}")
+    if issued:
+        lines.append(f"Issued {_utc(issued)}")
+    lines.append("NOAA Storm Prediction Center, Day 1 outlook")
+    return {"title": event, "text": "\n".join(lines)}
+
+
 def empty() -> dict[str, Any]:
     return {"polygons": [], "styles": {}, "level": 0, "risk": None,
             "issued": None, "valid_from": None, "valid_to": None}
@@ -87,7 +103,8 @@ def parse(doc: Any, now: datetime) -> dict[str, Any]:
         event, level, priority = CATEGORIES[cat]
         fill = p.get("fill")
         colour = fill.upper() if isinstance(fill, str) and _HEX.match(fill) else FALLBACK_COLOURS[cat]
-        out["polygons"].append({"event": event, "type": g["type"], "coordinates": _round(g["coordinates"])})
+        out["polygons"].append({"event": event, "type": g["type"], "coordinates": _round(g["coordinates"]),
+                                "info": outlook_info(event, level, issued, valid, expire)})
         out["styles"][event] = {"color": colour, "priority": priority}
         if level > out["level"]:
             out["level"], out["risk"] = level, event

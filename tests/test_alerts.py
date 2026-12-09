@@ -143,8 +143,9 @@ class TestStyles(unittest.TestCase):
 class TestSize(unittest.TestCase):
     def test_live_list_stays_small(self):
         # 390 alerts that night; the list must not grow with forecaster prose.
-        # `records` is for the places (Weather SSOT item 334) and is never published (test_places pins that).
-        published = {k: v for k, v in LIVE.items() if k != "records"}
+        # `records` is for the places (Weather SSOT item 334) and is never published (test_places pins that);
+        # `zone_alerts` and `alert_texts` are the click text, served one key at a time (test_zone_info pins that).
+        published = {k: v for k, v in LIVE.items() if k not in alerts.PRIVATE_KEYS}
         size = len(json.dumps(published, separators=(",", ":")))
         self.assertLess(size, 64 * 1024, size)
 

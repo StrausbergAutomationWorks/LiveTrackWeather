@@ -36,6 +36,7 @@ from .met_coordinator import (MetMarineCoordinator, MetPointCoordinator,
 from .outlook_coordinator import OutlookCoordinator
 from .places_watch import PlaceWatch
 from .storm_coordinator import StormCoordinator
+from .zone_info import ZoneInfoView
 from .shared_map_card import async_offer_map_card, async_withdraw_map_card
 from . import usgs
 from .usgs_coordinator import (QuakeCoordinator, RiverCoordinator, StormReportCoordinator, VolcanoCoordinator,
@@ -103,6 +104,10 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
     if "knmi_view" not in data:
         hass.http.register_view(KnmiTileView())
         data["knmi_view"] = True
+    # Click text for the alerts' zones (item 367): signed in only, answered from what the coordinator holds.
+    if "zone_info_view" not in data:
+        hass.http.register_view(ZoneInfoView())
+        data["zone_info_view"] = True
     key = (entry.options.get(CONF_KNMI_KEY) or "").strip()
     if key:
         relay = KnmiRelay(hass, entry, key)

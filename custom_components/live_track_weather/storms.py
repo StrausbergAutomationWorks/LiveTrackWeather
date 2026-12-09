@@ -460,6 +460,49 @@ def _poly(rings: list, ref: float) -> dict:
     return {"type": "Polygon", "coordinates": [unwrap(r, ref) for r in rings]}
 
 
+# Click text for the storm shapes (contract D12's `info`, Weather SSOT item 367): what the shape is, and the
+# storm's own figures. All of it changes only with an advisory (NHC) or a new fix (EONET), so the attributes stay
+# the same between polls.
+SHAPE_NOTES = {
+    EVENT_CONE: "Where the centre is likely to go. The cone does not show how big the storm is.",
+    EVENT_FORECAST: "Where the centre is forecast to go.",
+    EVENT_PAST: "Where the centre has been.",
+    EVENT_WIND["64"]: "Winds of 64 kt (119 km/h) or more now.",
+    EVENT_WIND["50"]: "Winds of 50 kt (93 km/h) or more now.",
+    EVENT_WIND["34"]: "Winds of 34 kt (63 km/h) or more now.",
+}
+COMPASS = ("N", "NNE", "NE", "ENE", "E", "ESE", "SE", "SSE", "S", "SSW", "SW", "WSW", "W", "WNW", "NW", "NNW")
+
+
+def compass(deg: float) -> str:
+    return COMPASS[int((deg % 360 + 11.25) // 22.5) % 16]
+
+
+def storm_info(s: dict, event: str) -> dict[str, str]:
+    """One storm shape's `info`: the storm's name as the title; the shape, the storm's wind, pressure and
+    motion, the advisory or the time of the last position, and the source."""
+    rec = entity_record(s)
+    a = rec["attrs"]
+    lines = [event]
+    if event in SHAPE_NOTES:
+        lines.append(SHAPE_NOTES[event])
+    kt = s.get("kt")
+    if kt is not None:
+        lines.append(f"Maximum wind {round(kt * KT_KMH)} km/h ({round(kt)} kt)")
+    if a.get("pressure_hpa") is not None:
+        lines.append(f"Pressure {a['pressure_hpa']} hPa")
+    if a.get("course_deg") is not None and a.get("speed_kmh") is not None:
+        lines.append(f"Moving {compass(a['course_deg'])} at {round(a['speed_kmh'])} km/h")
+    t = _parse_time(s.get("time"))
+    when = t.astimezone(timezone.utc).strftime("%Y-%m-%d %H:%M UTC") if t else None
+    if s.get("advisory") is not None:
+        lines.append(f"Advisory {s['advisory']}" + (f", {when}" if when else ""))
+    elif when:
+        lines.append(f"Last position {when}")
+    lines.append(a["attribution"])
+    return {"title": rec["name"][:200], "text": "\n".join(lines)[:4000]}
+
+
 def shapes_for(s: dict, products: dict[str, Any]) -> list[dict]:
     """D12 `polygons` items for one storm, lines included (D15). `products` holds
     the storm's parsed NHC files: cone, forecast, wind, past."""
@@ -478,4 +521,6 @@ def shapes_for(s: dict, products: dict[str, Any]) -> list[dict]:
     if fc and len(fc) >= 2:
         out.append({"event": EVENT_FORECAST, "storm": s["key"], "type": "LineString",
                     "coordinates": unwrap(fc, ref)})
+    for item in out:
+        item["info"] = storm_info(s, item["event"])
     return out

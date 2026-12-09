@@ -20,7 +20,7 @@ from homeassistant.helpers.update_coordinator import CoordinatorEntity
 
 from . import knmi, place_sensors
 from .const import (ATTRIBUTION, DOMAIN, KNMI_ATTRIBUTION, MET_ATTRIBUTION, MET_MARINE_SHAPE_ORDER,
-                    MET_WARNINGS_SHAPE_ORDER, OUTLOOK_SHAPE_ORDER, SPC_ATTRIBUTION)
+                    MET_WARNINGS_SHAPE_ORDER, OUTLOOK_SHAPE_ORDER, SPC_ATTRIBUTION, ZONE_INFO_PATH)
 from .coordinator import WeatherCoordinator
 from .knmi_relay import KnmiRelay
 from .met_coordinator import MetMarineCoordinator, MetWarningsCoordinator
@@ -34,7 +34,7 @@ from .storm_coordinator import StormCoordinator
 SENSOR_KEY = "us_alerts"
 SENSOR_NAME = "US alerts"
 
-LIVE_ATTRS = ("shapes_url", "zones", "polygons", "styles", "updated", "unknown_events")
+LIVE_ATTRS = ("shapes_url", "zones", "polygons", "styles", "updated", "unknown_events", "zone_info_url")
 
 
 async def async_setup_entry(
@@ -99,6 +99,8 @@ class AlertsSensor(CoordinatorEntity[WeatherCoordinator], SensorEntity):
             "styles": d.get("styles", {}),
             "updated": d.get("updated"),
             "unknown_events": d.get("unknown_events", []),
+            # The same on every write: the card asks <zone_info_url>/<key> when a zone is clicked (item 367).
+            "zone_info_url": ZONE_INFO_PATH,
         }
 
 

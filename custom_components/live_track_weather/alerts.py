@@ -22,6 +22,7 @@ filling them would overstate it.
 
 from __future__ import annotations
 
+import re
 from typing import Any
 
 from .places import nws_record
@@ -55,6 +56,97 @@ def round_coords(c, nd: int = 3):
     return [round_coords(x, nd) for x in c]
 
 
+# Click text (contract D12 as amended 2026-12-08, Weather SSOT item 367). The card's limits for an `info`.
+INFO_TITLE_MAX = 200
+INFO_TEXT_MAX = 4000
+ELLIPSIS = "…"
+# What live_list returns that is NOT an attribute of the map's sensor.
+PRIVATE_KEYS = ("records", "zone_alerts", "alert_texts")
+_KEY_RE = re.compile(r"[a-z]{1,16}/[A-Za-z0-9]{1,16}")
+_BLANK = re.compile(r"\n[ \t]*\n")
+# A line starting a list item ('* ', '- ') or a forecast period ('.TONIGHT...') starts a new line.
+_ITEM = re.compile(r"[*-] |\.[A-Z]")
+# NWS wraps at about 69 characters, so a line this long was wrapped; a shorter one ended where the writer meant.
+WRAP_MIN = 50
+
+
+def valid_key(key: Any) -> bool:
+    """A shape key as the view takes it from a path, 'forecast/ILZ014', and nothing else."""
+    return isinstance(key, str) and _KEY_RE.fullmatch(key) is not None
+
+
+def cut(text: str, limit: int) -> str:
+    """At most `limit` characters; a cut text ends with an ellipsis."""
+    return text if len(text) <= limit else text[:limit - 1].rstrip() + ELLIPSIS
+
+
+def unwrap(text: Any) -> str:
+    """NWS wraps its text at about 69 characters. A line NWS wrapped is joined to the next, so the popup wraps
+    them to its own width; the blank lines between paragraphs stay, a short line keeps its break, and a list item
+    or a forecast period starts a new line."""
+    if not isinstance(text, str):
+        return ""
+    out = []
+    for para in _BLANK.split(text.replace("\r\n", "\n").strip()):
+        lines: list[str] = []
+        prev = 0
+        for raw in para.split("\n"):
+            line = raw.strip()
+            if not line:
+                continue
+            if lines and prev >= WRAP_MIN and not _ITEM.match(line):
+                lines[-1] += " " + line
+            else:
+                lines.append(line)
+            prev = len(raw.rstrip())
+        if lines:
+            out.append("\n".join(lines))
+    return "\n\n".join(out)
+
+
+def _headline(props: dict[str, Any], event: str) -> str:
+    """NWS's own headline (event, issued, until and office, in local time); without one, the event and office."""
+    h = props.get("headline")
+    if isinstance(h, str) and h.strip():
+        return " ".join(h.split())
+    sender = props.get("senderName")
+    return f"{event} by {sender.strip()}" if isinstance(sender, str) and sender.strip() else event
+
+
+def alert_text(props: dict[str, Any], event: str) -> str:
+    """One alert's click text: the headline, then the description and the instructions, unwrapped."""
+    parts = [_headline(props, event), unwrap(props.get("description")), unwrap(props.get("instruction"))]
+    return "\n\n".join(p for p in parts if p)
+
+
+def polygon_info(props: dict[str, Any], event: str) -> dict[str, str]:
+    """A storm-based polygon's short click text, which rides in the attributes: the headline and the area named.
+    Both change only when the alert does, so the attributes stay the same between polls."""
+    area = props.get("areaDesc")
+    lines = [_headline(props, event)]
+    if isinstance(area, str) and area.strip():
+        lines.append(" ".join(area.split()))
+    return {"title": cut(event, INFO_TITLE_MAX), "text": cut("\n".join(lines), INFO_TEXT_MAX)}
+
+
+def zone_answer(live: dict[str, Any], key: str) -> dict[str, str] | None:
+    """What the zone_info view answers for one key of `zones`, or None (the view answers 404). The title is the
+    event drawn on the key, and how many more alerts name it; the text is every alert naming the key, highest
+    NWS priority first, cut at the card's 4,000 characters."""
+    event = (live.get("zones") or {}).get(key)
+    if event is None:
+        return None
+    texts = live.get("alert_texts") or []
+    items = [texts[i] for i in (live.get("zone_alerts") or {}).get(key, ()) if 0 <= i < len(texts)]
+    items.sort(key=lambda a: (a["priority"], a["event"] != event, a["sent"], a["id"]))
+    title = event if len(items) <= 1 else f"{event}, and {len(items) - 1} more"
+    answer = {"title": cut(title, INFO_TITLE_MAX)}
+    text = cut("\n\n".join(a["text"] for a in items), INFO_TEXT_MAX)
+    if text:
+        answer["text"] = text
+    return answer
+
+
 def live_list(doc: dict[str, Any], colours: dict[str, dict[str, Any]]) -> dict[str, Any]:
     """The live list for one /alerts/active document.
 
@@ -66,6 +158,8 @@ def live_list(doc: dict[str, Any], colours: dict[str, dict[str, Any]]) -> dict[s
     records: list[dict[str, Any]] = []
     count = 0
     unknown: set[str] = set()
+    zone_alerts: dict[str, list[int]] = {}
+    texts: list[dict[str, Any]] = []
 
     for feat in doc.get("features", []):
         props = feat.get("properties") or {}
@@ -84,12 +178,20 @@ def live_list(doc: dict[str, Any], colours: dict[str, dict[str, Any]]) -> dict[s
                 "event": event,
                 "type": geom["type"],
                 "coordinates": round_coords(geom["coordinates"]),
+                "info": polygon_info(props, event),
             })
             continue
+        # Click text (item 367): kept here and served one key at a time on a click, never published.
+        index = len(texts)
+        texts.append({"event": event, "priority": style["priority"], "sent": props.get("sent") or "",
+                      "id": props.get("id") or "", "text": alert_text(props, event)})
         for url in props.get("affectedZones") or []:
             key = zone_key(url)
             if key is None:
                 continue
+            named = zone_alerts.setdefault(key, [])
+            if not named or named[-1] != index:
+                named.append(index)
             held = zones.get(key)
             if held is None or style["priority"] < styles[held]["priority"]:
                 zones[key] = event
@@ -108,4 +210,7 @@ def live_list(doc: dict[str, Any], colours: dict[str, dict[str, Any]]) -> dict[s
         "updated": doc.get("updated"),
         # Not an attribute of the map's sensor: read by the places (places.py), never published as is.
         "records": records,
+        # Not attributes either: the click text, which the zone_info view reads one key at a time (zone_answer).
+        "zone_alerts": zone_alerts,
+        "alert_texts": texts,
     }

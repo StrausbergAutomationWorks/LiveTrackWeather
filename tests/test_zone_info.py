@@ -21,6 +21,7 @@ ol = load("outlook")
 COLOURS = json.loads((COMP / "data" / "nws_hazard_colours.json").read_text(encoding="utf-8"))["events"]
 DOC = json.loads((FIXTURES / "alerts_active_text_20261209T0458Z.json").read_text(encoding="utf-8"))
 LIVE = alerts.live_list(DOC, COLOURS)
+LEN_PKZ641 = 2589   # 3,733 before each repeated paragraph was shown once (2026-12-09)
 OLD = alerts.live_list(json.loads((FIXTURES / "alerts_active_20261005T2358Z.json").read_text(encoding="utf-8")),
                        COLOURS)
 
@@ -55,7 +56,10 @@ class TestZoneAnswerOnARealNight(unittest.TestCase):
         last_gale = a["text"].rindex("Gale Warning issued")
         first_sca = a["text"].index("Small Craft Advisory issued")
         self.assertLess(last_gale, first_sca)
-        self.assertEqual(len(a["text"]), 3733)
+        self.assertEqual(a["text"].count("Gale Warning issued") + a["text"].count("Small Craft Advisory issued"), 5)
+        # the waters' name and the seas note stand once, under the first headline (each repeated paragraph once)
+        self.assertEqual(a["text"].count("Wind forecasts reflect the predominant speed"), 1)
+        self.assertEqual(len(a["text"]), LEN_PKZ641)
 
     def test_a_key_with_one_alert(self):
         a = alerts.zone_answer(LIVE, "forecast/MNZ001")
@@ -128,7 +132,7 @@ class TestZoneAnswerRules(unittest.TestCase):
         self.assertEqual(alerts.zone_answer(lv, "forecast/ILZ014")["text"], "earlier\n\nlater")
 
     def test_text_cut_at_4000_with_an_ellipsis(self):
-        lv = live(*[alert("Gale Warning", headline=f"h{i}", description="x" * 2000) for i in range(3)])
+        lv = live(*[alert("Gale Warning", headline=f"h{i}", description=str(i) * 2000) for i in range(3)])
         t = alerts.zone_answer(lv, "forecast/ILZ014")["text"]
         self.assertEqual(len(t), 4000)
         self.assertTrue(t.endswith("\u2026"))
@@ -150,6 +154,34 @@ class TestZoneAnswerRules(unittest.TestCase):
         f["geometry"] = {"type": "Polygon", "coordinates": [[[-88, 41], [-87, 41], [-87, 42], [-88, 41]]]}
         lv = live(f)
         self.assertEqual((lv["zones"], lv["zone_alerts"], lv["alert_texts"]), ({}, {}, []))
+
+
+class TestRepeatedParagraphs(unittest.TestCase):
+    def test_a_repeated_paragraph_stands_once_under_the_first_headline(self):
+        self.assertEqual(alerts.merge_texts(["A\n\nsame\n\nown a", "B\n\nsame\n\nown b"]),
+                         "A\n\nsame\n\nown a\n\nB\n\nown b")
+
+    def test_an_alert_whose_text_is_all_repeated_keeps_its_headline(self):
+        self.assertEqual(alerts.merge_texts(["A\n\np\n\nq", "B\n\nq\n\np"]), "A\n\np\n\nq\n\nB")
+
+    def test_headlines_are_never_dropped(self):
+        self.assertEqual(alerts.merge_texts(["Same head\n\nx", "Same head\n\ny"]), "Same head\n\nx\n\nSame head\n\ny")
+        self.assertEqual(alerts.merge_texts(["Only a headline", "x\n\nOnly a headline"]),
+                         "Only a headline\n\nx\n\nOnly a headline")
+        self.assertEqual(alerts.merge_texts([]), "")
+
+    def test_two_alerts_of_one_product(self):
+        same = "* WHAT...Waves.\n\n* WHERE...Coast."
+        lv = live(alert("Coastal Flood Advisory", headline="cfa", description=same),
+                  alert("Beach Hazards Statement", headline="bhs", description=same))
+        self.assertEqual(alerts.zone_answer(lv, "forecast/ILZ014")["text"],
+                         "cfa\n\n* WHAT...Waves.\n\n* WHERE...Coast.\n\nbhs")
+
+    def test_no_paragraph_twice_in_any_answer_on_a_real_night(self):
+        heads = {t["text"].split("\n\n")[0] for t in LIVE["alert_texts"]}
+        for key in LIVE["zones"]:
+            paras = [p for p in alerts.zone_answer(LIVE, key)["text"].split("\n\n") if p not in heads]
+            self.assertEqual(len(paras), len(set(paras)), key)
 
 
 class TestKeysAndText(unittest.TestCase):

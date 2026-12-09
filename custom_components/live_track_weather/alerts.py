@@ -129,10 +129,24 @@ def polygon_info(props: dict[str, Any], event: str) -> dict[str, str]:
     return {"title": cut(event, INFO_TITLE_MAX), "text": cut("\n".join(lines), INFO_TEXT_MAX)}
 
 
+def merge_texts(texts: list[str]) -> str:
+    """The alerts' texts one after another: each alert's headline always, then only its paragraphs not already
+    shown above. NWS often writes one product for two hazards, so the second alert repeats the first's text word
+    for word (126 of the 132 keys with more than one alert, 2026-12-09 05:14Z), so each repeated paragraph is
+    shown once."""
+    seen: set[str] = set()
+    parts = []
+    for t in texts:
+        head, *body = t.split("\n\n")
+        parts.append("\n\n".join([head] + [b for b in body if b not in seen]))
+        seen.update(body)
+    return "\n\n".join(parts)
+
+
 def zone_answer(live: dict[str, Any], key: str) -> dict[str, str] | None:
     """What the zone_info view answers for one key of `zones`, or None (the view answers 404). The title is the
     event drawn on the key, and how many more alerts name it; the text is every alert naming the key, highest
-    NWS priority first, cut at the card's 4,000 characters."""
+    NWS priority first, each repeated paragraph shown once, cut at the card's 4,000 characters."""
     event = (live.get("zones") or {}).get(key)
     if event is None:
         return None
@@ -141,7 +155,7 @@ def zone_answer(live: dict[str, Any], key: str) -> dict[str, str] | None:
     items.sort(key=lambda a: (a["priority"], a["event"] != event, a["sent"], a["id"]))
     title = event if len(items) <= 1 else f"{event}, and {len(items) - 1} more"
     answer = {"title": cut(title, INFO_TITLE_MAX)}
-    text = cut("\n\n".join(a["text"] for a in items), INFO_TEXT_MAX)
+    text = cut(merge_texts([a["text"] for a in items]), INFO_TEXT_MAX)
     if text:
         answer["text"] = text
     return answer

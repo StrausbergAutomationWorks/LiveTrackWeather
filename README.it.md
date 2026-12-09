@@ -24,7 +24,7 @@ dettaglio ([dove funziona](#dove-funziona)).
 > meteo e pericoli. Manca il tuo? [Suggeriscilo](#aiutaci-a-farlo-crescere),
 > o aggiungilo tu: ti aiuteremo a farlo.
 
-**Stato: 0.1.6, pubblicato.** Nel catalogo del Marketplace ([installalo più
+**Stato: 0.1.7, pubblicato.** Nel catalogo del Marketplace ([installalo più
 sotto](#installazione-passo-dopo-passo)).
 
 Opera originale di StrausbergAutomationWorks. Non affiliato a, né approvato
@@ -349,7 +349,8 @@ regola `- domain: geo_location` in più per ogni fonte.
   il movimento del radar, i fulmini e le nuvole. La scelta di ogni spettatore
   viene conservata nel suo browser.
 * **Clicca** su un indicatore, un'area, una linea o un punto per saperne di
-  più.
+  più. Un indicatore o un punto sopra un'area riceve il clic; l'area non apre
+  nulla.
 * La **scheda filtro** (`custom:live-track-map-filter-card`) può nascondere le
   stazioni delle Svalbard, come **Observed weather (MET Norway)**.
 * Il riconoscimento di ogni fonte compare nella riga di attribuzione della
@@ -405,10 +406,17 @@ non l'intera contea. Non si imposta alcuna posizione: la mappa mostra ciò che
 circa 3,6 MB) arrivano con ogni versione e ogni browser li scarica una volta
 per versione.
 
+**Clicca** su un'area di allerta per leggere tutte le allerte che la
+riguardano, la più importante per prima: titolo, descrizione e istruzioni di
+ciascuna, in inglese; un paragrafo che due allerte condividono compare una sola
+volta. La mappa chiede il testo al tuo Home Assistant al momento del clic,
+dalle allerte che ha già; nient'altro viene salvato. Un'allerta con un poligono
+proprio mostra il suo titolo e la sua area.
+
 **Sensore `US alerts`**: il numero di allerte attive; i suoi attributi portano
 l'elenco che la mappa disegna (`zones`, `polygons`, `styles`, `updated`,
 `shapes_url`), che cambia quasi a ogni interrogazione e non viene registrato
-nello storico.
+nello storico, e `zone_info_url`, dove la mappa chiede il testo di un'area.
 
 ### Cicloni tropicali: uragani, tifoni, cicloni
 
@@ -427,6 +435,10 @@ classe, il vento, la pressione e il movimento.
   NASA: l'indicatore e la traiettoria passata. Una tempesta la cui ultima
   posizione ha più di 24 ore non viene mostrata.
 
+Clicca sul cono, sulla traiettoria o su un'area di vento di una tempesta per
+vedere cosa mostra, con il vento, la pressione, il movimento e l'ultimo
+bollettino della tempesta.
+
 Gli indicatori sono `geo_location.storm_<id>` (`geo_location.storm_ep222026`),
 con gli attributi `storm_class`, `storm_category` (TD, TS, H1-H5, PT),
 `max_wind_kmh`, `pressure_hpa`, `course_deg`, `speed_kmh`, `last_seen`,
@@ -442,7 +454,8 @@ possono verificarsi temporali violenti, da 1 Marginal, 2 Slight, 3 Enhanced,
 **Sensore `Severe weather outlook`**: il rischio più alto in qualsiasi punto
 degli Stati Uniti oggi, da 0 a 5, registrato perché possa guidare
 un'automazione; attributi `risk`, `issued`, `valid_from`, `valid_to`. L'area
-dei temporali ordinari non viene disegnata.
+dei temporali ordinari non viene disegnata. Clicca su un'area per il suo
+livello e le ore in cui vale.
 
 ### Terremoti
 

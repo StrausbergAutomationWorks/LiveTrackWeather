@@ -24,7 +24,7 @@ y Svalbard son los que tienen más detalle ([dónde funciona](#dónde-funciona))
 > meteorológicos y peligros. ¿Falta el tuyo? [Sugiérelo](#ayúdanos-a-hacerlo-crecer),
 > o añádelo tú mismo: te ayudaremos a hacerlo.
 
-**Estado: 0.1.6, publicado.** En el catálogo del Marketplace ([instálalo más
+**Estado: 0.1.7, publicado.** En el catálogo del Marketplace ([instálalo más
 abajo](#instalación-paso-a-paso)).
 
 Obra original de StrausbergAutomationWorks. Sin relación con, ni respaldo de,
@@ -350,7 +350,8 @@ regla `- domain: geo_location` más por cada fuente.
   meteorológico, el movimiento del radar, los rayos y las nubes. La elección de
   cada espectador se guarda en su propio navegador.
 * **Haz clic** en un marcador, una zona, una línea o un punto para leer sobre
-  él.
+  él. Un marcador o un punto encima de una zona recibe el clic; la zona no
+  abre nada.
 * La **tarjeta de filtro** (`custom:live-track-map-filter-card`) puede ocultar
   las estaciones de Svalbard, como **Observed weather (MET Norway)**.
 * El crédito de cada fuente aparece en la línea de atribución del mapa
@@ -405,10 +406,17 @@ ninguna ubicación: el mapa muestra lo que hay en pantalla. Los contornos de las
 zonas (11.651, simplificados a unos 500 m, unos 3,6 MB) vienen con cada versión
 y cada navegador los descarga una vez por versión.
 
+**Haz clic** en una zona de aviso para leer todos los avisos que tiene, el más
+importante primero: el titular, la descripción y las instrucciones de cada uno,
+en inglés; un párrafo que comparten dos avisos se muestra una sola vez. El mapa
+pide el texto a tu propio Home Assistant al hacer clic, de los avisos que ya
+tiene; no se guarda nada más. Un aviso con polígono propio muestra su titular
+y su zona.
+
 **Sensor `US alerts`**: el número de avisos activos; sus atributos llevan la
 lista que dibuja el mapa (`zones`, `polygons`, `styles`, `updated`,
 `shapes_url`), que cambia en casi cada consulta y no se guarda en el
-historial.
+historial, y `zone_info_url`, donde el mapa pide el texto de una zona.
 
 ### Ciclones tropicales: huracanes, tifones, ciclones
 
@@ -427,6 +435,10 @@ movimiento.
   EONET de la NASA: el marcador y la trayectoria pasada. No se muestra una
   tormenta cuya última posición tenga más de 24 horas.
 
+Haz clic en el cono, la trayectoria o una zona de viento de una tormenta para
+ver qué muestra, con el viento, la presión, el movimiento y el último aviso de
+la tormenta.
+
 Los marcadores son `geo_location.storm_<id>` (`geo_location.storm_ep222026`),
 con los atributos `storm_class`, `storm_category` (TD, TS, H1-H5, PT),
 `max_wind_kmh`, `pressure_hpa`, `course_deg`, `speed_kmh`, `last_seen`,
@@ -442,7 +454,8 @@ darse tormentas severas hoy, de 1 Marginal, 2 Slight, 3 Enhanced, 4 Moderate a
 **Sensor `Severe weather outlook`**: el riesgo más alto en cualquier parte de EE. UU. hoy, de 0
 a 5, registrado para que pueda activar una automatización; atributos `risk`,
 `issued`, `valid_from`, `valid_to`. No se dibuja la zona de tormentas
-ordinarias.
+ordinarias. Haz clic en una zona para ver su nivel y las horas en que es
+válida.
 
 ### Terremotos
 

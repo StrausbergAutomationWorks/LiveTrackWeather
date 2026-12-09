@@ -23,7 +23,7 @@ detaljeret ([hvor den virker](#hvor-den-virker)).
 > [Foreslå det](#hjælp-den-med-at-vokse), eller tilføj det selv: vi hjælper
 > dig med det.
 
-**Status: 0.1.6, udgivet.** I Marketplaces katalog ([installer den
+**Status: 0.1.7, udgivet.** I Marketplaces katalog ([installer den
 nedenfor](#installation-trin-for-trin)).
 
 Eget værk af StrausbergAutomationWorks. Ikke tilknyttet eller godkendt af
@@ -339,7 +339,8 @@ Andre Live Track-moduler kommer i `entity_filter` på samme måde: én regel
   radarbevægelse, lyn og skyer. Hver seers valg gemmes i vedkommendes egen
   browser.
 * **Klik** på en markør, et område, en linje eller en prik for at læse om
-  den.
+  den. En markør eller prik oven på et område får klikket; området åbner
+  intet.
 * **Filterkortet** (`custom:live-track-map-filter-card`) kan skjule
   stationerne på Svalbard, som **Observed weather (MET Norway)**.
 * Hver kildes kreditering står i kortets attributionslinje, så længe dens data
@@ -394,10 +395,16 @@ Der vælges intet sted: kortet viser det, der er på skærmen. Zonernes omrids
 (11.651, forenklet til omkring 500 m, omkring 3,6 MB) følger med hver udgivelse
 og hentes én gang pr. udgivelse af hver browser.
 
+**Klik** på et varselsområde for at læse alle varsler der, det vigtigste
+først: hvert varsels overskrift, beskrivelse og anvisninger, på engelsk, og et
+afsnit, som to varsler deler, vises kun én gang. Kortet henter teksten fra din
+egen Home Assistant ved klikket, fra de varsler, den allerede har; intet
+yderligere gemmes. Et varsel med sit eget polygon viser overskrift og område.
+
 **Sensor `US alerts`**: antallet af aktive varsler; dens attributter
 indeholder den liste, kortet tegner (`zones`, `polygons`, `styles`, `updated`,
 `shapes_url`), som skifter ved næsten hver hentning og ikke gemmes i
-historikken.
+historikken, og `zone_info_url`, hvor kortet henter et områdes tekst.
 
 ### Tropiske cykloner: orkaner, tyfoner, cykloner
 
@@ -415,6 +422,9 @@ for klasse, vind, lufttryk og bevægelse.
   EONET: markøren og den tilbagelagte bane. En storm, hvis seneste position er
   over 24 timer gammel, vises ikke.
 
+Klik på en storms kegle, bane eller vindområde for at se, hvad det viser, og
+stormens vind, tryk, bevægelse og seneste meddelelse.
+
 Markørerne er `geo_location.storm_<id>` (`geo_location.storm_ep222026`), med
 attributterne `storm_class`, `storm_category` (TD, TS, H1-H5, PT),
 `max_wind_kmh`, `pressure_hpa`, `course_deg`, `speed_kmh`, `last_seen`,
@@ -429,7 +439,8 @@ kraftige tordenbyger i dag, fra 1 Marginal, 2 Slight, 3 Enhanced, 4 Moderate
 til 5 High, i centrets egne farver, under varslerne. **Sensor `Severe weather
 outlook`**: den højeste risiko nogen steder i USA i dag, 0 til 5, gemt, så den
 kan styre en automatisering; attributter `risk`, `issued`, `valid_from`,
-`valid_to`. Området med almindelige tordenbyger tegnes ikke.
+`valid_to`. Området med almindelige tordenbyger tegnes ikke. Klik på et
+område for dets niveau og de timer, det gælder.
 
 ### Jordskælv
 

@@ -24,7 +24,7 @@ am ausführlichsten sind die USA, Norwegen und Svalbard abgedeckt
 > Gefahren hinzu. Fehlt Ihres? [Schlagen Sie es vor](#helfen-sie-mit-es-zu-erweitern),
 > oder fügen Sie es selbst hinzu: Wir helfen Ihnen dabei.
 
-**Status: 0.1.6, veröffentlicht.** Im Katalog des Marketplace ([Installation
+**Status: 0.1.7, veröffentlicht.** Im Katalog des Marketplace ([Installation
 unten](#installation-schritt-für-schritt)).
 
 Eigenes Werk von StrausbergAutomationWorks. Nicht verbunden mit oder
@@ -354,7 +354,8 @@ Andere Live-Track-Module kommen genauso in `entity_filter`: eine weitere Regel
   Wetterradar, Radarbewegung, Blitze und Wolken. Die Wahl jedes Betrachters
   wird in seinem eigenen Browser gespeichert.
 * **Klicken** Sie auf eine Markierung, eine Fläche, eine Linie oder einen
-  Punkt, um mehr darüber zu lesen.
+  Punkt, um mehr darüber zu lesen. Liegt eine Markierung oder ein Punkt auf
+  einer Fläche, erhalten sie den Klick; die Fläche öffnet nichts.
 * Die **Filterkarte** (`custom:live-track-map-filter-card`) kann die Stationen
   auf Svalbard ausblenden, als **Observed weather (MET Norway)**.
 * Der Nachweis jeder Quelle erscheint in der Attributionszeile der Karte,
@@ -411,10 +412,18 @@ Bildschirm ist. Die Zonenumrisse (11.651, auf etwa 500 m vereinfacht, etwa
 3,6 MB) werden mit jeder Veröffentlichung ausgeliefert und von jedem Browser
 einmal pro Veröffentlichung heruntergeladen.
 
+**Klicken** Sie auf ein Warngebiet, um alle Warnungen dort zu lesen, die
+wichtigste zuerst: Schlagzeile, Beschreibung und Anweisungen jeder Warnung, auf
+Englisch; ein Absatz, den zwei Warnungen teilen, erscheint nur einmal. Die
+Karte holt den Text beim Klick von Ihrem eigenen Home Assistant, aus den
+Warnungen, die er bereits hat; nichts weiter wird gespeichert. Eine Warnung
+mit eigenem Polygon zeigt ihre Schlagzeile und ihr Gebiet.
+
 **Sensor `US alerts`**: die Zahl der aktiven Warnungen; seine Attribute
 enthalten die Liste, die die Karte zeichnet (`zones`, `polygons`, `styles`,
 `updated`, `shapes_url`), die sich bei fast jeder Abfrage ändert und nicht im
-Verlauf gespeichert wird.
+Verlauf gespeichert wird, und `zone_info_url`, wo die Karte den Text eines
+Gebiets abfragt.
 
 ### Tropische Wirbelstürme: Hurrikane, Taifune, Zyklone
 
@@ -433,6 +442,10 @@ Sie Klasse, Wind, Luftdruck und Zugrichtung.
   NASA: die Markierung und die bisherige Zugbahn. Ein Sturm, dessen letzte
   Position älter als 24 Stunden ist, wird nicht gezeigt.
 
+Klicken Sie auf den Kegel, die Bahn oder ein Windfeld eines Sturms, um zu
+sehen, was es zeigt, dazu Wind, Luftdruck, Zugrichtung und letzte Meldung des
+Sturms.
+
 Die Markierungen sind `geo_location.storm_<id>` (`geo_location.storm_ep222026`),
 mit den Attributen `storm_class`, `storm_category` (TD, TS, H1-H5, PT),
 `max_wind_kmh`, `pressure_hpa`, `course_deg`, `speed_kmh`, `last_seen`,
@@ -448,7 +461,8 @@ schwere Gewitter auftreten können, von 1 Marginal, 2 Slight, 3 Enhanced,
 **Sensor `Severe weather outlook`**: das höchste Risiko irgendwo in den USA
 heute, 0 bis 5, aufgezeichnet, damit es eine Automation auslösen kann;
 Attribute `risk`, `issued`, `valid_from`, `valid_to`. Das Gebiet allgemeiner
-Gewitter wird nicht gezeichnet.
+Gewitter wird nicht gezeichnet. Ein Klick auf ein Gebiet zeigt seine Stufe
+und die Stunden, in denen es gilt.
 
 ### Erdbeben
 

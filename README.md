@@ -23,7 +23,7 @@ the most detail ([where it works](#where-it-works)).
 > services and hazards. Is yours missing? [Suggest it](#help-it-grow), or add
 > it yourself: we will help you do it.
 
-**Status: 0.1.6, released.** In the Marketplace's catalog ([install it
+**Status: 0.1.7, released.** In the Marketplace's catalog ([install it
 below](#install-it-step-by-step)).
 
 Original work by StrausbergAutomationWorks. Not affiliated with, or endorsed
@@ -333,7 +333,8 @@ Other Live Track modules go in `entity_filter` the same way: one more
   forecasts, earthquakes, earthquake shaking, storm reports, winter reports,
   fire detections, air-quality sites, weather radar, radar motion, lightning
   and clouds. Each viewer's choice is kept in their own browser.
-* **Click** a marker, an area, a line or a dot to read about it.
+* **Click** a marker, an area, a line or a dot to read about it. A marker or
+  dot on top of an area takes the click; the area opens nothing.
 * The **filter card** (`custom:live-track-map-filter-card`) can hide the
   Svalbard stations, as **Observed weather (MET Norway)**.
 * Each source's credit appears in the map's attribution line while its data
@@ -384,9 +385,16 @@ polygon, not the whole county. No location is set: the map shows what is on
 screen. The zone outlines (11,651, simplified to about 500 m, about 3.6 MB)
 ship with each release and are downloaded once per release by each browser.
 
+**Click** an alert area to read every alert on it, highest priority first:
+each one's headline, description and instructions, with a paragraph that two
+alerts share shown once. The map asks your own Home Assistant for the text at
+the click, from the alerts it already holds; nothing more is stored. A
+warning with its own polygon shows its headline and area.
+
 **Sensor `US alerts`**: the number of active alerts; its attributes carry the
 list the map draws (`zones`, `polygons`, `styles`, `updated`, `shapes_url`),
-which change on nearly every poll and are not recorded in history.
+which change on nearly every poll and are not recorded in history, and
+`zone_info_url`, where the map asks for an area's text.
 
 ### Tropical cyclones: hurricanes, typhoons, cyclones
 
@@ -402,6 +410,9 @@ its class, wind, pressure and movement.
   EONET: the marker and the past track. A storm whose last fix is more than 24
   hours old is not shown.
 
+Click a storm's cone, track or wind area for what it shows, and the storm's
+wind, pressure, motion and latest advisory.
+
 Markers are `geo_location.storm_<id>` (`geo_location.storm_ep222026`), with
 attributes `storm_class`, `storm_category` (TD, TS, H1-H5, PT), `max_wind_kmh`,
 `pressure_hpa`, `course_deg`, `speed_kmh`, `last_seen`, `advisory_number` and
@@ -416,7 +427,8 @@ thunderstorms may happen today, from 1 Marginal, 2 Slight, 3 Enhanced, 4
 Moderate to 5 High, in the Center's own colours, beneath the alerts.
 **Sensor `Severe weather outlook`**: the highest risk anywhere in the US today,
 0 to 5, recorded so it can drive an automation; attributes `risk`, `issued`,
-`valid_from`, `valid_to`. The general-thunderstorm area is not drawn.
+`valid_from`, `valid_to`. The general-thunderstorm area is not drawn. Click an area for its
+level and the hours it is valid.
 
 ### Earthquakes
 

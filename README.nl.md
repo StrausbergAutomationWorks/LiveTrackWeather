@@ -24,7 +24,7 @@ wereld; de VS, Noorwegen en Spitsbergen zijn het meest gedetailleerd gedekt
 > gevaren toe. Ontbreekt de jouwe? [Stel het voor](#help-het-groeien), of voeg
 > het zelf toe: we helpen je daarbij.
 
-**Status: 0.1.6, uitgebracht.** In de catalogus van de Marketplace ([installeer
+**Status: 0.1.7, uitgebracht.** In de catalogus van de Marketplace ([installeer
 het hieronder](#installeren-stap-voor-stap)).
 
 Eigen werk van StrausbergAutomationWorks. Niet verbonden met, of
@@ -346,7 +346,8 @@ regel `- domain: geo_location` voor elke bron.
   luchtkwaliteitsstations, weerradar, radarbeweging, bliksem en wolken. De
   keuze van elke kijker wordt in zijn eigen browser bewaard.
 * **Klik** op een markering, een gebied, een lijn of een stip om erover te
-  lezen.
+  lezen. Een markering of stip boven op een gebied krijgt de klik; het gebied
+  opent niets.
 * De **filterkaart** (`custom:live-track-map-filter-card`) kan de stations op
   Spitsbergen verbergen, als **Observed weather (MET Norway)**.
 * De bronvermelding van elke bron verschijnt in de attributieregel van de
@@ -403,10 +404,18 @@ ingesteld: de kaart toont wat er op het scherm staat. De zonecontouren
 (11.651, vereenvoudigd tot ongeveer 500 m, ongeveer 3,6 MB) worden met elke
 release meegeleverd en door elke browser één keer per release gedownload.
 
+**Klik** op een waarschuwingsgebied om alle waarschuwingen daar te lezen, de
+belangrijkste eerst: van elke de kop, de beschrijving en de instructies, in het
+Engels; een alinea die twee waarschuwingen delen, staat er maar één keer. De
+kaart vraagt de tekst bij de klik op aan je eigen Home Assistant, uit de
+waarschuwingen die die al heeft; verder wordt niets opgeslagen. Een
+waarschuwing met een eigen polygoon toont haar kop en gebied.
+
 **Sensor `US alerts`**: het aantal actieve waarschuwingen; de attributen
 bevatten de lijst die de kaart tekent (`zones`, `polygons`, `styles`,
 `updated`, `shapes_url`), die bij bijna elke opvraging verandert en niet in de
-geschiedenis wordt opgeslagen.
+geschiedenis wordt opgeslagen, en `zone_info_url`, waar de kaart de tekst van
+een gebied opvraagt.
 
 ### Tropische cyclonen: orkanen, tyfoons, cyclonen
 
@@ -424,6 +433,10 @@ posttropisch grijs. Beweeg erover voor klasse, wind, luchtdruk en beweging.
   NASA: de markering en de afgelegde baan. Een storm waarvan de laatste positie
   ouder is dan 24 uur, wordt niet getoond.
 
+Klik op de kegel, de baan of een windgebied van een storm om te zien wat het
+toont, met de wind, de luchtdruk, de beweging en het laatste bericht van de
+storm.
+
 Markeringen zijn `geo_location.storm_<id>` (`geo_location.storm_ep222026`),
 met de attributen `storm_class`, `storm_category` (TD, TS, H1-H5, PT),
 `max_wind_kmh`, `pressure_hpa`, `course_deg`, `speed_kmh`, `last_seen`,
@@ -439,7 +452,8 @@ vandaag zware onweersbuien kunnen voorkomen, van 1 Marginal, 2 Slight,
 de waarschuwingen. **Sensor `Severe weather outlook`**: het hoogste risico
 ergens in de VS vandaag, 0 tot 5, opgeslagen zodat het een automatisering kan
 aansturen; attributen `risk`, `issued`, `valid_from`, `valid_to`. Het gebied
-met gewoon onweer wordt niet getekend.
+met gewoon onweer wordt niet getekend. Klik op een gebied voor het niveau en
+de uren waarin het geldt.
 
 ### Aardbevingen
 

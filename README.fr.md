@@ -26,7 +26,7 @@ les États-Unis, la Norvège et le Svalbard sont couverts avec le plus de détai
 > [Proposez-le](#aidez-le-à-grandir), ou ajoutez-le vous-même : nous vous
 > aiderons à le faire.
 
-**État : 0.1.6, publié.** Dans le catalogue du Marketplace ([l'installer
+**État : 0.1.7, publié.** Dans le catalogue du Marketplace ([l'installer
 ci-dessous](#installation-pas-à-pas)).
 
 Œuvre originale de StrausbergAutomationWorks. Sans lien avec, ni approbation
@@ -353,7 +353,8 @@ règle `- domain: geo_location` de plus pour chaque source.
   radar météo, le mouvement du radar, la foudre et les nuages. Le choix de
   chaque spectateur est gardé dans son propre navigateur.
 * **Cliquez** sur un marqueur, une zone, une ligne ou un point pour en savoir
-  plus.
+  plus. Un marqueur ou un point posé sur une zone prend le clic ; la zone
+  n'ouvre rien.
 * La **carte de filtre** (`custom:live-track-map-filter-card`) peut masquer
   les stations du Svalbard, sous le nom **Observed weather (MET Norway)**.
 * Le crédit de chaque source apparaît dans la ligne d'attribution de la carte
@@ -410,10 +411,18 @@ est à l'écran. Les contours des zones (11 651, simplifiés à environ 500 m,
 environ 3,6 Mo) sont livrés avec chaque version et téléchargés une fois par
 version par chaque navigateur.
 
+**Cliquez** sur une zone d'alerte pour lire toutes les alertes qui la
+concernent, la plus importante d'abord : le titre, la description et les
+consignes de chacune, en anglais ; un paragraphe commun à deux alertes n'est
+montré qu'une fois. La carte demande le texte à votre propre Home Assistant au
+clic, à partir des alertes qu'il détient déjà ; rien de plus n'est enregistré.
+Une alerte à polygone propre montre son titre et sa zone.
+
 **Capteur `US alerts`** : le nombre d'alertes actives ; ses attributs portent
 la liste que dessine la carte (`zones`, `polygons`, `styles`, `updated`,
 `shapes_url`), qui change à presque chaque interrogation et n'est pas
-enregistrée dans l'historique.
+enregistrée dans l'historique, et `zone_info_url`, où la carte demande le texte
+d'une zone.
 
 ### Cyclones tropicaux : ouragans, typhons, cyclones
 
@@ -432,6 +441,10 @@ déplacement.
   NASA : le marqueur et la trajectoire passée. Une tempête dont la dernière
   position date de plus de 24 heures n'est pas affichée.
 
+Cliquez sur le cône, la trajectoire ou une zone de vent d'une tempête pour
+voir ce qu'il montre, avec le vent, la pression, le déplacement et le dernier
+bulletin de la tempête.
+
 Les marqueurs sont `geo_location.storm_<id>` (`geo_location.storm_ep222026`),
 avec les attributs `storm_class`, `storm_category` (TD, TS, H1-H5, PT),
 `max_wind_kmh`, `pressure_hpa`, `course_deg`, `speed_kmh`, `last_seen`,
@@ -447,7 +460,8 @@ violents peuvent se produire aujourd'hui, de 1 Marginal, 2 Slight, 3 Enhanced,
 **Capteur `Severe weather outlook`** : le risque le plus élevé aux États-Unis
 aujourd'hui, de 0 à 5, enregistré pour pouvoir déclencher une automatisation ;
 attributs `risk`, `issued`, `valid_from`, `valid_to`. La zone d'orages
-ordinaires n'est pas dessinée.
+ordinaires n'est pas dessinée. Cliquez sur une zone pour son niveau et ses
+heures de validité.
 
 ### Séismes
 

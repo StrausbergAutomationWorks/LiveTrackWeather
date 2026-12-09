@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 DOMAIN = "live_track_weather"
-VERSION = "0.1.6"
+VERSION = "0.1.7"
 
 USER_AGENT = (
     f"LiveTrackWeather/{VERSION} "

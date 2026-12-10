@@ -24,9 +24,12 @@ Water:
     it, unknown. NOAA there is not trusted either way (Lee 2026-11-18): it reads the North Sea and the Channel as
     land (TT and NOAA agree on the sea floor) and Jericho and coastal Kirkenes as water (NOAA's world grid dips
     below zero at coasts).
-On water "Elevation at X" shows the surface: the land value, or 0 where that is negative (the sea floor of a shallow
-sea, Kartverket's depth). ! A lake below sea level reached only through Terrain Tiles (the Dead Sea, the Caspian)
-would show 0, not its surface: not handled.
+On water "Elevation at X" shows the surface. On the sea (Kartverket's "Havflate", or GeoNames naming a sea where only
+Terrain Tiles answered) that is 0 (decided 2026-12-09): the tiles read +6 m in Adventfjorden off Longyearbyen, 58 m deep
+by NOAA (MEASURED 2026-12-09, Weather SSOT 9.6), and the sea floor in shallow seas. Where 3DEP or NRCan answered and
+NOAA's rule says water it may be a lake, so it is the land value (Lake Ontario 74.8), or 0 where that is negative.
+! A lake below sea level reached only through Terrain Tiles (the Dead Sea, the Caspian) would show 0, not its
+surface: not handled.
 """
 
 from __future__ import annotations
@@ -258,7 +261,8 @@ def decide(land: dict[str, Any] | None, noaa_m: float | None, noaa_ok: bool, sea
                                    else "NOAA has no depth here")
     out["on_water"] = on_water
     if on_water:
-        out["m"] = land["m"] if land["m"] > 0 else 0.0
+        # Decided 2026-12-09: the sea's surface is 0; only a lake (3DEP or NRCan, water by NOAA) keeps its own height.
+        out["m"] = land["m"] if src in (SRC_3DEP, SRC_NRCAN) and land["m"] > 0 else 0.0
         if depth is not None:
             out.update(depth_m=round(depth, 1), depth_source=depth_src)
         out["sea"] = sea

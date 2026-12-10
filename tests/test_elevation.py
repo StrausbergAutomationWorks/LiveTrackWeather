@@ -182,7 +182,8 @@ class TestDecide(unittest.TestCase):
         oslo = decide(el.parse_kartverket(fx("kartverket", "oslo")), noaa("oslofjord"))
         self.assertEqual((oslo["m"], oslo["on_water"], oslo["resolution_m"]), (4.9, False, 1.0), "NOAA not used")
         dry = decide({"m": 3.0, "resolution_m": None, "source": "kartverket", "water": True})
-        self.assertEqual((dry["on_water"], dry["depth_m"], dry["depth_reason"]), (True, None, "Kartverket gives no depth here"))
+        self.assertEqual((dry["m"], dry["on_water"], dry["depth_m"], dry["depth_reason"]),
+                         (0.0, True, None, "Kartverket gives no depth here"), "Havflate is the sea: its surface is 0")
 
     def test_terrain_only_needs_geonames(self):
         ns = terrain("north_sea")
@@ -198,6 +199,19 @@ class TestDecide(unittest.TestCase):
         self.assertEqual((d["on_water"], d["depth_m"], d["depth_reason"]), (True, None, "NOAA's depth service did not answer"))
         d = decide(ns, 2.0, sea="North Sea", sea_ok=True, gn=True)
         self.assertEqual((d["on_water"], d["depth_m"], d["depth_reason"]), (True, None, "NOAA has no depth here"))
+
+    def test_the_sea_surface_is_zero(self):
+        # MEASURED 2026-12-09 (Weather SSOT 9.6): Adventfjorden off Longyearbyen, Terrain Tiles +6, NOAA -58,
+        # GeoNames "Greenland Sea". Decided 2026-12-09: on the sea the elevation shows 0, not the tiles' value.
+        adv = {"m": 6.0, "resolution_m": None, "source": "aws_terrain_tiles"}
+        d = decide(adv, -58.0, sea="Greenland Sea", sea_ok=True, gn=True)
+        self.assertEqual((d["m"], d["on_water"], d["depth_m"], d["sea"]), (0.0, True, 58.0, "Greenland Sea"))
+        d = decide(adv, None, noaa_ok=False, sea="Greenland Sea", sea_ok=True, gn=True)
+        self.assertEqual((d["m"], d["on_water"]), (0.0, True), "0 with no depth too")
+        lake = decide({"m": 175.9, "resolution_m": 1.0, "source": "usgs_3dep"}, -150.0)
+        self.assertEqual((lake["m"], lake["on_water"]), (175.9, True), "a lake by 3DEP keeps its surface")
+        lake = decide({"m": 75.0, "resolution_m": None, "source": "nrcan_cdem"}, -150.0)
+        self.assertEqual((lake["m"], lake["on_water"]), (75.0, True), "a lake by NRCan keeps its surface")
 
     def test_terrain_only_land_is_never_water_by_noaa(self):
         # MEASURED: the approved NOAA rule would call these water (Lee 2026-11-18: GeoNames decides here instead).

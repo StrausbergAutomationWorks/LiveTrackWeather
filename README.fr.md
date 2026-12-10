@@ -145,6 +145,12 @@ forts à proximité et (avec une clé) les feux de forêt.
 Pas dans la liste ? [Dites-le-nous](#aidez-le-à-grandir). Là où un service
 météo publie ses alertes ou ses données ouvertement, nous étudierons son ajout.
 
+⛔ **Non disponible en Russie et en Biélorussie.** La configuration est
+refusée, et une installation déjà configurée ne démarre pas, lorsque le pays de
+Home Assistant est la Russie ou la Biélorussie, ou que le domicile se trouve
+dans l'un des deux. Un domicile en Crimée ou dans tout autre territoire occupé
+de l'Ukraine n'est pas refusé en raison de son emplacement.
+
 ---
 
 ## Les autres modules de Live Track

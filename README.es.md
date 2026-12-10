@@ -144,6 +144,12 @@ una clave) de incendios forestales.
 meteorológico publique sus avisos o datos de forma abierta, estudiaremos
 añadirlo.
 
+⛔ **No disponible en Rusia ni en Bielorrusia.** La configuración se rechaza,
+y una instalación ya configurada no se inicia, cuando el país de Home Assistant
+es Rusia o Bielorrusia, o la ubicación de casa está en alguno de los dos. Una
+casa en Crimea o en cualquier otro territorio ocupado de Ucrania no se rechaza
+por su ubicación.
+
 ---
 
 ## Parte de Live Track: los demás módulos

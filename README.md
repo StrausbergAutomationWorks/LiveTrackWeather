@@ -139,6 +139,11 @@ key) wildfires.
 Not on the list? [Tell us](#help-it-grow). Where a weather service publishes
 its warnings or data openly, we will look at adding it.
 
+⛔ **Not available in Russia or Belarus.** Setup is declined, and an
+installation already set up does not start, when Home Assistant's country is
+Russia or Belarus, or the home location is inside either. A home in Crimea or
+any other occupied territory of Ukraine is not declined by its location.
+
 ---
 
 ## Part of Live Track: the other modules

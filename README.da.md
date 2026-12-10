@@ -140,6 +140,12 @@ Ikke på listen? [Sig det til os](#hjælp-den-med-at-vokse). Hvor en
 vejrtjeneste offentliggør sine varsler eller data åbent, ser vi på at tilføje
 den.
 
+⛔ **Ikke tilgængelig i Rusland og Belarus.** Opsætningen afvises, og en
+installation, der allerede er sat op, starter ikke, når landet i Home
+Assistant er Rusland eller Belarus, eller hjemmets placering ligger i et af
+dem. Et hjem på Krim eller i et andet besat område af Ukraine afvises ikke på
+grund af sin placering.
+
 ---
 
 ## En del af Live Track: de andre moduler

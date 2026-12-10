@@ -144,6 +144,12 @@ Nicht in der Liste? [Sagen Sie es uns](#helfen-sie-mit-es-zu-erweitern). Wo
 ein Wetterdienst seine Warnungen oder Daten offen veröffentlicht, prüfen wir,
 ob wir ihn hinzufügen können.
 
+⛔ **Nicht verfügbar in Russland und Belarus.** Die Einrichtung wird
+abgelehnt, und eine bereits eingerichtete Installation startet nicht, wenn das
+Land in Home Assistant Russland oder Belarus ist oder der Heimstandort in einem
+der beiden liegt. Ein Zuhause auf der Krim oder in einem anderen besetzten
+Gebiet der Ukraine wird wegen seines Standorts nicht abgelehnt.
+
 ---
 
 ## Teil von Live Track: die anderen Module

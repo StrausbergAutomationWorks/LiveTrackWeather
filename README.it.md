@@ -144,6 +144,12 @@ Non è nell'elenco? [Diccelo](#aiutaci-a-farlo-crescere). Dove un servizio
 meteo pubblica apertamente le sue allerte o i suoi dati, valuteremo di
 aggiungerlo.
 
+⛔ **Non disponibile in Russia e Bielorussia.** La configurazione viene
+rifiutata, e un'installazione già configurata non si avvia, quando il paese di
+Home Assistant è la Russia o la Bielorussia, o la posizione di casa si trova in
+uno dei due. Una casa in Crimea o in qualsiasi altro territorio occupato
+dell'Ucraina non viene rifiutata per la sua posizione.
+
 ---
 
 ## Parte di Live Track: gli altri moduli

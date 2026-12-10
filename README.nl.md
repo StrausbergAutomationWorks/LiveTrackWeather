@@ -144,6 +144,12 @@ Staat het er niet bij? [Laat het ons weten](#help-het-groeien). Waar een
 weerdienst zijn waarschuwingen of gegevens openlijk publiceert, kijken we of
 we die kunnen toevoegen.
 
+⛔ **Niet beschikbaar in Rusland en Belarus.** Het instellen wordt
+geweigerd, en een installatie die al is ingesteld start niet, als het land in
+Home Assistant Rusland of Belarus is, of de thuislocatie in een van beide ligt.
+Een woning op de Krim of in een ander bezet gebied van Oekraïne wordt niet
+geweigerd vanwege de locatie.
+
 ---
 
 ## Onderdeel van Live Track: de andere modules

@@ -19,6 +19,16 @@ ulorianartunut nakkutigai.
 
 **Killiffik: 0.1.9, saqqummiussaq.**
 
+> ⛔ **Ikke tilgængelig i Rusland og Belarus.** Opsætningen afvises, når landet
+> i Home Assistant er Rusland eller Belarus, eller hjemmet ligger der. Et hjem
+> på Krim eller i et andet besat område af Ukraine afvises ikke på grund af sin
+> placering.
+>
+> **Not available in Russia or Belarus.** Setup is declined when Home
+> Assistant's country is Russia or Belarus, or the home is there. A home in
+> Crimea or any other occupied territory of Ukraine is not declined by its
+> location.
+
 > **I vækst, og åben for idéer.** Vi tilføjer flere lande, vejrtjenester og
 > farer. Mangler dit? [Foreslå det](#forslag-og-hjælp--suggestions-and-help),
 > eller tilføj det selv: vi hjælper dig med det.

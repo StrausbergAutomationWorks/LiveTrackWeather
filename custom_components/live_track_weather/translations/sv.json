@@ -8,7 +8,8 @@
     },
     "abort": {
       "already_configured": "Live Track Weather är redan konfigurerat.",
-      "single_instance_allowed": "Live Track Weather är redan konfigurerat."
+      "single_instance_allowed": "Live Track Weather är redan konfigurerat.",
+      "area_unavailable": "Эта интеграция недоступна для установок в вашем регионе.\nЦя інтеграція недоступна для установок у вашому регіоні."
     }
   },
   "options": {
@@ -146,6 +147,11 @@
         "canada": "Kanada",
         "world": "Hela världen (endast bränder)"
       }
+    }
+  },
+  "exceptions": {
+    "area_unavailable": {
+      "message": "Эта интеграция недоступна для установок в вашем регионе.\nЦя інтеграція недоступна для установок у вашому регіоні."
     }
   }
 }

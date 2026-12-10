@@ -1,7 +1,7 @@
 # Attribution
 
 Live Track Weather reads public weather and hazard data at runtime, and ships
-three data files of its own. Every entity carries an `attribution` with the
+four data files of its own. Every entity carries an `attribution` with the
 credit line for its source, which Home Assistant shows in the entity's details,
 and the Live Track map card shows each source's credit in its attribution line
 while that source's data are on screen. If you show this data to others, for
@@ -17,6 +17,7 @@ None of these organisations made or endorsed this integration.
 | `custom_components/live_track_weather/www/nws_zones.json.gz` | US National Weather Service county, zone, marine and fire-weather zone shapefiles (<https://www.weather.gov/gis/>), simplified to about 500 m | US Government work |
 | `custom_components/live_track_weather/data/nws_hazard_colours.json` | the National Weather Service's hazard colour table | US Government work |
 | `custom_components/live_track_weather/data/volcano_threat_zones.json.gz` | USGS National Volcanic Threat Layer (2024) | CC0 |
+| `custom_components/live_track_weather/data/declined_area.json.gz` | [Natural Earth](https://www.naturalearthdata.com/) 1:10m admin-0 countries, Ukraine point of view (version 5.1.1): Russia and Belarus, less 10 km along every land border, simplified; used only to decline installations there | Public domain |
 | `custom_components/live_track_weather/frontend/live-track-map-card.js` | [LiveTrackMapCard](https://github.com/StrausbergAutomationWorks/LiveTrackMapCard) release, vendored byte for byte; derived from [nathan-gs/ha-map-card](https://github.com/nathan-gs/ha-map-card) | MIT; the bundle keeps the licence notices of the code it includes (Leaflet and others) |
 
 ## Read at runtime, with no key

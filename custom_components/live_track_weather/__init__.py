@@ -19,13 +19,16 @@ from __future__ import annotations
 
 import hashlib
 import json
+import logging
 from pathlib import Path
 
 from homeassistant.components.http import StaticPathConfig
 from homeassistant.config_entries import ConfigEntry
-from homeassistant.const import Platform
-from homeassistant.core import HomeAssistant
+from homeassistant.const import EVENT_CORE_CONFIG_UPDATE, Platform
+from homeassistant.core import Event, HomeAssistant
+from homeassistant.exceptions import ConfigEntryError
 
+from . import decline
 from .const import CONF_FROST_ID, CONF_KNMI_KEY, COLOURS_FILE, DOMAIN, SHAPES_DIR, SHAPES_FILE
 from .coordinator import WeatherCoordinator
 from .firemap_coordinator import AirSitesMap, FireMap, PointsView
@@ -47,6 +50,7 @@ from .usgs_coordinator import (QuakeCoordinator, RiverCoordinator, StormReportCo
 PLATFORMS: list[Platform] = [Platform.SENSOR, Platform.GEO_LOCATION, Platform.BINARY_SENSOR, Platform.WEATHER]
 
 HERE = Path(__file__).parent
+_LOGGER = logging.getLogger(__name__)
 
 
 def _read_static() -> tuple[str, dict]:
@@ -57,6 +61,11 @@ def _read_static() -> tuple[str, dict]:
 
 
 async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
+    # Installations in Russia and Belarus are declined (decline.py): checked before anything else, on every
+    # start of an existing entry, so it refuses to load.
+    if why := await decline.async_declined(hass):
+        _LOGGER.warning("Not available for installations in this area (%s); not loaded", why)
+        raise ConfigEntryError(translation_domain=DOMAIN, translation_key="area_unavailable")
     data = hass.data.setdefault(DOMAIN, {})
     if "shapes_url" not in data:
         # A route cannot be removed from HA's web server, so register it once
@@ -156,6 +165,14 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
     data[f"{entry.entry_id}_places"] = watch
     await hass.config_entries.async_forward_entry_setups(entry, PLATFORMS)
     entry.async_on_unload(entry.add_update_listener(_async_update_listener))
+
+    async def _core_config_changed(_event: Event) -> None:
+        # A running entry stops when the country or home location is changed to a declined one: the reload
+        # meets the check above and does not load again.
+        if await decline.async_declined(hass):
+            hass.config_entries.async_schedule_reload(entry.entry_id)
+
+    entry.async_on_unload(hass.bus.async_listen(EVENT_CORE_CONFIG_UPDATE, _core_config_changed))
     return True
 
 

@@ -8,7 +8,8 @@
     },
     "abort": {
       "already_configured": "Live Track Weather er þegar uppsett.",
-      "single_instance_allowed": "Live Track Weather er þegar uppsett."
+      "single_instance_allowed": "Live Track Weather er þegar uppsett.",
+      "area_unavailable": "Эта интеграция недоступна для установок в вашем регионе.\nЦя інтеграція недоступна для установок у вашому регіоні."
     }
   },
   "options": {
@@ -146,6 +147,11 @@
         "canada": "Kanada",
         "world": "Allur heimurinn (aðeins eldar)"
       }
+    }
+  },
+  "exceptions": {
+    "area_unavailable": {
+      "message": "Эта интеграция недоступна для установок в вашем регионе.\nЦя інтеграція недоступна для установок у вашому регіоні."
     }
   }
 }

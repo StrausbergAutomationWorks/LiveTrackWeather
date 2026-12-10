@@ -8,7 +8,8 @@
     },
     "abort": {
       "already_configured": "Live Track Weather on jo määritetty.",
-      "single_instance_allowed": "Live Track Weather on jo määritetty."
+      "single_instance_allowed": "Live Track Weather on jo määritetty.",
+      "area_unavailable": "Эта интеграция недоступна для установок в вашем регионе.\nЦя інтеграція недоступна для установок у вашому регіоні."
     }
   },
   "options": {
@@ -146,6 +147,11 @@
         "canada": "Kanada",
         "world": "Koko maailma (vain palot)"
       }
+    }
+  },
+  "exceptions": {
+    "area_unavailable": {
+      "message": "Эта интеграция недоступна для установок в вашем регионе.\nЦя інтеграція недоступна для установок у вашому регіоні."
     }
   }
 }

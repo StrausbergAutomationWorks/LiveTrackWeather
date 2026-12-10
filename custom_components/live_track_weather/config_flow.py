@@ -52,6 +52,7 @@ from .const import (
     OPTION_PAGES,
     WATCH_DOMAINS,
 )
+from . import decline
 from .hazards import FIRE_KM_DEFAULT, SMOKE_AQI_DEFAULT
 from .places import DEFAULT_THRESHOLD, THRESHOLDS
 
@@ -83,6 +84,9 @@ class LiveTrackWeatherFlow(ConfigFlow, domain=DOMAIN):
     VERSION = 1
 
     async def async_step_user(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
+        # Installations in Russia and Belarus are declined (decline.py).
+        if await decline.async_declined(self.hass):
+            return self.async_abort(reason="area_unavailable")
         await self.async_set_unique_id(DOMAIN)
         self._abort_if_unique_id_configured()
         if user_input is not None:

@@ -103,6 +103,10 @@ class TestCasesAgainstEcCodes(unittest.TestCase):
         self.assertEqual(len(automatic), 1)
         self.assertIn("air_temperature_k", automatic[0])
 
+    def test_dwd_optical_range_as_visibility(self):
+        self.assertTrue(all("visibility_m" in r for r in self.decoded["de_dwd_local_descriptors.bufr"]))
+        self.assertEqual(self.decoded["de_dwd_local_automatic.bufr"][0]["visibility_m"], 6054)
+
     def test_without_local_tables_dwd_fails(self):
         plain = bufr_obs.new_decoder(tables_local_dir=str(FIXTURES / "no_such_folder"))
         with self.assertRaises(Exception):

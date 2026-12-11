@@ -39,6 +39,7 @@
    "relative_humidity": 95.9,
    "snow_depth_m": 0.0,
    "station_name": "Emden",
+   "visibility_m": 6054,
    "wind_direction_deg": 10,
    "wind_gust_ms": 8.1,
    "wind_speed_ms": 5.6000000000000005,
@@ -57,6 +58,7 @@
    "minute": 30,
    "month": 12,
    "station_name": "Helgoland",
+   "visibility_m": 32114,
    "wmo_block": 10,
    "wmo_station": 15,
    "year": 2026
@@ -71,6 +73,7 @@
    "month": 12,
    "precipitation_kg_m2": 0.0,
    "station_name": "List auf Sylt",
+   "visibility_m": 45583,
    "wmo_block": 10,
    "wmo_station": 20,
    "year": 2026
@@ -85,6 +88,7 @@
    "month": 12,
    "precipitation_kg_m2": 0.5,
    "station_name": "Schleswig",
+   "visibility_m": 19115,
    "wmo_block": 10,
    "wmo_station": 35,
    "year": 2026
@@ -99,6 +103,7 @@
    "month": 12,
    "precipitation_kg_m2": 0.4,
    "station_name": "Fehmarn",
+   "visibility_m": 30772,
    "wmo_block": 10,
    "wmo_station": 55,
    "year": 2026
@@ -113,6 +118,7 @@
    "month": 12,
    "precipitation_kg_m2": 0.1,
    "station_name": "Hamburg-Fuhlsbuettel",
+   "visibility_m": 39107,
    "wmo_block": 10,
    "wmo_station": 147,
    "year": 2026
@@ -127,6 +133,7 @@
    "month": 12,
    "precipitation_kg_m2": 0.5,
    "station_name": "Schwerin",
+   "visibility_m": 24500,
    "wmo_block": 10,
    "wmo_station": 162,
    "year": 2026
@@ -141,6 +148,7 @@
    "month": 12,
    "precipitation_kg_m2": 0.4,
    "station_name": "Greifswald",
+   "visibility_m": 17765,
    "wmo_block": 10,
    "wmo_station": 184,
    "year": 2026
@@ -155,6 +163,7 @@
    "month": 12,
    "precipitation_kg_m2": 0.7000000000000001,
    "station_name": "Emden",
+   "visibility_m": 18650,
    "wmo_block": 10,
    "wmo_station": 200,
    "year": 2026
@@ -169,6 +178,7 @@
    "month": 12,
    "precipitation_kg_m2": 0.2,
    "station_name": "Bremen",
+   "visibility_m": 20978,
    "wmo_block": 10,
    "wmo_station": 224,
    "year": 2026
@@ -183,6 +193,7 @@
    "month": 12,
    "precipitation_kg_m2": 1.4000000000000001,
    "station_name": "Neuruppin-Alt Ruppin",
+   "visibility_m": 6483,
    "wmo_block": 10,
    "wmo_station": 271,
    "year": 2026
@@ -197,6 +208,7 @@
    "month": 12,
    "precipitation_kg_m2": 0.0,
    "station_name": "Hannover",
+   "visibility_m": 50935,
    "wmo_block": 10,
    "wmo_station": 338,
    "year": 2026
@@ -211,6 +223,7 @@
    "month": 12,
    "precipitation_kg_m2": 0.0,
    "station_name": "Magdeburg",
+   "visibility_m": 73797,
    "wmo_block": 10,
    "wmo_station": 361,
    "year": 2026
@@ -225,6 +238,7 @@
    "month": 12,
    "precipitation_kg_m2": -0.1,
    "station_name": "Lindenberg",
+   "visibility_m": 2769,
    "wmo_block": 10,
    "wmo_station": 393,
    "year": 2026
@@ -239,6 +253,7 @@
    "month": 12,
    "precipitation_kg_m2": 4.1000000000000005,
    "station_name": "Duesseldorf",
+   "visibility_m": 69748,
    "wmo_block": 10,
    "wmo_station": 400,
    "year": 2026
@@ -253,6 +268,7 @@
    "month": 12,
    "precipitation_kg_m2": 0.0,
    "station_name": "Leipzig/Halle",
+   "visibility_m": 54213,
    "wmo_block": 10,
    "wmo_station": 469,
    "year": 2026
@@ -267,6 +283,7 @@
    "month": 12,
    "precipitation_kg_m2": 0.1,
    "station_name": "Dresden-Klotzsche",
+   "visibility_m": 75000,
    "wmo_block": 10,
    "wmo_station": 488,
    "year": 2026
@@ -281,6 +298,7 @@
    "month": 12,
    "precipitation_kg_m2": 0.1,
    "station_name": "Nuerburg-Barweiler",
+   "visibility_m": 13314,
    "wmo_block": 10,
    "wmo_station": 506,
    "year": 2026
@@ -295,6 +313,7 @@
    "month": 12,
    "precipitation_kg_m2": 0.0,
    "station_name": "Meiningen",
+   "visibility_m": 75000,
    "wmo_block": 10,
    "wmo_station": 548,
    "year": 2026
@@ -309,6 +328,7 @@
    "month": 12,
    "precipitation_kg_m2": -0.1,
    "station_name": "Frankfurt/Main",
+   "visibility_m": 72723,
    "wmo_block": 10,
    "wmo_station": 637,
    "year": 2026
@@ -323,6 +343,7 @@
    "month": 12,
    "precipitation_kg_m2": 0.1,
    "station_name": "Hof",
+   "visibility_m": 5095,
    "wmo_block": 10,
    "wmo_station": 685,
    "year": 2026
@@ -337,6 +358,7 @@
    "month": 12,
    "precipitation_kg_m2": 0.1,
    "station_name": "Stuttgart-Echterding",
+   "visibility_m": 32622,
    "wmo_block": 10,
    "wmo_station": 738,
    "year": 2026
@@ -351,6 +373,7 @@
    "month": 12,
    "precipitation_kg_m2": -0.1,
    "station_name": "Nuernberg",
+   "visibility_m": 75000,
    "wmo_block": 10,
    "wmo_station": 763,
    "year": 2026
@@ -365,6 +388,7 @@
    "month": 12,
    "precipitation_kg_m2": 0.6000000000000001,
    "station_name": "Straubing",
+   "visibility_m": 22552,
    "wmo_block": 10,
    "wmo_station": 788,
    "year": 2026
@@ -379,6 +403,7 @@
    "month": 12,
    "precipitation_kg_m2": 0.2,
    "station_name": "Augsburg",
+   "visibility_m": 18105,
    "wmo_block": 10,
    "wmo_station": 852,
    "year": 2026
@@ -393,6 +418,7 @@
    "month": 12,
    "precipitation_kg_m2": 1.2000000000000002,
    "station_name": "Kempten",
+   "visibility_m": 9408,
    "wmo_block": 10,
    "wmo_station": 946,
    "year": 2026

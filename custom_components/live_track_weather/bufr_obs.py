@@ -8,9 +8,11 @@ station it carries.
 Values are as the message holds them, in SI units (temperatures in K, pressures in Pa, speeds in m/s, visibility
 in m, precipitation in kg/m2); a value the station did not report is absent. Each field takes the first reported
 value of its first descriptor that has one: ships give their position at lower precision (005002, 006002), and
-some services send relative humidity at 0.1 % (013009) with 013003 missing. Values that are not observations are
-skipped: a new reference value defined by operator 203 (pybufrkit hands it back as an ordinary value of the
-descriptor it redefines), and the statistics and substituted values that markers (operators 223-225, 232) add.
+some services send relative humidity at 0.1 % (013009) with 013003 missing; Deutscher Wetterdienst's automatic
+stations give visibility only as meteorological optical range (its local 020237), which stands in for 020001. Values
+that are not observations are skipped: a new reference value defined by operator 203 (pybufrkit hands it back as an
+ordinary value of the descriptor it redefines), and the statistics and substituted values that markers (operators
+223-225, 232) add.
 Blocking (the tables are read from disk the first time): call it from an executor.
 
 No Home Assistant imports: the tests load this module on its own.
@@ -45,7 +47,7 @@ FIELDS = {
     "wind_speed_ms": ("011002",),
     "wind_gust_ms": ("011041",),
     "precipitation_kg_m2": ("013011",),
-    "visibility_m": ("020001",),
+    "visibility_m": ("020001", "020237"),   # 020237: meteorological optical range, DWD's local descriptor
     "cloud_cover_pct": ("020010",),
     "present_weather": ("020003",),
     "snow_depth_m": ("013013",),

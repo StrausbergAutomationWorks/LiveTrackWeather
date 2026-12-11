@@ -1,9 +1,9 @@
 """Surface weather observations from WMO BUFR messages, decoded in pure Python.
 
 National weather services publish their station reports (SYNOP and automatic stations) on WMO WIS2 as BUFR, a
-binary format. The decoder is pybufrkit's, vendored in vendor/pybufrkit/ with its bit reader rewritten so it runs
-on Home Assistant's own Python (vendor/pybufrkit/VENDORED.md). This module turns one message into one record per
-station it carries.
+binary format. The decoder is pybufrkit (MIT, Yang Wang), a requirement in manifest.json; it carries WMO's BUFR
+tables for every master table version from 6 to 43, and its bit reader is asked for the standard-library one
+(bitops_impl='python'). This module turns one message into one record per station it carries.
 
 Values are as the message holds them, in SI units (temperatures in K, pressures in Pa, speeds in m/s, visibility
 in m, precipitation in kg/m2); a value the station did not report is absent. Each field takes the first reported
@@ -22,8 +22,8 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from .vendor.pybufrkit.decoder import Decoder
-from .vendor.pybufrkit.descriptors import ElementDescriptor, MarkerDescriptor
+from pybufrkit.decoder import Decoder
+from pybufrkit.descriptors import ElementDescriptor, MarkerDescriptor
 
 # record key -> WMO Table B descriptors, in order of preference
 FIELDS = {
@@ -108,7 +108,7 @@ def decode_observations(data: bytes) -> list[dict]:
     global _decoder
     if _decoder is None:
         _decoder = new_decoder()
-    message = _decoder.process(data, wire_template_data=False)
+    message = _decoder.process(data, wire_template_data=False, bitops_impl="python")
     td = message.template_data.value
     every = _decoder.refval_at.get("all", ())
     records = []

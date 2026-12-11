@@ -19,7 +19,8 @@
   "iot_class": "cloud_polling",
   "issue_tracker": "https://github.com/StrausbergAutomationWorks/LiveTrackWeather/issues",
   "requirements": [
-    "saw-livetrack>=0.2.42,<0.3"
+    "saw-livetrack>=0.2.42,<0.3",
+    "pybufrkit==0.2.26"
   ],
   "single_config_entry": true,
   "version": "0.1.9"

@@ -1,22 +1,18 @@
-"""Surface observations from WMO BUFR (bufr_obs.py) and the vendored pybufrkit it decodes with.
+"""Surface observations from WMO BUFR (bufr_obs.py), decoded with pybufrkit (a requirement in manifest.json).
 
-The reference is ecCodes: 59 real messages (tests/fixtures/wis2_ua_hmc_20261210T03/) and the values ecCodes 2.50.1
-decoded from them. Every value must match.
+The reference is ecCodes: real messages from WMO WIS2 (tests/fixtures/wis2_ua_hmc_20261210T03/ and
+tests/fixtures/wis2_cases_20261210/) and the values ecCodes 2.50.1 decoded from them. Every value must match.
 """
 
+import importlib.metadata
 import json
-import re
 import unittest
 
 from _load import COMP, FIXTURES, load
 
 bufr_obs = load("bufr_obs")
-bitops = load("vendor.pybufrkit.bitops")
-errors = load("vendor.pybufrkit.errors")
-tables = load("vendor.pybufrkit.tables")
 
 FIX = FIXTURES / "wis2_ua_hmc_20261210T03"
-VENDOR = COMP / "vendor" / "pybufrkit"
 
 
 class TestAgainstEcCodes(unittest.TestCase):
@@ -62,6 +58,10 @@ class TestCasesAgainstEcCodes(unittest.TestCase):
     def setUpClass(cls):
         cls.expected = json.loads((CASES / "expected.json").read_text(encoding="utf-8"))
         cls.decoded = {name: bufr_obs.decode_observations((CASES / name).read_bytes()) for name in cls.expected}
+
+    @staticmethod
+    def decoded_once(name):
+        return bufr_obs.decode_observations((CASES / name).read_bytes())
 
     def test_every_value_matches(self):
         compared = 0
@@ -141,71 +141,20 @@ class TestStationName(unittest.TestCase):
         self.assertEqual(f("Gävle".encode("latin-1")), "Gävle")
 
 
-class TestIntBitReader(unittest.TestCase):
-    def test_reads_across_bytes(self):
-        r = bitops.get_bit_reader(bytes([0b10110011, 0b01011100, 0xFF]))
-        self.assertEqual(r.read_uint(3), 0b101)
-        self.assertEqual(r.read_uint(7), 0b1001101)
-        self.assertEqual(r.get_pos(), 10)
-        self.assertEqual(r.read_bin(4), "0111")
-        self.assertFalse(r.read_bool())        # bits 14 and 15 of 0b01011100 are 0
-        self.assertFalse(r.read_bool())
-        self.assertEqual(r.read_bytes(1), b"\xff")
-        self.assertEqual(r.get_pos(), 24)
+class TestPybufrkitRequirement(unittest.TestCase):
+    def test_the_installed_version_is_the_pinned_one(self):
+        manifest = json.loads((COMP / "manifest.json").read_text(encoding="utf-8"))
+        pins = [r for r in manifest["requirements"] if r.startswith("pybufrkit")]
+        self.assertEqual(pins, ["pybufrkit==" + importlib.metadata.version("pybufrkit")])
 
-    def test_unaligned_bytes_and_zero_widths(self):
-        r = bitops.get_bit_reader(b"\x0fBU\xf0")
-        self.assertEqual(r.read_uint(4), 0)
-        self.assertEqual(r.read_bytes(3), b"\xf4\x25\x5f")
-        self.assertEqual(r.read_uint(0), 0)
-        self.assertEqual(r.read_bytes(0), b"")
-        self.assertEqual(r.read_bin(0), "")
+    def test_nothing_vendored_is_left(self):
+        self.assertFalse((COMP / "vendor" / "pybufrkit").exists())
 
-    def test_signed_and_missing(self):
-        r = bitops.get_bit_reader(bytes([0b10000101, 0b00000101]))
-        self.assertEqual(r.read_int(8), -5)
-        self.assertEqual(r.read_int(8), 5)
-        r = bitops.get_bit_reader(b"\xff\x7f")
-        self.assertIsNone(r.read_uint_or_none(8))
-        self.assertEqual(r.read_uint_or_none(8), 0x7F)
-
-    def test_read_past_the_end_raises(self):
-        r = bitops.get_bit_reader(b"\x01")
-        r.read_uint(7)
-        with self.assertRaises(errors.BitReadError):
-            r.read_uint(2)
-
-    def test_dispatch(self):
-        r = bitops.get_bit_reader(b"AB\x80")
-        self.assertEqual(r.read("bytes", 16), b"AB")
-        self.assertTrue(r.read("bool", 1))
-
-
-class TestVendoredCopy(unittest.TestCase):
-    def test_no_bitstring_or_six(self):
-        for p in VENDOR.glob("*.py"):
-            src = p.read_text(encoding="utf-8")
-            code = re.sub(r'"""[\s\S]*?"""', "", src)
-            self.assertNotRegex(code, r"\bbitstring\b", p.name)
-            self.assertNotRegex(code, r"^\s*(import six|from six)", p.name)
-            self.assertNotRegex(code, r"^\s*(from|import) pybufrkit", p.name)
-
-    def test_licence_and_record(self):
-        self.assertIn("MIT License", (VENDOR / "LICENSE").read_text(encoding="utf-8"))
-        self.assertIn("Yang Wang", (VENDOR / "LICENSE").read_text(encoding="utf-8"))
-        rec = (VENDOR / "VENDORED.md").read_text(encoding="utf-8")
-        self.assertIn("pybufrkit 0.2.25", rec)
-        self.assertRegex(rec, r"SHA-256 `[0-9a-f]{64}`")
-
-    def test_only_tables_43_and_used_for_every_version(self):
-        shipped = sorted(p.name for p in (VENDOR / "tables" / "0" / "0_0").iterdir())
-        self.assertEqual(shipped, ["43"])
-        self.assertFalse((VENDOR / "tables" / "0" / "98_0").exists())
-        self.assertEqual(tables.DEFAULT_MASTER_TABLE_VERSION, 43)
-
-    def test_no_dropped_module_left(self):
-        for name in ("commands.py", "encoder.py", "renderer.py", "tablespreparer.py", "__main__.py"):
-            self.assertFalse((VENDOR / name).exists(), name)
+    def test_master_table_version_13(self):
+        armenia = TestCasesAgainstEcCodes.decoded_once("am_ugee_v13_compressed.bufr")
+        self.assertEqual(len(armenia), 14)
+        self.assertEqual(armenia[0]["station_name"], "ASHOTSK")
+        self.assertAlmostEqual(armenia[0]["air_temperature_k"], 259.75, places=2)
 
 
 if __name__ == "__main__":

@@ -18,9 +18,16 @@ None of these organisations made or endorsed this integration.
 | `custom_components/live_track_weather/data/nws_hazard_colours.json` | the National Weather Service's hazard colour table | US Government work |
 | `custom_components/live_track_weather/data/volcano_threat_zones.json.gz` | USGS National Volcanic Threat Layer (2024) | CC0 |
 | `custom_components/live_track_weather/data/declined_area.json.gz` | [Natural Earth](https://www.naturalearthdata.com/) 1:10m admin-0 countries, Ukraine point of view (version 5.1.1): Russia and Belarus, less 10 km along every land border, simplified; used only to decline installations there | Public domain |
-| `custom_components/live_track_weather/vendor/pybufrkit/` | [pybufrkit](https://github.com/ywangd/pybufrkit) 0.2.25 by Yang Wang, its decoding side, with its bit reader rewritten so it runs on Home Assistant's own Python (`VENDORED.md` there says what changed); it carries the WMO BUFR tables of master version 43 | MIT (its `LICENSE` is in that folder); the tables are WMO's published BUFR tables, as pybufrkit packages them |
+| `custom_components/live_track_weather/vendor/bufr_local_tables/` | Deutscher Wetterdienst's local BUFR descriptors (local table version 8), from [ecCodes](https://github.com/ecmwf/eccodes) (ECMWF), converted by `tools/vendor_bufr_local_tables.py` (`README.md` and `SOURCE.json` there say from which commit) | Apache-2.0 (ecCodes' `LICENSE` and `NOTICE` are in that folder) |
 | `tests/fixtures/wis2_ua_hmc_20261210T03/` | 59 BUFR station reports for 2026-12-10 03:00Z from Ukraine's Hydrometeorological Center on WMO WIS2; tests only, not shipped to Home Assistant | WMO core data (Unified Data Policy), exchanged without restriction |
+| `tests/fixtures/wis2_cases_20261210/` | one BUFR message per decoding case from WMO WIS2 (its `README.md` lists them); tests only, not shipped to Home Assistant | WMO core data (Unified Data Policy), exchanged without restriction |
 | `custom_components/live_track_weather/frontend/live-track-map-card.js` | [LiveTrackMapCard](https://github.com/StrausbergAutomationWorks/LiveTrackMapCard) release, vendored byte for byte; derived from [nathan-gs/ha-map-card](https://github.com/nathan-gs/ha-map-card) | MIT; the bundle keeps the licence notices of the code it includes (Leaflet and others) |
+
+## Installed by Home Assistant
+
+[pybufrkit](https://github.com/ywangd/pybufrkit) 0.2.26 by Yang Wang (MIT), a
+requirement in `manifest.json`, decodes WMO BUFR in pure Python; it carries
+WMO's published BUFR tables.
 
 ## Read at runtime, with no key
 

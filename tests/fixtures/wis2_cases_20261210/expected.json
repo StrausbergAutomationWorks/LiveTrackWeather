@@ -1,794 +1,1986 @@
 {
  "am_ugee_v13_compressed.bufr": [
   {
-   "air_temperature_k": 259.75,
-   "day": 10,
-   "dew_point_k": 256.05,
-   "elevation_m": 2012.0,
-   "hour": 18,
-   "latitude": 41.024300000000004,
-   "longitude": 43.8725,
-   "minute": 0,
-   "month": 12,
-   "precipitation_kg_m2": 0.0,
-   "present_weather": 508,
-   "pressure_station_pa": 79570.0,
    "station_name": "ASHOTSK",
-   "visibility_m": 50000.0,
-   "wind_direction_deg": 240,
-   "wind_speed_ms": 1.0,
    "wmo_block": 37,
    "wmo_station": 609,
-   "year": 2026
+   "latitude": 41.024300000000004,
+   "longitude": 43.8725,
+   "elevation_m": 2012.0,
+   "year": 2026,
+   "month": 12,
+   "day": 10,
+   "hour": 18,
+   "minute": 0,
+   "air_temperature_k": 259.75,
+   "dew_point_k": 256.05,
+   "pressure_station_pa": 79570.0,
+   "wind_direction_deg": 240,
+   "wind_speed_ms": 1.0,
+   "visibility_m": 50000.0,
+   "present_weather": 508,
+   "precipitation_12h_kg_m2": 0.0,
+   "max_temperature_k": 263.55,
+   "max_temperature_minutes": 720,
+   "precipitation_periods": [
+    {
+     "minutes": 720,
+     "kg_m2": 0.0
+    }
+   ],
+   "max_temperatures": [
+    {
+     "minutes": 720,
+     "k": 263.55
+    }
+   ]
   },
   {
-   "air_temperature_k": 266.15,
-   "day": 10,
-   "dew_point_k": 261.75,
-   "elevation_m": 1507.0,
-   "hour": 18,
-   "latitude": 41.1167,
-   "longitude": 44.2742,
-   "minute": 0,
-   "month": 12,
-   "precipitation_kg_m2": 0.0,
-   "present_weather": 508,
-   "pressure_station_pa": 84670.0,
    "station_name": "TASHIR",
-   "visibility_m": 50000.0,
-   "wind_direction_deg": 100,
-   "wind_speed_ms": 1.0,
    "wmo_block": 37,
    "wmo_station": 618,
-   "year": 2026
+   "latitude": 41.1167,
+   "longitude": 44.2742,
+   "elevation_m": 1507.0,
+   "year": 2026,
+   "month": 12,
+   "day": 10,
+   "hour": 18,
+   "minute": 0,
+   "air_temperature_k": 266.15,
+   "dew_point_k": 261.75,
+   "pressure_station_pa": 84670.0,
+   "wind_direction_deg": 100,
+   "wind_speed_ms": 1.0,
+   "visibility_m": 50000.0,
+   "present_weather": 508,
+   "precipitation_12h_kg_m2": 0.0,
+   "max_temperature_k": 270.85,
+   "max_temperature_minutes": 720,
+   "precipitation_periods": [
+    {
+     "minutes": 720,
+     "kg_m2": 0.0
+    }
+   ],
+   "max_temperatures": [
+    {
+     "minutes": 720,
+     "k": 270.85
+    }
+   ]
   },
   {
-   "air_temperature_k": 260.15,
-   "day": 10,
-   "dew_point_k": 255.95000000000002,
-   "elevation_m": 1876.0,
-   "hour": 18,
-   "latitude": 40.95,
-   "longitude": 43.783500000000004,
-   "minute": 0,
-   "month": 12,
-   "precipitation_kg_m2": 0.0,
-   "present_weather": 508,
-   "pressure_station_pa": 81080.0,
    "station_name": "AMASIA",
-   "visibility_m": 50000.0,
-   "wind_direction_deg": 320,
-   "wind_speed_ms": 0.0,
    "wmo_block": 37,
    "wmo_station": 682,
-   "year": 2026
+   "latitude": 40.95,
+   "longitude": 43.783500000000004,
+   "elevation_m": 1876.0,
+   "year": 2026,
+   "month": 12,
+   "day": 10,
+   "hour": 18,
+   "minute": 0,
+   "air_temperature_k": 260.15,
+   "dew_point_k": 255.95000000000002,
+   "pressure_station_pa": 81080.0,
+   "wind_direction_deg": 320,
+   "wind_speed_ms": 0.0,
+   "visibility_m": 50000.0,
+   "present_weather": 508,
+   "precipitation_12h_kg_m2": 0.0,
+   "max_temperature_k": 265.35,
+   "max_temperature_minutes": 720,
+   "precipitation_periods": [
+    {
+     "minutes": 720,
+     "kg_m2": 0.0
+    }
+   ],
+   "max_temperatures": [
+    {
+     "minutes": 720,
+     "k": 265.35
+    }
+   ]
   },
   {
-   "air_temperature_k": 264.05,
-   "day": 10,
-   "dew_point_k": 257.45,
-   "elevation_m": 1376.0,
-   "hour": 18,
-   "latitude": 40.8367,
-   "longitude": 44.434000000000005,
-   "minute": 0,
-   "month": 12,
-   "precipitation_kg_m2": 0.0,
-   "present_weather": 508,
-   "pressure_station_pa": 86240.0,
    "station_name": "VANADZOR",
-   "visibility_m": 50000.0,
-   "wind_direction_deg": 260,
-   "wind_speed_ms": 0.0,
    "wmo_block": 37,
    "wmo_station": 704,
-   "year": 2026
+   "latitude": 40.8367,
+   "longitude": 44.434000000000005,
+   "elevation_m": 1376.0,
+   "year": 2026,
+   "month": 12,
+   "day": 10,
+   "hour": 18,
+   "minute": 0,
+   "air_temperature_k": 264.05,
+   "dew_point_k": 257.45,
+   "pressure_station_pa": 86240.0,
+   "wind_direction_deg": 260,
+   "wind_speed_ms": 0.0,
+   "visibility_m": 50000.0,
+   "present_weather": 508,
+   "precipitation_12h_kg_m2": 0.0,
+   "max_temperature_k": 270.95,
+   "max_temperature_minutes": 720,
+   "precipitation_periods": [
+    {
+     "minutes": 720,
+     "kg_m2": 0.0
+    }
+   ],
+   "max_temperatures": [
+    {
+     "minutes": 720,
+     "k": 270.95
+    }
+   ]
   },
   {
-   "air_temperature_k": 262.85,
-   "day": 10,
-   "dew_point_k": 262.85,
-   "elevation_m": 1917.2,
-   "hour": 18,
-   "latitude": 40.559200000000004,
-   "longitude": 45.005,
-   "minute": 0,
-   "month": 12,
-   "precipitation_kg_m2": 0.0,
-   "present_weather": 508,
-   "pressure_station_pa": 80390.0,
    "station_name": "SEVAN",
-   "visibility_m": 50000.0,
-   "wind_direction_deg": 190,
-   "wind_speed_ms": 10.0,
    "wmo_block": 37,
    "wmo_station": 717,
-   "year": 2026
+   "latitude": 40.559200000000004,
+   "longitude": 45.005,
+   "elevation_m": 1917.2,
+   "year": 2026,
+   "month": 12,
+   "day": 10,
+   "hour": 18,
+   "minute": 0,
+   "air_temperature_k": 262.85,
+   "dew_point_k": 262.85,
+   "pressure_station_pa": 80390.0,
+   "wind_direction_deg": 190,
+   "wind_speed_ms": 10.0,
+   "visibility_m": 50000.0,
+   "present_weather": 508,
+   "precipitation_12h_kg_m2": 0.0,
+   "max_temperature_k": 265.55,
+   "max_temperature_minutes": 720,
+   "precipitation_periods": [
+    {
+     "minutes": 720,
+     "kg_m2": 0.0
+    }
+   ],
+   "max_temperatures": [
+    {
+     "minutes": 720,
+     "k": 265.55
+    }
+   ]
   },
   {
-   "air_temperature_k": 261.35,
-   "day": 10,
-   "dew_point_k": 255.75,
-   "elevation_m": 1636.9,
-   "hour": 18,
-   "latitude": 40.385200000000005,
-   "longitude": 43.8892,
-   "minute": 0,
-   "month": 12,
-   "precipitation_kg_m2": 0.0,
-   "present_weather": 508,
-   "pressure_station_pa": 83540.0,
    "station_name": "TALIN",
-   "visibility_m": 50000.0,
-   "wind_direction_deg": 320,
-   "wind_speed_ms": 2.0,
    "wmo_block": 37,
    "wmo_station": 772,
-   "year": 2026
+   "latitude": 40.385200000000005,
+   "longitude": 43.8892,
+   "elevation_m": 1636.9,
+   "year": 2026,
+   "month": 12,
+   "day": 10,
+   "hour": 18,
+   "minute": 0,
+   "air_temperature_k": 261.35,
+   "dew_point_k": 255.75,
+   "pressure_station_pa": 83540.0,
+   "wind_direction_deg": 320,
+   "wind_speed_ms": 2.0,
+   "visibility_m": 50000.0,
+   "present_weather": 508,
+   "precipitation_12h_kg_m2": 0.0,
+   "max_temperature_k": 268.65,
+   "max_temperature_minutes": 720,
+   "precipitation_periods": [
+    {
+     "minutes": 720,
+     "kg_m2": 0.0
+    }
+   ],
+   "max_temperatures": [
+    {
+     "minutes": 720,
+     "k": 268.65
+    }
+   ]
   },
   {
-   "air_temperature_k": 266.65,
-   "day": 10,
-   "dew_point_k": 261.35,
-   "elevation_m": 1090.0,
-   "hour": 18,
-   "latitude": 40.290000000000006,
-   "longitude": 44.339000000000006,
-   "minute": 0,
-   "month": 12,
-   "precipitation_kg_m2": 0.0,
-   "present_weather": 508,
-   "pressure_station_pa": 89560.0,
    "station_name": "ASHTARAK",
-   "visibility_m": 50000.0,
-   "wind_direction_deg": 190,
-   "wind_speed_ms": 2.0,
    "wmo_block": 37,
    "wmo_station": 785,
-   "year": 2026
-  },
-  {
-   "air_temperature_k": 270.25,
-   "day": 10,
-   "dew_point_k": 262.95,
-   "elevation_m": 860.8000000000001,
-   "hour": 18,
-   "latitude": 40.1357,
-   "longitude": 44.0418,
-   "minute": 0,
+   "latitude": 40.290000000000006,
+   "longitude": 44.339000000000006,
+   "elevation_m": 1090.0,
+   "year": 2026,
    "month": 12,
-   "precipitation_kg_m2": 0.0,
-   "present_weather": 508,
-   "pressure_msl_pa": 102800.0,
-   "pressure_station_pa": 92270.0,
-   "station_name": "ARMAVIR",
-   "visibility_m": 50000.0,
+   "day": 10,
+   "hour": 18,
+   "minute": 0,
+   "air_temperature_k": 266.65,
+   "dew_point_k": 261.35,
+   "pressure_station_pa": 89560.0,
    "wind_direction_deg": 190,
    "wind_speed_ms": 2.0,
+   "visibility_m": 50000.0,
+   "present_weather": 508,
+   "precipitation_12h_kg_m2": 0.0,
+   "max_temperature_k": 274.35,
+   "max_temperature_minutes": 720,
+   "precipitation_periods": [
+    {
+     "minutes": 720,
+     "kg_m2": 0.0
+    }
+   ],
+   "max_temperatures": [
+    {
+     "minutes": 720,
+     "k": 274.35
+    }
+   ]
+  },
+  {
+   "station_name": "ARMAVIR",
    "wmo_block": 37,
    "wmo_station": 787,
-   "year": 2026
+   "latitude": 40.1357,
+   "longitude": 44.0418,
+   "elevation_m": 860.8000000000001,
+   "year": 2026,
+   "month": 12,
+   "day": 10,
+   "hour": 18,
+   "minute": 0,
+   "air_temperature_k": 270.25,
+   "dew_point_k": 262.95,
+   "pressure_msl_pa": 102800.0,
+   "pressure_station_pa": 92270.0,
+   "wind_direction_deg": 190,
+   "wind_speed_ms": 2.0,
+   "visibility_m": 50000.0,
+   "present_weather": 508,
+   "precipitation_12h_kg_m2": 0.0,
+   "max_temperature_k": 275.45,
+   "max_temperature_minutes": 720,
+   "precipitation_periods": [
+    {
+     "minutes": 720,
+     "kg_m2": 0.0
+    }
+   ],
+   "max_temperatures": [
+    {
+     "minutes": 720,
+     "k": 275.45
+    }
+   ]
   },
   {
-   "air_temperature_k": 262.35,
-   "day": 10,
-   "dew_point_k": 260.05,
-   "elevation_m": 1765.2,
-   "hour": 18,
-   "latitude": 40.489000000000004,
-   "longitude": 44.7567,
-   "minute": 0,
-   "month": 12,
-   "precipitation_kg_m2": 0.0,
-   "present_weather": 508,
-   "pressure_station_pa": 82160.0,
    "station_name": "HRAZDAN",
-   "visibility_m": 50000.0,
-   "wind_direction_deg": 110,
-   "wind_speed_ms": 1.0,
    "wmo_block": 37,
    "wmo_station": 792,
-   "year": 2026
+   "latitude": 40.489000000000004,
+   "longitude": 44.7567,
+   "elevation_m": 1765.2,
+   "year": 2026,
+   "month": 12,
+   "day": 10,
+   "hour": 18,
+   "minute": 0,
+   "air_temperature_k": 262.35,
+   "dew_point_k": 260.05,
+   "pressure_station_pa": 82160.0,
+   "wind_direction_deg": 110,
+   "wind_speed_ms": 1.0,
+   "visibility_m": 50000.0,
+   "present_weather": 508,
+   "precipitation_12h_kg_m2": 0.0,
+   "max_temperature_k": 267.55,
+   "max_temperature_minutes": 720,
+   "precipitation_periods": [
+    {
+     "minutes": 720,
+     "kg_m2": 0.0
+    }
+   ],
+   "max_temperatures": [
+    {
+     "minutes": 720,
+     "k": 267.55
+    }
+   ]
   },
   {
-   "air_temperature_k": 265.45,
-   "day": 10,
-   "dew_point_k": 251.95000000000002,
-   "elevation_m": 1960.3000000000002,
-   "hour": 18,
-   "latitude": 40.3425,
-   "longitude": 45.12200000000001,
-   "minute": 0,
-   "month": 12,
-   "precipitation_kg_m2": 0.0,
-   "present_weather": 508,
-   "pressure_station_pa": 80010.0,
    "station_name": "GAVAR",
-   "visibility_m": 50000.0,
-   "wind_direction_deg": 180,
-   "wind_speed_ms": 4.0,
    "wmo_block": 37,
    "wmo_station": 801,
-   "year": 2026
+   "latitude": 40.3425,
+   "longitude": 45.12200000000001,
+   "elevation_m": 1960.3000000000002,
+   "year": 2026,
+   "month": 12,
+   "day": 10,
+   "hour": 18,
+   "minute": 0,
+   "air_temperature_k": 265.45,
+   "dew_point_k": 251.95000000000002,
+   "pressure_station_pa": 80010.0,
+   "wind_direction_deg": 180,
+   "wind_speed_ms": 4.0,
+   "visibility_m": 50000.0,
+   "present_weather": 508,
+   "precipitation_12h_kg_m2": 0.0,
+   "max_temperature_k": 266.05,
+   "max_temperature_minutes": 720,
+   "precipitation_periods": [
+    {
+     "minutes": 720,
+     "kg_m2": 0.0
+    }
+   ],
+   "max_temperatures": [
+    {
+     "minutes": 720,
+     "k": 266.05
+    }
+   ]
   },
   {
-   "air_temperature_k": 260.25,
-   "day": 10,
-   "dew_point_k": 252.25,
-   "elevation_m": 1934.1000000000001,
-   "hour": 18,
-   "latitude": 40.2045,
-   "longitude": 45.758700000000005,
-   "minute": 0,
-   "month": 12,
-   "precipitation_kg_m2": 0.0,
-   "present_weather": 508,
-   "pressure_station_pa": 80250.0,
    "station_name": "MASRIK",
-   "visibility_m": 50000.0,
-   "wind_direction_deg": 150,
-   "wind_speed_ms": 1.0,
    "wmo_block": 37,
    "wmo_station": 815,
-   "year": 2026
+   "latitude": 40.2045,
+   "longitude": 45.758700000000005,
+   "elevation_m": 1934.1000000000001,
+   "year": 2026,
+   "month": 12,
+   "day": 10,
+   "hour": 18,
+   "minute": 0,
+   "air_temperature_k": 260.25,
+   "dew_point_k": 252.25,
+   "pressure_station_pa": 80250.0,
+   "wind_direction_deg": 150,
+   "wind_speed_ms": 1.0,
+   "visibility_m": 50000.0,
+   "present_weather": 508,
+   "precipitation_12h_kg_m2": 0.0,
+   "max_temperature_k": 265.65,
+   "max_temperature_minutes": 720,
+   "precipitation_periods": [
+    {
+     "minutes": 720,
+     "kg_m2": 0.0
+    }
+   ],
+   "max_temperatures": [
+    {
+     "minutes": 720,
+     "k": 265.65
+    }
+   ]
   },
   {
-   "air_temperature_k": 267.55,
-   "day": 10,
-   "dew_point_k": 263.65,
-   "elevation_m": 829.3000000000001,
-   "hour": 18,
-   "latitude": 39.955200000000005,
-   "longitude": 44.5418,
-   "minute": 0,
-   "month": 12,
-   "precipitation_kg_m2": 0.0,
-   "present_weather": 508,
-   "pressure_msl_pa": 102860.0,
-   "pressure_station_pa": 92600.0,
    "station_name": "ARTASHAT",
-   "visibility_m": 50000.0,
-   "wind_direction_deg": 30,
-   "wind_speed_ms": 0.0,
    "wmo_block": 37,
    "wmo_station": 871,
-   "year": 2026
+   "latitude": 39.955200000000005,
+   "longitude": 44.5418,
+   "elevation_m": 829.3000000000001,
+   "year": 2026,
+   "month": 12,
+   "day": 10,
+   "hour": 18,
+   "minute": 0,
+   "air_temperature_k": 267.55,
+   "dew_point_k": 263.65,
+   "pressure_msl_pa": 102860.0,
+   "pressure_station_pa": 92600.0,
+   "wind_direction_deg": 30,
+   "wind_speed_ms": 0.0,
+   "visibility_m": 50000.0,
+   "present_weather": 508,
+   "precipitation_12h_kg_m2": 0.0,
+   "max_temperature_k": 275.65000000000003,
+   "max_temperature_minutes": 720,
+   "precipitation_periods": [
+    {
+     "minutes": 720,
+     "kg_m2": 0.0
+    }
+   ],
+   "max_temperatures": [
+    {
+     "minutes": 720,
+     "k": 275.65000000000003
+    }
+   ]
   },
   {
-   "air_temperature_k": 258.55,
-   "day": 10,
-   "dew_point_k": 256.75,
-   "elevation_m": 2387.0,
-   "hour": 18,
-   "latitude": 39.68920000000001,
-   "longitude": 45.707,
-   "minute": 0,
-   "month": 12,
-   "precipitation_kg_m2": 0.0,
-   "present_weather": 508,
-   "pressure_station_pa": 75910.0,
    "station_name": "VOROTANI",
-   "visibility_m": 50000.0,
-   "wind_direction_deg": 270,
-   "wind_speed_ms": 3.0,
    "wmo_block": 37,
    "wmo_station": 880,
-   "year": 2026
+   "latitude": 39.68920000000001,
+   "longitude": 45.707,
+   "elevation_m": 2387.0,
+   "year": 2026,
+   "month": 12,
+   "day": 10,
+   "hour": 18,
+   "minute": 0,
+   "air_temperature_k": 258.55,
+   "dew_point_k": 256.75,
+   "pressure_station_pa": 75910.0,
+   "wind_direction_deg": 270,
+   "wind_speed_ms": 3.0,
+   "visibility_m": 50000.0,
+   "present_weather": 508,
+   "precipitation_12h_kg_m2": 0.0,
+   "max_temperature_k": 261.05,
+   "max_temperature_minutes": 720,
+   "precipitation_periods": [
+    {
+     "minutes": 720,
+     "kg_m2": 0.0
+    }
+   ],
+   "max_temperatures": [
+    {
+     "minutes": 720,
+     "k": 261.05
+    }
+   ]
   },
   {
-   "air_temperature_k": 269.75,
-   "day": 10,
-   "dew_point_k": 256.15,
-   "elevation_m": 1550.1000000000001,
-   "hour": 18,
-   "latitude": 39.517500000000005,
-   "longitude": 46.3363,
-   "minute": 0,
-   "month": 12,
-   "precipitation_kg_m2": 0.0,
-   "present_weather": 508,
-   "pressure_station_pa": 85900.0,
    "station_name": "GORIS",
-   "visibility_m": 50000.0,
-   "wind_direction_deg": 340,
-   "wind_speed_ms": 2.0,
    "wmo_block": 37,
    "wmo_station": 953,
-   "year": 2026
+   "latitude": 39.517500000000005,
+   "longitude": 46.3363,
+   "elevation_m": 1550.1000000000001,
+   "year": 2026,
+   "month": 12,
+   "day": 10,
+   "hour": 18,
+   "minute": 0,
+   "air_temperature_k": 269.75,
+   "dew_point_k": 256.15,
+   "pressure_station_pa": 85900.0,
+   "wind_direction_deg": 340,
+   "wind_speed_ms": 2.0,
+   "visibility_m": 50000.0,
+   "present_weather": 508,
+   "precipitation_12h_kg_m2": 0.0,
+   "max_temperature_k": 271.75,
+   "max_temperature_minutes": 720,
+   "precipitation_periods": [
+    {
+     "minutes": 720,
+     "kg_m2": 0.0
+    }
+   ],
+   "max_temperatures": [
+    {
+     "minutes": 720,
+     "k": 271.75
+    }
+   ]
   }
  ],
  "ch_meteoswiss_013009.bufr": [
   {
-   "air_temperature_k": 272.55,
-   "day": 10,
-   "dew_point_k": 272.35,
-   "elevation_m": 1878.0,
-   "hour": 18,
-   "latitude": 46.792660000000005,
-   "longitude": 9.679010000000002,
-   "minute": 30,
-   "month": 12,
-   "pressure_station_pa": 80370.0,
-   "relative_humidity": 98.7,
-   "wind_direction_deg": 273,
-   "wind_gust_ms": 1.4000000000000001,
-   "wind_speed_ms": 0.7000000000000001,
+   "station_name": "AROSA",
    "wmo_block": 6,
    "wmo_station": 785,
-   "year": 2026
+   "latitude": 46.792660000000005,
+   "longitude": 9.679010000000002,
+   "elevation_m": 1878.0,
+   "year": 2026,
+   "month": 12,
+   "day": 10,
+   "hour": 18,
+   "minute": 30,
+   "air_temperature_k": 272.55,
+   "dew_point_k": 272.35,
+   "relative_humidity": 98.7,
+   "pressure_station_pa": 80370.0,
+   "wind_direction_deg": 273,
+   "wind_speed_ms": 0.7000000000000001,
+   "wigos_id": "0-20000-0-06785",
+   "wind_gust_ms": 1.4000000000000001,
+   "wind_gust_minutes": 10,
+   "wind_gusts": [
+    {
+     "minutes": 10,
+     "ms": 1.4000000000000001
+    }
+   ]
+  }
+ ],
+ "cn_cma_periods.bufr": [
+  {
+   "station_name": "DEGE",
+   "wmo_block": 56,
+   "wmo_station": 144,
+   "latitude": 31.730000000000004,
+   "longitude": 98.57000000000001,
+   "elevation_m": 3184.0,
+   "year": 2026,
+   "month": 12,
+   "day": 10,
+   "hour": 18,
+   "minute": 0,
+   "air_temperature_k": 268.65,
+   "dew_point_k": 256.15,
+   "relative_humidity": 37,
+   "pressure_msl_pa": 101510.0,
+   "pressure_station_pa": 68760.0,
+   "wind_direction_deg": 135,
+   "wind_speed_ms": 0.6000000000000001,
+   "visibility_m": 30000.0,
+   "present_weather": 0,
+   "wigos_id": "0-20000-0-56144",
+   "precipitation_24h_kg_m2": 0.0,
+   "precipitation_12h_kg_m2": 0.0,
+   "precipitation_6h_kg_m2": 0.0,
+   "wind_gust_ms": 9.4,
+   "wind_gust_minutes": 720,
+   "wind_gust_direction_deg": 93,
+   "max_temperature_k": 279.75,
+   "max_temperature_minutes": 1440,
+   "min_temperature_k": 262.25,
+   "min_temperature_minutes": 1440,
+   "precipitation_periods": [
+    {
+     "minutes": 1440,
+     "kg_m2": 0.0
+    },
+    {
+     "minutes": 720,
+     "kg_m2": 0.0
+    },
+    {
+     "minutes": 360,
+     "kg_m2": 0.0
+    }
+   ],
+   "max_temperatures": [
+    {
+     "minutes": 1440,
+     "k": 279.75
+    }
+   ],
+   "min_temperatures": [
+    {
+     "minutes": 1440,
+     "k": 262.25
+    }
+   ],
+   "wind_gusts": [
+    {
+     "minutes": 720,
+     "ms": 9.4,
+     "direction_deg": 93
+    }
+   ]
+  }
+ ],
+ "co_ideam_minutes.bufr": [
+  {
+   "station_name": "CRISTO",
+   "wmo_block": 80,
+   "wmo_station": 61,
+   "latitude": 9.071100000000001,
+   "longitude": -76.2244,
+   "elevation_m": 8.0,
+   "year": 2026,
+   "month": 12,
+   "day": 10,
+   "hour": 18,
+   "minute": 0,
+   "air_temperature_k": 299.55,
+   "dew_point_k": 298.25,
+   "relative_humidity": 93,
+   "pressure_station_pa": 100680.0,
+   "wind_direction_deg": 131,
+   "wind_speed_ms": 0.8,
+   "wigos_id": "0-170-0-12045020",
+   "precipitation_1h_kg_m2": 0.0,
+   "max_temperature_k": 299.55,
+   "max_temperature_minutes": 60,
+   "min_temperature_k": 299.25,
+   "min_temperature_minutes": 60,
+   "max_temperatures": [
+    {
+     "minutes": 60,
+     "k": 299.55
+    }
+   ],
+   "min_temperatures": [
+    {
+     "minutes": 60,
+     "k": 299.25
+    },
+    {
+     "minutes": 60,
+     "k": 299.25
+    }
+   ],
+   "precipitation_periods": [
+    {
+     "minutes": 60,
+     "kg_m2": 0.0
+    }
+   ]
   }
  ],
  "de_dwd_local_automatic.bufr": [
   {
-   "air_temperature_k": 279.05,
-   "cloud_cover_pct": 100,
-   "day": 10,
-   "dew_point_k": 278.45,
-   "elevation_m": -0.30000000000000004,
-   "hour": 17,
-   "latitude": 53.38812000000001,
-   "longitude": 7.228720000000001,
-   "minute": 50,
-   "month": 12,
-   "precipitation_kg_m2": 0.0,
-   "present_weather": 152,
-   "pressure_msl_pa": 99710.0,
-   "pressure_station_pa": 99730.0,
-   "relative_humidity": 95.9,
-   "snow_depth_m": 0.0,
    "station_name": "Emden",
-   "visibility_m": 6054,
-   "wind_direction_deg": 10,
-   "wind_gust_ms": 8.1,
-   "wind_speed_ms": 5.6000000000000005,
    "wmo_block": 10,
    "wmo_station": 200,
-   "year": 2026
+   "latitude": 53.38812000000001,
+   "longitude": 7.228720000000001,
+   "elevation_m": -0.30000000000000004,
+   "year": 2026,
+   "month": 12,
+   "day": 10,
+   "hour": 17,
+   "minute": 50,
+   "air_temperature_k": 279.05,
+   "dew_point_k": 278.45,
+   "relative_humidity": 95.9,
+   "pressure_msl_pa": 99710.0,
+   "pressure_station_pa": 99730.0,
+   "wind_direction_deg": 10,
+   "wind_speed_ms": 5.6000000000000005,
+   "visibility_m": 6054,
+   "cloud_cover_pct": 100,
+   "present_weather": 152,
+   "snow_depth_m": 0.0,
+   "wigos_id": "0-20000-0-10200",
+   "wind_gust_ms": 8.1,
+   "wind_gust_minutes": 10,
+   "precipitation_periods": [
+    {
+     "minutes": 10,
+     "kg_m2": 0.0
+    },
+    {
+     "minutes": 1,
+     "kg_m2": 0.0
+    },
+    {
+     "minutes": 1,
+     "kg_m2": 0.0
+    },
+    {
+     "minutes": 1,
+     "kg_m2": 0.0
+    },
+    {
+     "minutes": 1,
+     "kg_m2": 0.01
+    },
+    {
+     "minutes": 1,
+     "kg_m2": 0.0
+    },
+    {
+     "minutes": 1,
+     "kg_m2": 0.0
+    },
+    {
+     "minutes": 1,
+     "kg_m2": 0.01
+    },
+    {
+     "minutes": 1,
+     "kg_m2": 0.0
+    },
+    {
+     "minutes": 1,
+     "kg_m2": 0.01
+    },
+    {
+     "minutes": 1,
+     "kg_m2": 0.0
+    }
+   ],
+   "wind_gusts": [
+    {
+     "minutes": 10,
+     "ms": 8.1
+    }
+   ]
   }
  ],
  "de_dwd_local_descriptors.bufr": [
   {
-   "day": 10,
-   "elevation_m": 4.4,
-   "hour": 18,
-   "latitude": 54.17497,
-   "longitude": 7.891990000000001,
-   "minute": 30,
-   "month": 12,
    "station_name": "Helgoland",
-   "visibility_m": 32114,
    "wmo_block": 10,
    "wmo_station": 15,
-   "year": 2026
+   "latitude": 54.17497,
+   "longitude": 7.891990000000001,
+   "elevation_m": 4.4,
+   "year": 2026,
+   "month": 12,
+   "day": 10,
+   "hour": 18,
+   "minute": 30,
+   "visibility_m": 32114,
+   "wigos_id": "0-20000-0-10015"
   },
   {
-   "day": 10,
-   "elevation_m": 24.700000000000003,
-   "hour": 18,
-   "latitude": 55.01099000000001,
-   "longitude": 8.41253,
-   "minute": 30,
-   "month": 12,
-   "precipitation_kg_m2": 0.0,
    "station_name": "List auf Sylt",
-   "visibility_m": 45583,
    "wmo_block": 10,
    "wmo_station": 20,
-   "year": 2026
+   "latitude": 55.01099000000001,
+   "longitude": 8.41253,
+   "elevation_m": 24.700000000000003,
+   "year": 2026,
+   "month": 12,
+   "day": 10,
+   "hour": 18,
+   "minute": 30,
+   "visibility_m": 45583,
+   "wigos_id": "0-20000-0-10020",
+   "precipitation_periods": [
+    {
+     "minutes": 30,
+     "kg_m2": 0.0
+    }
+   ]
   },
   {
-   "day": 10,
-   "elevation_m": 42.7,
-   "hour": 18,
-   "latitude": 54.52754,
-   "longitude": 9.548670000000001,
-   "minute": 30,
-   "month": 12,
-   "precipitation_kg_m2": 0.5,
    "station_name": "Schleswig",
-   "visibility_m": 19115,
    "wmo_block": 10,
    "wmo_station": 35,
-   "year": 2026
+   "latitude": 54.52754,
+   "longitude": 9.548670000000001,
+   "elevation_m": 42.7,
+   "year": 2026,
+   "month": 12,
+   "day": 10,
+   "hour": 18,
+   "minute": 30,
+   "visibility_m": 19115,
+   "wigos_id": "0-20000-0-10035",
+   "precipitation_periods": [
+    {
+     "minutes": 30,
+     "kg_m2": 0.5
+    }
+   ]
   },
   {
-   "day": 10,
-   "elevation_m": 3.2,
-   "hour": 18,
-   "latitude": 54.528290000000005,
-   "longitude": 11.06056,
-   "minute": 30,
-   "month": 12,
-   "precipitation_kg_m2": 0.4,
    "station_name": "Fehmarn",
-   "visibility_m": 30772,
    "wmo_block": 10,
    "wmo_station": 55,
-   "year": 2026
+   "latitude": 54.528290000000005,
+   "longitude": 11.06056,
+   "elevation_m": 3.2,
+   "year": 2026,
+   "month": 12,
+   "day": 10,
+   "hour": 18,
+   "minute": 30,
+   "visibility_m": 30772,
+   "wigos_id": "0-20000-0-10055",
+   "precipitation_periods": [
+    {
+     "minutes": 30,
+     "kg_m2": 0.4
+    }
+   ]
   },
   {
-   "day": 10,
-   "elevation_m": 10.600000000000001,
-   "hour": 18,
-   "latitude": 53.63317000000001,
-   "longitude": 9.988100000000001,
-   "minute": 30,
-   "month": 12,
-   "precipitation_kg_m2": 0.1,
    "station_name": "Hamburg-Fuhlsbuettel",
-   "visibility_m": 39107,
    "wmo_block": 10,
    "wmo_station": 147,
-   "year": 2026
+   "latitude": 53.63317000000001,
+   "longitude": 9.988100000000001,
+   "elevation_m": 10.600000000000001,
+   "year": 2026,
+   "month": 12,
+   "day": 10,
+   "hour": 18,
+   "minute": 30,
+   "visibility_m": 39107,
+   "wigos_id": "0-20000-0-10147",
+   "precipitation_periods": [
+    {
+     "minutes": 30,
+     "kg_m2": 0.1
+    }
+   ]
   },
   {
-   "day": 10,
-   "elevation_m": 58.800000000000004,
-   "hour": 18,
-   "latitude": 53.642430000000004,
-   "longitude": 11.3871,
-   "minute": 30,
-   "month": 12,
-   "precipitation_kg_m2": 0.5,
    "station_name": "Schwerin",
-   "visibility_m": 24500,
    "wmo_block": 10,
    "wmo_station": 162,
-   "year": 2026
+   "latitude": 53.642430000000004,
+   "longitude": 11.3871,
+   "elevation_m": 58.800000000000004,
+   "year": 2026,
+   "month": 12,
+   "day": 10,
+   "hour": 18,
+   "minute": 30,
+   "visibility_m": 24500,
+   "wigos_id": "0-20000-0-10162",
+   "precipitation_periods": [
+    {
+     "minutes": 30,
+     "kg_m2": 0.5
+    }
+   ]
   },
   {
-   "day": 10,
-   "elevation_m": 2.0,
-   "hour": 18,
-   "latitude": 54.096700000000006,
-   "longitude": 13.40557,
-   "minute": 30,
-   "month": 12,
-   "precipitation_kg_m2": 0.4,
    "station_name": "Greifswald",
-   "visibility_m": 17765,
    "wmo_block": 10,
    "wmo_station": 184,
-   "year": 2026
+   "latitude": 54.096700000000006,
+   "longitude": 13.40557,
+   "elevation_m": 2.0,
+   "year": 2026,
+   "month": 12,
+   "day": 10,
+   "hour": 18,
+   "minute": 30,
+   "visibility_m": 17765,
+   "wigos_id": "0-20000-0-10184",
+   "precipitation_periods": [
+    {
+     "minutes": 30,
+     "kg_m2": 0.4
+    }
+   ]
   },
   {
-   "day": 10,
-   "elevation_m": -0.30000000000000004,
-   "hour": 18,
-   "latitude": 53.38812000000001,
-   "longitude": 7.228720000000001,
-   "minute": 30,
-   "month": 12,
-   "precipitation_kg_m2": 0.7000000000000001,
    "station_name": "Emden",
-   "visibility_m": 18650,
    "wmo_block": 10,
    "wmo_station": 200,
-   "year": 2026
+   "latitude": 53.38812000000001,
+   "longitude": 7.228720000000001,
+   "elevation_m": -0.30000000000000004,
+   "year": 2026,
+   "month": 12,
+   "day": 10,
+   "hour": 18,
+   "minute": 30,
+   "visibility_m": 18650,
+   "wigos_id": "0-20000-0-10200",
+   "precipitation_periods": [
+    {
+     "minutes": 30,
+     "kg_m2": 0.7000000000000001
+    }
+   ]
   },
   {
-   "day": 10,
-   "elevation_m": 4.0,
-   "hour": 18,
-   "latitude": 53.04507,
-   "longitude": 8.79808,
-   "minute": 30,
-   "month": 12,
-   "precipitation_kg_m2": 0.2,
    "station_name": "Bremen",
-   "visibility_m": 20978,
    "wmo_block": 10,
    "wmo_station": 224,
-   "year": 2026
+   "latitude": 53.04507,
+   "longitude": 8.79808,
+   "elevation_m": 4.0,
+   "year": 2026,
+   "month": 12,
+   "day": 10,
+   "hour": 18,
+   "minute": 30,
+   "visibility_m": 20978,
+   "wigos_id": "0-20000-0-10224",
+   "precipitation_periods": [
+    {
+     "minutes": 30,
+     "kg_m2": 0.2
+    }
+   ]
   },
   {
-   "day": 10,
-   "elevation_m": 49.800000000000004,
-   "hour": 18,
-   "latitude": 52.94371,
-   "longitude": 12.851830000000001,
-   "minute": 30,
-   "month": 12,
-   "precipitation_kg_m2": 1.4000000000000001,
    "station_name": "Neuruppin-Alt Ruppin",
-   "visibility_m": 6483,
    "wmo_block": 10,
    "wmo_station": 271,
-   "year": 2026
+   "latitude": 52.94371,
+   "longitude": 12.851830000000001,
+   "elevation_m": 49.800000000000004,
+   "year": 2026,
+   "month": 12,
+   "day": 10,
+   "hour": 18,
+   "minute": 30,
+   "visibility_m": 6483,
+   "wigos_id": "0-276-2-96",
+   "precipitation_periods": [
+    {
+     "minutes": 30,
+     "kg_m2": 1.4000000000000001
+    }
+   ]
   },
   {
-   "day": 10,
-   "elevation_m": 55.2,
-   "hour": 18,
-   "latitude": 52.46443000000001,
-   "longitude": 9.67791,
-   "minute": 30,
-   "month": 12,
-   "precipitation_kg_m2": 0.0,
    "station_name": "Hannover",
-   "visibility_m": 50935,
    "wmo_block": 10,
    "wmo_station": 338,
-   "year": 2026
+   "latitude": 52.46443000000001,
+   "longitude": 9.67791,
+   "elevation_m": 55.2,
+   "year": 2026,
+   "month": 12,
+   "day": 10,
+   "hour": 18,
+   "minute": 30,
+   "visibility_m": 50935,
+   "wigos_id": "0-20000-0-10338",
+   "precipitation_periods": [
+    {
+     "minutes": 30,
+     "kg_m2": 0.0
+    }
+   ]
   },
   {
-   "day": 10,
-   "elevation_m": 79.0,
-   "hour": 18,
-   "latitude": 52.102900000000005,
-   "longitude": 11.58267,
-   "minute": 30,
-   "month": 12,
-   "precipitation_kg_m2": 0.0,
    "station_name": "Magdeburg",
-   "visibility_m": 73797,
    "wmo_block": 10,
    "wmo_station": 361,
-   "year": 2026
+   "latitude": 52.102900000000005,
+   "longitude": 11.58267,
+   "elevation_m": 79.0,
+   "year": 2026,
+   "month": 12,
+   "day": 10,
+   "hour": 18,
+   "minute": 30,
+   "visibility_m": 73797,
+   "wigos_id": "0-20000-0-10361",
+   "precipitation_periods": [
+    {
+     "minutes": 30,
+     "kg_m2": 0.0
+    }
+   ]
   },
   {
-   "day": 10,
-   "elevation_m": 97.7,
-   "hour": 18,
-   "latitude": 52.208490000000005,
-   "longitude": 14.118030000000001,
-   "minute": 30,
-   "month": 12,
-   "precipitation_kg_m2": -0.1,
    "station_name": "Lindenberg",
-   "visibility_m": 2769,
    "wmo_block": 10,
    "wmo_station": 393,
-   "year": 2026
+   "latitude": 52.208490000000005,
+   "longitude": 14.118030000000001,
+   "elevation_m": 97.7,
+   "year": 2026,
+   "month": 12,
+   "day": 10,
+   "hour": 18,
+   "minute": 30,
+   "visibility_m": 2769,
+   "wigos_id": "0-20000-0-10393",
+   "precipitation_periods": [
+    {
+     "minutes": 30,
+     "kg_m2": -0.1
+    }
+   ]
   },
   {
-   "day": 10,
-   "elevation_m": 36.6,
-   "hour": 18,
-   "latitude": 51.295970000000004,
-   "longitude": 6.768630000000001,
-   "minute": 30,
-   "month": 12,
-   "precipitation_kg_m2": 4.1000000000000005,
    "station_name": "Duesseldorf",
-   "visibility_m": 69748,
    "wmo_block": 10,
    "wmo_station": 400,
-   "year": 2026
+   "latitude": 51.295970000000004,
+   "longitude": 6.768630000000001,
+   "elevation_m": 36.6,
+   "year": 2026,
+   "month": 12,
+   "day": 10,
+   "hour": 18,
+   "minute": 30,
+   "visibility_m": 69748,
+   "wigos_id": "0-20000-0-10400",
+   "precipitation_periods": [
+    {
+     "minutes": 30,
+     "kg_m2": 4.1000000000000005
+    }
+   ]
   },
   {
-   "day": 10,
-   "elevation_m": 131.0,
-   "hour": 18,
-   "latitude": 51.43471,
-   "longitude": 12.23958,
-   "minute": 30,
-   "month": 12,
-   "precipitation_kg_m2": 0.0,
    "station_name": "Leipzig/Halle",
-   "visibility_m": 54213,
    "wmo_block": 10,
    "wmo_station": 469,
-   "year": 2026
+   "latitude": 51.43471,
+   "longitude": 12.23958,
+   "elevation_m": 131.0,
+   "year": 2026,
+   "month": 12,
+   "day": 10,
+   "hour": 18,
+   "minute": 30,
+   "visibility_m": 54213,
+   "wigos_id": "0-20000-0-10469",
+   "precipitation_periods": [
+    {
+     "minutes": 30,
+     "kg_m2": 0.0
+    }
+   ]
   },
   {
-   "day": 10,
-   "elevation_m": 227.60000000000002,
-   "hour": 18,
-   "latitude": 51.12780000000001,
-   "longitude": 13.75425,
-   "minute": 30,
-   "month": 12,
-   "precipitation_kg_m2": 0.1,
    "station_name": "Dresden-Klotzsche",
-   "visibility_m": 75000,
    "wmo_block": 10,
    "wmo_station": 488,
-   "year": 2026
+   "latitude": 51.12780000000001,
+   "longitude": 13.75425,
+   "elevation_m": 227.60000000000002,
+   "year": 2026,
+   "month": 12,
+   "day": 10,
+   "hour": 18,
+   "minute": 30,
+   "visibility_m": 75000,
+   "wigos_id": "0-20000-0-10488",
+   "precipitation_periods": [
+    {
+     "minutes": 30,
+     "kg_m2": 0.1
+    }
+   ]
   },
   {
-   "day": 10,
-   "elevation_m": 485.20000000000005,
-   "hour": 18,
-   "latitude": 50.360170000000004,
-   "longitude": 6.8696600000000005,
-   "minute": 30,
-   "month": 12,
-   "precipitation_kg_m2": 0.1,
    "station_name": "Nuerburg-Barweiler",
-   "visibility_m": 13314,
    "wmo_block": 10,
    "wmo_station": 506,
-   "year": 2026
+   "latitude": 50.360170000000004,
+   "longitude": 6.8696600000000005,
+   "elevation_m": 485.20000000000005,
+   "year": 2026,
+   "month": 12,
+   "day": 10,
+   "hour": 18,
+   "minute": 30,
+   "visibility_m": 13314,
+   "wigos_id": "0-20000-0-10506",
+   "precipitation_periods": [
+    {
+     "minutes": 30,
+     "kg_m2": 0.1
+    }
+   ]
   },
   {
-   "day": 10,
-   "elevation_m": 450.0,
-   "hour": 18,
-   "latitude": 50.561130000000006,
-   "longitude": 10.37714,
-   "minute": 30,
-   "month": 12,
-   "precipitation_kg_m2": 0.0,
    "station_name": "Meiningen",
-   "visibility_m": 75000,
    "wmo_block": 10,
    "wmo_station": 548,
-   "year": 2026
+   "latitude": 50.561130000000006,
+   "longitude": 10.37714,
+   "elevation_m": 450.0,
+   "year": 2026,
+   "month": 12,
+   "day": 10,
+   "hour": 18,
+   "minute": 30,
+   "visibility_m": 75000,
+   "wigos_id": "0-20000-0-10548",
+   "precipitation_periods": [
+    {
+     "minutes": 30,
+     "kg_m2": 0.0
+    }
+   ]
   },
   {
-   "day": 10,
-   "elevation_m": 99.7,
-   "hour": 18,
-   "latitude": 50.02591,
-   "longitude": 8.52129,
-   "minute": 30,
-   "month": 12,
-   "precipitation_kg_m2": -0.1,
    "station_name": "Frankfurt/Main",
-   "visibility_m": 72723,
    "wmo_block": 10,
    "wmo_station": 637,
-   "year": 2026
+   "latitude": 50.02591,
+   "longitude": 8.52129,
+   "elevation_m": 99.7,
+   "year": 2026,
+   "month": 12,
+   "day": 10,
+   "hour": 18,
+   "minute": 30,
+   "visibility_m": 72723,
+   "wigos_id": "0-20000-0-10637",
+   "precipitation_periods": [
+    {
+     "minutes": 30,
+     "kg_m2": -0.1
+    }
+   ]
   },
   {
-   "day": 10,
-   "elevation_m": 565.2,
-   "hour": 18,
-   "latitude": 50.31226,
-   "longitude": 11.876040000000001,
-   "minute": 30,
-   "month": 12,
-   "precipitation_kg_m2": 0.1,
    "station_name": "Hof",
-   "visibility_m": 5095,
    "wmo_block": 10,
    "wmo_station": 685,
-   "year": 2026
+   "latitude": 50.31226,
+   "longitude": 11.876040000000001,
+   "elevation_m": 565.2,
+   "year": 2026,
+   "month": 12,
+   "day": 10,
+   "hour": 18,
+   "minute": 30,
+   "visibility_m": 5095,
+   "wigos_id": "0-20000-0-10685",
+   "precipitation_periods": [
+    {
+     "minutes": 30,
+     "kg_m2": 0.1
+    }
+   ]
   },
   {
-   "day": 10,
-   "elevation_m": 371.3,
-   "hour": 18,
-   "latitude": 48.68827,
-   "longitude": 9.223550000000001,
-   "minute": 30,
-   "month": 12,
-   "precipitation_kg_m2": 0.1,
    "station_name": "Stuttgart-Echterding",
-   "visibility_m": 32622,
    "wmo_block": 10,
    "wmo_station": 738,
-   "year": 2026
+   "latitude": 48.68827,
+   "longitude": 9.223550000000001,
+   "elevation_m": 371.3,
+   "year": 2026,
+   "month": 12,
+   "day": 10,
+   "hour": 18,
+   "minute": 30,
+   "visibility_m": 32622,
+   "wigos_id": "0-20000-0-10738",
+   "precipitation_periods": [
+    {
+     "minutes": 30,
+     "kg_m2": 0.1
+    }
+   ]
   },
   {
-   "day": 10,
-   "elevation_m": 313.8,
-   "hour": 18,
-   "latitude": 49.50303,
-   "longitude": 11.054920000000001,
-   "minute": 30,
-   "month": 12,
-   "precipitation_kg_m2": -0.1,
    "station_name": "Nuernberg",
-   "visibility_m": 75000,
    "wmo_block": 10,
    "wmo_station": 763,
-   "year": 2026
+   "latitude": 49.50303,
+   "longitude": 11.054920000000001,
+   "elevation_m": 313.8,
+   "year": 2026,
+   "month": 12,
+   "day": 10,
+   "hour": 18,
+   "minute": 30,
+   "visibility_m": 75000,
+   "wigos_id": "0-20000-0-10763",
+   "precipitation_periods": [
+    {
+     "minutes": 30,
+     "kg_m2": -0.1
+    }
+   ]
   },
   {
-   "day": 10,
-   "elevation_m": 350.5,
-   "hour": 18,
-   "latitude": 48.8275,
-   "longitude": 12.559700000000001,
-   "minute": 30,
-   "month": 12,
-   "precipitation_kg_m2": 0.6000000000000001,
    "station_name": "Straubing",
-   "visibility_m": 22552,
    "wmo_block": 10,
    "wmo_station": 788,
-   "year": 2026
+   "latitude": 48.8275,
+   "longitude": 12.559700000000001,
+   "elevation_m": 350.5,
+   "year": 2026,
+   "month": 12,
+   "day": 10,
+   "hour": 18,
+   "minute": 30,
+   "visibility_m": 22552,
+   "wigos_id": "0-20000-0-10788",
+   "precipitation_periods": [
+    {
+     "minutes": 30,
+     "kg_m2": 0.6000000000000001
+    }
+   ]
   },
   {
-   "day": 10,
-   "elevation_m": 461.5,
-   "hour": 18,
-   "latitude": 48.425290000000004,
-   "longitude": 10.941680000000002,
-   "minute": 30,
-   "month": 12,
-   "precipitation_kg_m2": 0.2,
    "station_name": "Augsburg",
-   "visibility_m": 18105,
    "wmo_block": 10,
    "wmo_station": 852,
-   "year": 2026
+   "latitude": 48.425290000000004,
+   "longitude": 10.941680000000002,
+   "elevation_m": 461.5,
+   "year": 2026,
+   "month": 12,
+   "day": 10,
+   "hour": 18,
+   "minute": 30,
+   "visibility_m": 18105,
+   "wigos_id": "0-20000-0-10852",
+   "precipitation_periods": [
+    {
+     "minutes": 30,
+     "kg_m2": 0.2
+    }
+   ]
   },
   {
-   "day": 10,
-   "elevation_m": 705.2,
-   "hour": 18,
-   "latitude": 47.72326,
-   "longitude": 10.334790000000002,
-   "minute": 30,
-   "month": 12,
-   "precipitation_kg_m2": 1.2000000000000002,
    "station_name": "Kempten",
-   "visibility_m": 9408,
    "wmo_block": 10,
    "wmo_station": 946,
-   "year": 2026
+   "latitude": 47.72326,
+   "longitude": 10.334790000000002,
+   "elevation_m": 705.2,
+   "year": 2026,
+   "month": 12,
+   "day": 10,
+   "hour": 18,
+   "minute": 30,
+   "visibility_m": 9408,
+   "wigos_id": "0-20000-0-10946",
+   "precipitation_periods": [
+    {
+     "minutes": 30,
+     "kg_m2": 1.2000000000000002
+    }
+   ]
   }
  ],
  "il_ims_op203.bufr": [
   {
-   "air_temperature_k": 286.99,
-   "day": 10,
-   "dew_point_k": 284.08,
-   "elevation_m": 65.0,
-   "hour": 18,
+   "station_name": "Hakfar Hayarok",
    "latitude": 32.13,
    "longitude": 34.8324,
-   "minute": 0,
+   "elevation_m": 65.0,
+   "year": 2026,
    "month": 12,
-   "precipitation_kg_m2": 0.1,
+   "day": 10,
+   "hour": 18,
+   "minute": 0,
+   "air_temperature_k": 286.99,
+   "dew_point_k": 284.08,
    "relative_humidity": 83,
-   "station_name": "Hakfar Hayarok",
-   "year": 2026
+   "wigos_id": "0-376-0-539",
+   "precipitation_1h_kg_m2": 0.1,
+   "precipitation_12h_kg_m2": 1.2000000000000002,
+   "max_temperature_k": 290.44,
+   "max_temperature_minutes": 720,
+   "min_temperature_k": 284.87,
+   "min_temperature_minutes": 720,
+   "precipitation_periods": [
+    {
+     "minutes": 60,
+     "kg_m2": 0.1
+    },
+    {
+     "minutes": 720,
+     "kg_m2": 1.2000000000000002
+    }
+   ],
+   "max_temperatures": [
+    {
+     "minutes": 720,
+     "k": 290.44
+    }
+   ],
+   "min_temperatures": [
+    {
+     "minutes": 720,
+     "k": 284.87
+    }
+   ]
   }
  ],
  "is_birk_utf8_name.bufr": [
   {
-   "air_temperature_k": 272.75,
-   "day": 10,
-   "dew_point_k": 271.35,
-   "elevation_m": 10.0,
-   "hour": 19,
-   "latitude": 63.748000000000005,
-   "longitude": -20.618000000000002,
-   "minute": 0,
-   "month": 12,
-   "precipitation_kg_m2": -0.1,
-   "present_weather": 509,
    "station_name": "Þykkvibær",
-   "wind_direction_deg": 50,
-   "wind_speed_ms": 3.6,
    "wmo_block": 4,
    "wmo_station": 144,
-   "year": 2026
+   "latitude": 63.748000000000005,
+   "longitude": -20.618000000000002,
+   "elevation_m": 10.0,
+   "year": 2026,
+   "month": 12,
+   "day": 10,
+   "hour": 19,
+   "minute": 0,
+   "air_temperature_k": 272.75,
+   "dew_point_k": 271.35,
+   "wind_direction_deg": 50,
+   "wind_speed_ms": 3.6,
+   "present_weather": 509,
+   "precipitation_3h_kg_m2": -0.1,
+   "max_temperature_k": 272.75,
+   "max_temperature_minutes": 720,
+   "min_temperature_k": 272.65,
+   "min_temperature_minutes": 720,
+   "precipitation_periods": [
+    {
+     "minutes": 180,
+     "kg_m2": -0.1
+    }
+   ],
+   "max_temperatures": [
+    {
+     "minutes": 720,
+     "k": 272.75
+    }
+   ],
+   "min_temperatures": [
+    {
+     "minutes": 720,
+     "k": 272.65
+    }
+   ]
   }
  ],
  "kz_padded_missing_name.bufr": [
   {
-   "air_temperature_k": 270.05,
-   "day": 10,
-   "dew_point_k": 270.05,
-   "hour": 19,
-   "minute": 0,
-   "month": 12,
-   "present_weather": 508,
-   "pressure_msl_pa": 101310.0,
-   "pressure_station_pa": 96950.0,
-   "visibility_m": 4600.0,
-   "wind_direction_deg": 180,
-   "wind_speed_ms": 5.0,
    "wmo_block": 35,
    "wmo_station": 180,
-   "year": 2026
+   "year": 2026,
+   "month": 12,
+   "day": 10,
+   "hour": 19,
+   "minute": 0,
+   "air_temperature_k": 270.05,
+   "dew_point_k": 270.05,
+   "pressure_msl_pa": 101310.0,
+   "pressure_station_pa": 96950.0,
+   "wind_direction_deg": 180,
+   "wind_speed_ms": 5.0,
+   "visibility_m": 4600.0,
+   "present_weather": 508,
+   "wigos_id": "0-398-0-35180"
+  }
+ ],
+ "kz_uast_bulletin_no_positions.bufr": [
+  {
+   "wmo_block": 28,
+   "wmo_station": 785,
+   "year": 2026,
+   "month": 12,
+   "day": 11,
+   "hour": 0,
+   "minute": 0,
+   "air_temperature_k": 261.75,
+   "dew_point_k": 258.35,
+   "pressure_msl_pa": 101100.0,
+   "pressure_station_pa": 99470.0,
+   "wind_direction_deg": 130,
+   "wind_speed_ms": 7.0,
+   "cloud_cover_pct": 75,
+   "present_weather": 508
+  },
+  {
+   "wmo_block": 28,
+   "wmo_station": 886,
+   "year": 2026,
+   "month": 12,
+   "day": 11,
+   "hour": 0,
+   "minute": 0,
+   "air_temperature_k": 261.65,
+   "dew_point_k": 258.85,
+   "pressure_msl_pa": 101330.0,
+   "pressure_station_pa": 99550.0,
+   "wind_direction_deg": 140,
+   "wind_speed_ms": 4.0,
+   "cloud_cover_pct": 100,
+   "present_weather": 508
+  },
+  {
+   "wmo_block": 34,
+   "wmo_station": 473,
+   "year": 2026,
+   "month": 12,
+   "day": 11,
+   "hour": 0,
+   "minute": 0,
+   "air_temperature_k": 269.35,
+   "dew_point_k": 268.15,
+   "pressure_msl_pa": 100800.0,
+   "pressure_station_pa": 100410.0,
+   "wind_direction_deg": 220,
+   "wind_speed_ms": 1.0,
+   "cloud_cover_pct": 100,
+   "present_weather": 2
+  },
+  {
+   "wmo_block": 34,
+   "wmo_station": 487,
+   "year": 2026,
+   "month": 12,
+   "day": 11,
+   "hour": 0,
+   "minute": 0,
+   "air_temperature_k": 269.25,
+   "dew_point_k": 265.95,
+   "pressure_msl_pa": 100840.0,
+   "pressure_station_pa": 100790.0,
+   "wind_direction_deg": 0,
+   "wind_speed_ms": 0.0,
+   "cloud_cover_pct": 100,
+   "present_weather": 508
+  },
+  {
+   "wmo_block": 35,
+   "wmo_station": 42,
+   "year": 2026,
+   "month": 12,
+   "day": 11,
+   "hour": 0,
+   "minute": 0,
+   "air_temperature_k": 259.85,
+   "dew_point_k": 257.85,
+   "pressure_msl_pa": 100150.0,
+   "pressure_station_pa": 96540.0,
+   "wind_direction_deg": 20,
+   "wind_speed_ms": 1.0,
+   "cloud_cover_pct": 100,
+   "present_weather": 71
+  },
+  {
+   "wmo_block": 35,
+   "wmo_station": 53,
+   "year": 2026,
+   "month": 12,
+   "day": 11,
+   "hour": 0,
+   "minute": 0,
+   "air_temperature_k": 269.65,
+   "dew_point_k": 268.55,
+   "pressure_msl_pa": 100230.0,
+   "pressure_station_pa": 98850.0,
+   "wind_direction_deg": 180,
+   "wind_speed_ms": 4.0,
+   "visibility_m": 20000.0,
+   "cloud_cover_pct": 100,
+   "present_weather": 3
+  },
+  {
+   "wmo_block": 35,
+   "wmo_station": 191,
+   "year": 2026,
+   "month": 12,
+   "day": 11,
+   "hour": 0,
+   "minute": 0,
+   "air_temperature_k": 269.75,
+   "dew_point_k": 268.65,
+   "pressure_msl_pa": 101450.0,
+   "pressure_station_pa": 96480.0,
+   "wind_direction_deg": 230,
+   "wind_speed_ms": 10.0,
+   "cloud_cover_pct": 100,
+   "present_weather": 71,
+   "wind_gust_ms": 16.0,
+   "wind_gust_minutes": 10,
+   "wind_gusts": [
+    {
+     "minutes": 10,
+     "ms": 16.0
+    },
+    {
+     "minutes": 360,
+     "ms": 16.0
+    }
+   ]
+  },
+  {
+   "wmo_block": 35,
+   "wmo_station": 321,
+   "year": 2026,
+   "month": 12,
+   "day": 11,
+   "hour": 0,
+   "minute": 0,
+   "air_temperature_k": 264.05,
+   "dew_point_k": 262.05,
+   "pressure_msl_pa": 100710.0,
+   "pressure_station_pa": 98860.0,
+   "wind_direction_deg": 280,
+   "wind_speed_ms": 3.0,
+   "cloud_cover_pct": 100,
+   "present_weather": 2
+  },
+  {
+   "wmo_block": 35,
+   "wmo_station": 363,
+   "year": 2026,
+   "month": 12,
+   "day": 11,
+   "hour": 0,
+   "minute": 0,
+   "air_temperature_k": 269.15,
+   "dew_point_k": 267.95,
+   "pressure_msl_pa": 100860.0,
+   "pressure_station_pa": 96400.0,
+   "wind_direction_deg": 170,
+   "wind_speed_ms": 8.0,
+   "cloud_cover_pct": 100,
+   "present_weather": 71
+  },
+  {
+   "wmo_block": 35,
+   "wmo_station": 368,
+   "year": 2026,
+   "month": 12,
+   "day": 11,
+   "hour": 0,
+   "minute": 0,
+   "air_temperature_k": 269.55,
+   "dew_point_k": 266.65,
+   "pressure_msl_pa": 100860.0,
+   "pressure_station_pa": 98180.0,
+   "wind_direction_deg": 210,
+   "wind_speed_ms": 10.0,
+   "cloud_cover_pct": 100,
+   "present_weather": 71,
+   "wind_gust_ms": 16.0,
+   "wind_gust_minutes": 10,
+   "wind_gusts": [
+    {
+     "minutes": 10,
+     "ms": 16.0
+    },
+    {
+     "minutes": 360,
+     "ms": 17.0
+    }
+   ]
+  },
+  {
+   "wmo_block": 35,
+   "wmo_station": 386,
+   "year": 2026,
+   "month": 12,
+   "day": 11,
+   "hour": 0,
+   "minute": 0,
+   "air_temperature_k": 270.55,
+   "dew_point_k": 268.95,
+   "pressure_msl_pa": 101520.0,
+   "pressure_station_pa": 96310.0,
+   "wind_direction_deg": 150,
+   "wind_speed_ms": 7.0,
+   "cloud_cover_pct": 75,
+   "present_weather": 2
+  },
+  {
+   "wmo_block": 35,
+   "wmo_station": 404,
+   "year": 2026,
+   "month": 12,
+   "day": 11,
+   "hour": 0,
+   "minute": 0,
+   "air_temperature_k": 267.95,
+   "dew_point_k": 266.55,
+   "pressure_msl_pa": 100850.0,
+   "pressure_station_pa": 100770.0,
+   "wind_direction_deg": 260,
+   "wind_speed_ms": 4.0,
+   "cloud_cover_pct": 100,
+   "present_weather": 508
+  },
+  {
+   "wmo_block": 35,
+   "wmo_station": 448,
+   "year": 2026,
+   "month": 12,
+   "day": 11,
+   "hour": 0,
+   "minute": 0,
+   "air_temperature_k": 268.85,
+   "dew_point_k": 267.25,
+   "pressure_msl_pa": 100400.0,
+   "pressure_station_pa": 99320.0,
+   "wind_direction_deg": 240,
+   "wind_speed_ms": 7.0,
+   "cloud_cover_pct": 100,
+   "present_weather": 36
+  },
+  {
+   "wmo_block": 35,
+   "wmo_station": 582,
+   "year": 2026,
+   "month": 12,
+   "day": 11,
+   "hour": 0,
+   "minute": 0,
+   "air_temperature_k": 271.15,
+   "dew_point_k": 269.35,
+   "pressure_msl_pa": 101720.0,
+   "pressure_station_pa": 95720.0,
+   "wind_direction_deg": 200,
+   "wind_speed_ms": 9.0,
+   "cloud_cover_pct": 100,
+   "present_weather": 2
+  },
+  {
+   "wmo_block": 35,
+   "wmo_station": 605,
+   "year": 2026,
+   "month": 12,
+   "day": 11,
+   "hour": 0,
+   "minute": 0,
+   "air_temperature_k": 270.15,
+   "dew_point_k": 270.15,
+   "pressure_msl_pa": 101010.0,
+   "pressure_station_pa": 101230.0,
+   "wind_direction_deg": 200,
+   "wind_speed_ms": 5.0,
+   "visibility_m": 20000.0,
+   "cloud_cover_pct": 100,
+   "present_weather": 22
+  },
+  {
+   "wmo_block": 35,
+   "wmo_station": 739,
+   "year": 2026,
+   "month": 12,
+   "day": 11,
+   "hour": 0,
+   "minute": 0
+  },
+  {
+   "wmo_block": 35,
+   "wmo_station": 777,
+   "year": 2026,
+   "month": 12,
+   "day": 11,
+   "hour": 0,
+   "minute": 0,
+   "air_temperature_k": 266.95,
+   "dew_point_k": 262.95,
+   "pressure_msl_pa": 101670.0,
+   "pressure_station_pa": 98160.0,
+   "wind_direction_deg": 180,
+   "wind_speed_ms": 5.0,
+   "cloud_cover_pct": 100,
+   "present_weather": 508
+  },
+  {
+   "wmo_block": 35,
+   "wmo_station": 836,
+   "year": 2026,
+   "month": 12,
+   "day": 11,
+   "hour": 0,
+   "minute": 0,
+   "air_temperature_k": 265.95,
+   "dew_point_k": 262.95,
+   "pressure_msl_pa": 101580.0,
+   "pressure_station_pa": 100760.0,
+   "wind_direction_deg": 240,
+   "wind_speed_ms": 4.0,
+   "cloud_cover_pct": 75,
+   "present_weather": 1
+  },
+  {
+   "wmo_block": 35,
+   "wmo_station": 907,
+   "year": 2026,
+   "month": 12,
+   "day": 11,
+   "hour": 0,
+   "minute": 0,
+   "air_temperature_k": 271.05,
+   "dew_point_k": 269.25,
+   "pressure_msl_pa": 101520.0,
+   "pressure_station_pa": 101830.0,
+   "wind_direction_deg": 260,
+   "wind_speed_ms": 5.0,
+   "visibility_m": 20000.0,
+   "cloud_cover_pct": 95,
+   "present_weather": 508
+  },
+  {
+   "wmo_block": 35,
+   "wmo_station": 997,
+   "year": 2026,
+   "month": 12,
+   "day": 11,
+   "hour": 0,
+   "minute": 0,
+   "air_temperature_k": 271.95,
+   "dew_point_k": 267.25,
+   "pressure_msl_pa": 102340.0,
+   "pressure_station_pa": 97980.0,
+   "wind_direction_deg": 0,
+   "wind_speed_ms": 0.0,
+   "cloud_cover_pct": 75,
+   "present_weather": 508,
+   "wind_gust_ms": 4.0,
+   "wind_gust_minutes": 360,
+   "wind_gusts": [
+    {
+     "minutes": 360,
+     "ms": 4.0
+    }
+   ]
+  },
+  {
+   "wmo_block": 36,
+   "wmo_station": 1,
+   "year": 2026,
+   "month": 12,
+   "day": 11,
+   "hour": 0,
+   "minute": 0,
+   "air_temperature_k": 267.65,
+   "dew_point_k": 264.35,
+   "pressure_msl_pa": 101700.0,
+   "pressure_station_pa": 99030.0,
+   "wind_direction_deg": 190,
+   "wind_speed_ms": 3.0,
+   "visibility_m": 10000.0,
+   "cloud_cover_pct": 75,
+   "present_weather": 508
+  },
+  {
+   "wmo_block": 36,
+   "wmo_station": 126,
+   "year": 2026,
+   "month": 12,
+   "day": 11,
+   "hour": 0,
+   "minute": 0,
+   "air_temperature_k": 270.35,
+   "dew_point_k": 267.35,
+   "pressure_msl_pa": 101750.0,
+   "pressure_station_pa": 96010.0,
+   "wind_direction_deg": 270,
+   "wind_speed_ms": 4.0,
+   "cloud_cover_pct": 60,
+   "present_weather": 508
+  },
+  {
+   "wmo_block": 36,
+   "wmo_station": 358,
+   "year": 2026,
+   "month": 12,
+   "day": 11,
+   "hour": 0,
+   "minute": 0,
+   "air_temperature_k": 262.05,
+   "dew_point_k": 259.25,
+   "pressure_msl_pa": 102510.0,
+   "pressure_station_pa": 91950.0,
+   "wind_direction_deg": 210,
+   "wind_speed_ms": 5.0,
+   "cloud_cover_pct": 75,
+   "present_weather": 508
+  },
+  {
+   "wmo_block": 36,
+   "wmo_station": 403,
+   "year": 2026,
+   "month": 12,
+   "day": 11,
+   "hour": 0,
+   "minute": 0,
+   "air_temperature_k": 253.45000000000002,
+   "dew_point_k": 252.35,
+   "pressure_msl_pa": 102040.0,
+   "pressure_station_pa": 98180.0,
+   "wind_direction_deg": 0,
+   "wind_speed_ms": 0.0,
+   "cloud_cover_pct": 0,
+   "present_weather": 28
+  },
+  {
+   "wmo_block": 36,
+   "wmo_station": 439,
+   "year": 2026,
+   "month": 12,
+   "day": 11,
+   "hour": 0,
+   "minute": 0,
+   "air_temperature_k": 262.95,
+   "dew_point_k": 256.45,
+   "pressure_msl_pa": 84710.0,
+   "pressure_station_pa": 89580.0,
+   "wind_direction_deg": 110,
+   "wind_speed_ms": 4.0,
+   "cloud_cover_pct": 0,
+   "present_weather": 2
+  },
+  {
+   "wmo_block": 36,
+   "wmo_station": 501,
+   "year": 2026,
+   "month": 12,
+   "day": 11,
+   "hour": 0,
+   "minute": 0,
+   "air_temperature_k": 268.45,
+   "dew_point_k": 262.55,
+   "pressure_msl_pa": 102010.0,
+   "pressure_station_pa": 94420.0,
+   "wind_direction_deg": 180,
+   "wind_speed_ms": 6.0,
+   "cloud_cover_pct": 0,
+   "present_weather": 508
+  },
+  {
+   "wmo_block": 36,
+   "wmo_station": 546,
+   "year": 2026,
+   "month": 12,
+   "day": 11,
+   "hour": 0,
+   "minute": 0,
+   "air_temperature_k": 250.15,
+   "dew_point_k": 248.55,
+   "pressure_msl_pa": 103090.0,
+   "pressure_station_pa": 97200.0,
+   "wind_direction_deg": 350,
+   "wind_speed_ms": 1.0,
+   "cloud_cover_pct": 0,
+   "present_weather": 508
+  },
+  {
+   "wmo_block": 36,
+   "wmo_station": 622,
+   "year": 2026,
+   "month": 12,
+   "day": 11,
+   "hour": 0,
+   "minute": 0,
+   "air_temperature_k": 253.55,
+   "dew_point_k": 252.35,
+   "pressure_msl_pa": 102850.0,
+   "pressure_station_pa": 94190.0,
+   "wind_direction_deg": 0,
+   "wind_speed_ms": 0.0,
+   "cloud_cover_pct": 25,
+   "present_weather": 508
+  },
+  {
+   "wmo_block": 36,
+   "wmo_station": 744,
+   "year": 2026,
+   "month": 12,
+   "day": 11,
+   "hour": 0,
+   "minute": 0,
+   "air_temperature_k": 271.65,
+   "dew_point_k": 270.85,
+   "pressure_msl_pa": 102430.0,
+   "pressure_station_pa": 97910.0,
+   "wind_direction_deg": 0,
+   "wind_speed_ms": 0.0,
+   "cloud_cover_pct": 100,
+   "present_weather": 508,
+   "wind_gust_ms": 2.0,
+   "wind_gust_minutes": 360,
+   "wind_gusts": [
+    {
+     "minutes": 360,
+     "ms": 2.0
+    }
+   ]
+  },
+  {
+   "wmo_block": 36,
+   "wmo_station": 770,
+   "year": 2026,
+   "month": 12,
+   "day": 11,
+   "hour": 0,
+   "minute": 0,
+   "air_temperature_k": 267.55,
+   "dew_point_k": 266.85,
+   "pressure_msl_pa": 102520.0,
+   "pressure_station_pa": 95120.0,
+   "wind_direction_deg": 300,
+   "wind_speed_ms": 3.0,
+   "cloud_cover_pct": 100,
+   "present_weather": 508,
+   "wind_gust_ms": 5.0,
+   "wind_gust_minutes": 360,
+   "wind_gusts": [
+    {
+     "minutes": 360,
+     "ms": 5.0
+    }
+   ]
+  },
+  {
+   "wmo_block": 38,
+   "wmo_station": 8,
+   "year": 2026,
+   "month": 12,
+   "day": 11,
+   "hour": 0,
+   "minute": 0,
+   "air_temperature_k": 269.95,
+   "dew_point_k": 269.55,
+   "pressure_msl_pa": 101670.0,
+   "pressure_station_pa": 98610.0,
+   "wind_direction_deg": 290,
+   "wind_speed_ms": 2.0,
+   "cloud_cover_pct": 100,
+   "present_weather": 508
+  },
+  {
+   "wmo_block": 38,
+   "wmo_station": 51,
+   "year": 2026,
+   "month": 12,
+   "day": 11,
+   "hour": 0,
+   "minute": 0,
+   "air_temperature_k": 268.15,
+   "dew_point_k": 266.45,
+   "pressure_station_pa": 100300.0,
+   "wind_direction_deg": 270,
+   "wind_speed_ms": 3.0,
+   "cloud_cover_pct": 75,
+   "present_weather": 508
+  },
+  {
+   "wmo_block": 38,
+   "wmo_station": 111,
+   "year": 2026,
+   "month": 12,
+   "day": 11,
+   "hour": 0,
+   "minute": 0,
+   "air_temperature_k": 273.65000000000003,
+   "dew_point_k": 273.05,
+   "pressure_msl_pa": 101470.0,
+   "pressure_station_pa": 101760.0,
+   "wind_direction_deg": 50,
+   "wind_speed_ms": 5.0,
+   "visibility_m": 10000.0,
+   "cloud_cover_pct": 60,
+   "present_weather": 2,
+   "wind_gust_ms": 14.0,
+   "wind_gust_minutes": 360,
+   "wind_gusts": [
+    {
+     "minutes": 360,
+     "ms": 14.0
+    }
+   ]
   }
  ],
  "us_noaa_nws_ship.bufr": [
   {
-   "day": 10,
-   "elevation_m": 0.0,
-   "hour": 18,
+   "ship_id": "44099",
    "latitude": 36.9,
    "longitude": -75.7,
-   "minute": 26,
+   "elevation_m": 0.0,
+   "year": 2026,
    "month": 12,
-   "year": 2026
+   "day": 10,
+   "hour": 18,
+   "minute": 26,
+   "sea_temperature_k": 286.45,
+   "wave_period_s": 13,
+   "wave_height_m": 0.4,
+   "wind_wave_period_s": 8,
+   "wind_wave_height_m": 0.5
   }
  ]
 }

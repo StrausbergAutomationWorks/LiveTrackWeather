@@ -52,16 +52,89 @@ class TestAgainstEcCodes(unittest.TestCase):
         self.assertNotIn("station_name", self.decoded["msg_001.bufr"][0])   # aws1h carries no name
 
 
+CASES = FIXTURES / "wis2_cases_20261210"
+
+
+class TestCasesAgainstEcCodes(unittest.TestCase):
+    """One message per case from WIS2 (tests/fixtures/wis2_cases_20261210/README.md), every value against ecCodes."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.expected = json.loads((CASES / "expected.json").read_text(encoding="utf-8"))
+        cls.decoded = {name: bufr_obs.decode_observations((CASES / name).read_bytes()) for name in cls.expected}
+
+    def test_every_value_matches(self):
+        compared = 0
+        for name, want in self.expected.items():
+            got = self.decoded[name]
+            self.assertEqual(len(got), len(want), name)
+            for i, (g, w) in enumerate(zip(got, want)):
+                self.assertEqual(sorted(g), sorted(w), f"{name} station {i}")
+                for key, value in w.items():
+                    compared += 1
+                    if isinstance(value, str):
+                        self.assertEqual(g[key], value, f"{name} {i} {key}")
+                    else:
+                        self.assertAlmostEqual(float(g[key]), float(value), delta=0.011, msg=f"{name} {i} {key}")
+        self.assertGreater(compared, 350)
+
+    def test_operator_203_redefinition_is_not_the_elevation(self):
+        self.assertEqual(self.decoded["il_ims_op203.bufr"][0]["elevation_m"], 65.0)
+
+    def test_humidity_from_013009(self):
+        self.assertAlmostEqual(self.decoded["ch_meteoswiss_013009.bufr"][0]["relative_humidity"], 98.7, places=1)
+
+    def test_ship_position_from_005002_006002(self):
+        ship = self.decoded["us_noaa_nws_ship.bufr"][0]
+        self.assertEqual((ship["latitude"], ship["longitude"]), (36.9, -75.7))
+
+    def test_utf8_name(self):
+        self.assertEqual(self.decoded["is_birk_utf8_name.bufr"][0]["station_name"], "Þykkvibær")
+
+    def test_padded_missing_name_is_absent(self):
+        self.assertNotIn("station_name", self.decoded["kz_padded_missing_name.bufr"][0])
+
+    def test_dwd_local_descriptors(self):
+        dwd = self.decoded["de_dwd_local_descriptors.bufr"]
+        self.assertEqual(len(dwd), 25)
+        self.assertTrue(all("latitude" in r and "wmo_station" in r for r in dwd))
+        self.assertTrue(any("precipitation_kg_m2" in r for r in dwd))
+        automatic = self.decoded["de_dwd_local_automatic.bufr"]
+        self.assertEqual(len(automatic), 1)
+        self.assertIn("air_temperature_k", automatic[0])
+
+    def test_without_local_tables_dwd_fails(self):
+        plain = bufr_obs.new_decoder(tables_local_dir=str(FIXTURES / "no_such_folder"))
+        with self.assertRaises(Exception):
+            plain.process((CASES / "de_dwd_local_descriptors.bufr").read_bytes(), wire_template_data=False)
+
+
+class TestLocalTables(unittest.TestCase):
+    def test_dwd_table_8_and_its_record(self):
+        folder = COMP / "vendor" / "bufr_local_tables" / "0" / "78_0" / "8"
+        b = json.loads((folder / "TableB.json").read_text(encoding="utf-8"))
+        self.assertEqual(b["020237"][1:5], ["m", 0, 0, 18])
+        self.assertEqual(b["020238"][1:5], ["m", 0, 0, 18])
+        self.assertTrue(all(int(k[1:3]) >= 48 or int(k[3:]) >= 192 for k in b), "a local table must not restate WMO")
+        src = json.loads((folder / "SOURCE.json").read_text(encoding="utf-8"))
+        self.assertRegex(src["commit"], r"^[0-9a-f]{40}$")
+        self.assertIn("Apache License", (COMP / "vendor" / "bufr_local_tables" / "LICENSE").read_text(encoding="utf-8"))
+
+
 class TestStationName(unittest.TestCase):
     def test_names(self):
         f = bufr_obs.station_name
         self.assertIsNone(f(b"\xff" * 20))
+        self.assertIsNone(f(b"\xff" * 11 + b"\x00" * 9))
+        self.assertIsNone(f(b"\xff" * 11 + b" " * 9))
         self.assertIsNone(f(None))
         self.assertIsNone(f(b""))
         self.assertIsNone(f(b"\x00\x00  "))
         self.assertEqual(f(b"Kyiv" + b"\x00" * 16), "Kyiv")
         self.assertEqual(f(b"  Lviv  "), "Lviv")
         self.assertEqual(f("Odesa\x00\x00"), "Odesa")
+        self.assertEqual(f("Þykkvibær".encode("utf-8") + b"\x00\x00"), "Þykkvibær")
+        self.assertEqual(f("Gävle".encode("latin-1")), "Gävle")
 
 
 class TestIntBitReader(unittest.TestCase):

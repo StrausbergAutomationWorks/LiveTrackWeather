@@ -1,0 +1,11 @@
+{
+ "commit": "6018e991e181942e6dfc043ee7bc35c51f96d610",
+ "elements": 352,
+ "from": "ecmwf/eccodes",
+ "path": "definitions/bufr/tables/0/local/8/78/0/",
+ "sequences": 344,
+ "sha256": {
+  "element.table": "d3baf708f31a18f99fb9cfedfd7fa048361391f54751fe353c4cf76d9b72b4e6",
+  "sequence.def": "40b66aa9df0dee9a5b64f57c5a5b069b63f5649177c568404896469a81976754"
+ }
+}

@@ -1,0 +1,3522 @@
+{
+ "001192": [
+  "ICAO LOCATION INDICATOR",
+  "CCITT IA5",
+  0,
+  0,
+  32,
+  "NA",
+  0,
+  0
+ ],
+ "001193": [
+  "TYPE OF DATA",
+  "Code table",
+  0,
+  0,
+  3,
+  "NA",
+  0,
+  0
+ ],
+ "001194": [
+  "TYPE OF RECCO OBSERVATION",
+  "Code table",
+  0,
+  0,
+  2,
+  "NA",
+  0,
+  0
+ ],
+ "001195": [
+  "AREA OF MIN QNH FORECAST",
+  "Numeric",
+  0,
+  0,
+  4,
+  "NA",
+  0,
+  0
+ ],
+ "001196": [
+  "TEMPLATE VERSION",
+  "Numeric",
+  1,
+  0,
+  7,
+  "NA",
+  0,
+  0
+ ],
+ "001197": [
+  "SENSOR INDEX",
+  "Numeric",
+  0,
+  0,
+  5,
+  "NA",
+  0,
+  0
+ ],
+ "001200": [
+  "REPORT TRIGGERING WEATHER ELEMENT",
+  "Code table",
+  0,
+  0,
+  6,
+  "NA",
+  0,
+  0
+ ],
+ "001201": [
+  "PLACE OF OBS. OF VISIBILTY/CLOUD COVER",
+  "Numeric",
+  0,
+  0,
+  4,
+  "NA",
+  0,
+  0
+ ],
+ "001241": [
+  "STATE/FEDERAL STATE IDENTIFIER",
+  "CCITT IA5",
+  0,
+  0,
+  32,
+  "NA",
+  0,
+  0
+ ],
+ "001242": [
+  "HIGHWAY DESIGNATOR",
+  "CCITT IA5",
+  0,
+  0,
+  40,
+  "NA",
+  0,
+  0
+ ],
+ "001243": [
+  "ROUTES KILOMETER OF ROAD",
+  "m",
+  -2,
+  0,
+  14,
+  "NA",
+  0,
+  0
+ ],
+ "002192": [
+  "COR MESSAGE MARK",
+  "Code table",
+  0,
+  0,
+  8,
+  "NA",
+  0,
+  0
+ ],
+ "002193": [
+  "PSEUDO REPORT",
+  "Flag table",
+  0,
+  0,
+  2,
+  "NA",
+  0,
+  0
+ ],
+ "002201": [
+  "OVERALL QUALITY BITS",
+  "Code table",
+  0,
+  0,
+  5,
+  "NA",
+  0,
+  0
+ ],
+ "002221": [
+  "UNITS OF ELEVATION/CONFIDENCE FACTOR",
+  "Code table",
+  0,
+  0,
+  4,
+  "NA",
+  0,
+  0
+ ],
+ "002222": [
+  "SATELL.DATA PROCESS.TECHN.USED F.TROPOP.",
+  "Code table",
+  0,
+  0,
+  4,
+  "NA",
+  0,
+  0
+ ],
+ "002231": [
+  "VERIFICATION: OBSERVATION CODE TYPE",
+  "Code table",
+  0,
+  0,
+  8,
+  "NA",
+  0,
+  0
+ ],
+ "002241": [
+  "NAME OF ROAD SENSOR MANUFACTURER",
+  "Code table",
+  0,
+  0,
+  4,
+  "NA",
+  0,
+  0
+ ],
+ "002242": [
+  "POSITION OF ROAD SENSORS",
+  "Code table",
+  0,
+  0,
+  4,
+  "NA",
+  0,
+  0
+ ],
+ "002243": [
+  "EXTENDED TYPE OF STATION",
+  "Flag table",
+  0,
+  0,
+  6,
+  "NA",
+  0,
+  0
+ ],
+ "002244": [
+  "TYPE OF ROAD",
+  "Code table",
+  0,
+  0,
+  5,
+  "NA",
+  0,
+  0
+ ],
+ "002245": [
+  "TYPE OF CONSTRUCTION",
+  "Code table",
+  0,
+  0,
+  4,
+  "NA",
+  0,
+  0
+ ],
+ "004192": [
+  "DURATION OF TIME RELAT.TO FOLLOW.VALUE",
+  "Code table",
+  0,
+  0,
+  4,
+  "NA",
+  0,
+  0
+ ],
+ "004193": [
+  "DAY OF OCC.OF DATA VAL.OF PREV.ELEMENT",
+  "d",
+  0,
+  0,
+  6,
+  "NA",
+  0,
+  0
+ ],
+ "004194": [
+  "DURATION OF PRECIPIT.DURING PAST HOUR",
+  "min",
+  0,
+  0,
+  6,
+  "NA",
+  0,
+  0
+ ],
+ "004201": [
+  "NUMBER OF DAYS WITH PRECIPITATION GE 1MM",
+  "Numeric",
+  0,
+  0,
+  6,
+  "NA",
+  0,
+  0
+ ],
+ "004202": [
+  "NUMBER OF DAYS WITH SPEC.WEA.PHENOMENA",
+  "d",
+  0,
+  0,
+  6,
+  "NA",
+  0,
+  0
+ ],
+ "004214": [
+  "ACTUAL HOUR OF OBSERVATION",
+  "h",
+  0,
+  0,
+  5,
+  "NA",
+  0,
+  0
+ ],
+ "004215": [
+  "ACTUAL MINUTE OF OBSERVATION",
+  "min",
+  0,
+  0,
+  6,
+  "NA",
+  0,
+  0
+ ],
+ "005195": [
+  "ENSEMBLE MEMBER NUMBER (ECMF)",
+  "Numeric",
+  0,
+  0,
+  7,
+  "NA",
+  0,
+  0
+ ],
+ "005231": [
+  "VERIF.:X-COORD.OF REF.MODEL GRID POINT",
+  "Numeric",
+  0,
+  0,
+  12,
+  "NA",
+  0,
+  0
+ ],
+ "005232": [
+  "VERIF.:NUMBER OF GRID POINTS IN X DIRECT",
+  "Numeric",
+  0,
+  0,
+  12,
+  "NA",
+  0,
+  0
+ ],
+ "006192": [
+  "DISTANCE (RECCO)",
+  "Code table",
+  0,
+  0,
+  4,
+  "NA",
+  0,
+  0
+ ],
+ "006231": [
+  "VERIF.:Y-COORD.OF REF.MODEL GRID POINT",
+  "Numeric",
+  0,
+  0,
+  12,
+  "NA",
+  0,
+  0
+ ],
+ "006232": [
+  "VERIF.:NUMBER OF GRID POINTS IN Y DIRECT",
+  "Numeric",
+  0,
+  0,
+  12,
+  "NA",
+  0,
+  0
+ ],
+ "007231": [
+  "HEIGHT OF MODEL OROGRAPHY",
+  "m",
+  0,
+  -400,
+  15,
+  "NA",
+  0,
+  0
+ ],
+ "008192": [
+  "FIELD FROM WHICH DEVIATION IS CALCULATED",
+  "Code table",
+  0,
+  0,
+  6,
+  "NA",
+  0,
+  0
+ ],
+ "008193": [
+  "SEA-LEVEL PRESSURE OR GEOP. HEIGHT SIGN.",
+  "Code table",
+  0,
+  0,
+  4,
+  "NA",
+  0,
+  0
+ ],
+ "008195": [
+  "DATA TYPE (ECMF)",
+  "Code table",
+  0,
+  0,
+  7,
+  "NA",
+  0,
+  0
+ ],
+ "008196": [
+  "AMOUNT OF ICE SINGIFICANCE",
+  "Code table",
+  0,
+  0,
+  3,
+  "NA",
+  0,
+  0
+ ],
+ "008197": [
+  "OPENINGS IN THE ICE SIGNIFICANCE",
+  "Code table",
+  0,
+  0,
+  3,
+  "NA",
+  0,
+  0
+ ],
+ "008198": [
+  "DATA GROUP",
+  "Code table",
+  0,
+  0,
+  4,
+  "NA",
+  0,
+  0
+ ],
+ "008199": [
+  "EXTENDED TIME SIGNIFICANCE",
+  "Code table",
+  0,
+  0,
+  5,
+  "NA",
+  0,
+  0
+ ],
+ "008231": [
+  "VERIFICATION: REPORT CHARACTERISTICS",
+  "Code table",
+  0,
+  0,
+  10,
+  "NA",
+  0,
+  0
+ ],
+ "010192": [
+  "DEPTH OF ROOTS",
+  "m",
+  2,
+  0,
+  10,
+  "NA",
+  0,
+  0
+ ],
+ "010193": [
+  "HEIGHT OF LIGHTNING STRIKE (OVER NN)",
+  "m",
+  -1,
+  0,
+  11,
+  "NA",
+  0,
+  0
+ ],
+ "011192": [
+  "U-COMPONENT AT 10 M",
+  "m/s",
+  1,
+  -4096,
+  13,
+  "NA",
+  0,
+  0
+ ],
+ "011193": [
+  "V-COMPONENT AT 10 M",
+  "m/s",
+  1,
+  -4096,
+  13,
+  "NA",
+  0,
+  0
+ ],
+ "011194": [
+  "BOUNDARY LAYER DEPTH",
+  "m",
+  0,
+  0,
+  13,
+  "NA",
+  0,
+  0
+ ],
+ "011195": [
+  "RADIUS OF ZONE",
+  "m",
+  4,
+  0,
+  35,
+  "NA",
+  0,
+  0
+ ],
+ "011196": [
+  "ANGLE OF PROPAGATION",
+  "degree true",
+  -1,
+  0,
+  4,
+  "NA",
+  0,
+  0
+ ],
+ "011197": [
+  "SIZE OF ZONE",
+  "m",
+  4,
+  0,
+  35,
+  "NA",
+  0,
+  0
+ ],
+ "011198": [
+  "PROBABILITY OF GUSTS",
+  "%",
+  0,
+  0,
+  7,
+  "NA",
+  0,
+  0
+ ],
+ "011199": [
+  "FORCE OF SURFACE WIND (BEAUFORT SCALE)",
+  "Code table",
+  0,
+  0,
+  4,
+  "NA",
+  0,
+  0
+ ],
+ "011200": [
+  "TURBULENCE",
+  "Code table",
+  0,
+  0,
+  4,
+  "NA",
+  0,
+  0
+ ],
+ "011201": [
+  "TYPE OF WIND AT FLIGHT LEVEL",
+  "Code table",
+  0,
+  0,
+  4,
+  "NA",
+  0,
+  0
+ ],
+ "011202": [
+  "MEAN WIND SPEED FROM 6 10MIN-MEASUREMENT",
+  "m/s",
+  1,
+  0,
+  12,
+  "NA",
+  0,
+  0
+ ],
+ "011203": [
+  "QUOTIENT OF VECT.U.SCAL.MEAN OF WIND SP.",
+  "Numeric",
+  2,
+  0,
+  12,
+  "NA",
+  0,
+  0
+ ],
+ "011204": [
+  "SQUARE ROOT OF THE EW VARIANCE OF FF",
+  "m/s",
+  3,
+  0,
+  15,
+  "NA",
+  0,
+  0
+ ],
+ "011205": [
+  "SIGNED COVARIANCE OF WIND SPEED",
+  "m/s",
+  3,
+  -16384,
+  16,
+  "NA",
+  0,
+  0
+ ],
+ "011206": [
+  "SQUARE ROOT OF NW VARIANCE OF WIND SPEED",
+  "m/s",
+  3,
+  0,
+  15,
+  "NA",
+  0,
+  0
+ ],
+ "011207": [
+  "MINIMUM WIND SPEED",
+  "m/s",
+  1,
+  0,
+  12,
+  "NA",
+  0,
+  0
+ ],
+ "011208": [
+  "RELIABILITY OF WIND AT FLIGHT LEVEL",
+  "Code table",
+  0,
+  0,
+  4,
+  "NA",
+  0,
+  0
+ ],
+ "011209": [
+  "WIND DIRECTION (ESTIMATED)",
+  "Code table",
+  0,
+  0,
+  6,
+  "NA",
+  0,
+  0
+ ],
+ "012192": [
+  "GROUND MINIMUM TEMP.,PAST 10 HOURS(CLIM)",
+  "K",
+  1,
+  0,
+  12,
+  "NA",
+  0,
+  0
+ ],
+ "012193": [
+  "DEPTH OF SNOW ABOVE GROUND MINIMUM THERM",
+  "m",
+  2,
+  -2,
+  10,
+  "NA",
+  0,
+  0
+ ],
+ "012194": [
+  "GROUND MINIMUM TEMP.,PERIOD SPECIFIED",
+  "K",
+  1,
+  0,
+  12,
+  "NA",
+  0,
+  0
+ ],
+ "012195": [
+  "SNOW ABOVE GROUND MINIMUM THERM., Y/N",
+  "Code table",
+  0,
+  0,
+  2,
+  "NA",
+  0,
+  0
+ ],
+ "012196": [
+  "INVERSE MONIN-OBUKHOV LENGTH",
+  "m-1",
+  3,
+  -100000,
+  18,
+  "NA",
+  0,
+  0
+ ],
+ "012197": [
+  "AIR STABILITY",
+  "Code table",
+  0,
+  0,
+  4,
+  "NA",
+  0,
+  0
+ ],
+ "012199": [
+  "MAX. TEMPER. AT 2 M, PAST 6 HOURS, ECMF",
+  "K",
+  1,
+  0,
+  12,
+  "NA",
+  0,
+  0
+ ],
+ "012200": [
+  "MIN. TEMPER. AT 2 M, PAST 6 HOURS, ECMF",
+  "K",
+  1,
+  0,
+  12,
+  "NA",
+  0,
+  0
+ ],
+ "012201": [
+  "WATER/ICE/SIGN(WET BULB TEMPERATURE)",
+  "Code table",
+  0,
+  0,
+  4,
+  "NA",
+  0,
+  0
+ ],
+ "012202": [
+  "MEAN TEMPERATURE AT 2M",
+  "K",
+  2,
+  0,
+  16,
+  "NA",
+  0,
+  0
+ ],
+ "012211": [
+  "DRY BULB TEMP.AT 2 M, DEVIAT.FROM NORMAL",
+  "K",
+  1,
+  -128,
+  8,
+  "NA",
+  0,
+  0
+ ],
+ "012212": [
+  "DRY BULB TT 2M,DEVIAT.FROM NORM.(HI.ACC)",
+  "K",
+  2,
+  -1000,
+  12,
+  "NA",
+  0,
+  0
+ ],
+ "012221": [
+  "TEMPERAT.AT BOTTOM OF MIDDLE SOIL LAYER",
+  "K",
+  1,
+  0,
+  12,
+  "NA",
+  0,
+  0
+ ],
+ "012222": [
+  "TEMPERATURE OF SNOW COVER",
+  "K",
+  1,
+  0,
+  12,
+  "NA",
+  0,
+  0
+ ],
+ "012223": [
+  "TEMPERATURE AT TOP OF MIDDLE SOIL LAYER",
+  "K",
+  1,
+  0,
+  12,
+  "NA",
+  0,
+  0
+ ],
+ "012224": [
+  "BODY TEMPERATURE OF THE PYRGEOMETER",
+  "K",
+  2,
+  0,
+  16,
+  "NA",
+  0,
+  0
+ ],
+ "012225": [
+  "COVER TEMPERATURE OF THE PYRGEOMETER",
+  "K",
+  2,
+  0,
+  16,
+  "NA",
+  0,
+  0
+ ],
+ "012241": [
+  "ROAD SURFACE TEMPERATURE",
+  "K",
+  2,
+  0,
+  16,
+  "NA",
+  0,
+  0
+ ],
+ "012242": [
+  "ROAD SUB-SURFACE TEMPERATURE",
+  "K",
+  2,
+  0,
+  16,
+  "NA",
+  0,
+  0
+ ],
+ "013192": [
+  "FREQUENCY GROUP, PREC. (UNTIL 1 NOV 94)",
+  "Code table",
+  0,
+  0,
+  4,
+  "NA",
+  0,
+  0
+ ],
+ "013193": [
+  "TOTAL PRECIPITATION FOR THE MONTH",
+  "%",
+  0,
+  0,
+  12,
+  "NA",
+  0,
+  0
+ ],
+ "013194": [
+  "MAXIMUM OF DAILY PRECIPITATION",
+  "m",
+  4,
+  -1,
+  14,
+  "NA",
+  0,
+  0
+ ],
+ "013195": [
+  "ATP 45 STABILITY CATEGORY",
+  "Code table",
+  0,
+  0,
+  4,
+  "NA",
+  0,
+  0
+ ],
+ "013196": [
+  "TYPE OF PRECIPITATION",
+  "Code table",
+  0,
+  0,
+  3,
+  "NA",
+  0,
+  0
+ ],
+ "013198": [
+  "PROBABILITY OF PRECIPITATION",
+  "%",
+  0,
+  0,
+  7,
+  "NA",
+  0,
+  0
+ ],
+ "013201": [
+  "TOTAL DEPTH OF SNOW AT SNOW SAMPLER",
+  "m",
+  2,
+  -2,
+  16,
+  "NA",
+  0,
+  0
+ ],
+ "013202": [
+  "TOTAL WATER EQUIVALENT AT SNOW SAMPLER",
+  "m",
+  4,
+  -1,
+  14,
+  "NA",
+  0,
+  0
+ ],
+ "013203": [
+  "TOTAL WATER EQUIVALENT AT SNOW SAMPLER",
+  "M/M",
+  2,
+  0,
+  7,
+  "NA",
+  0,
+  0
+ ],
+ "013204": [
+  "SNOW, LARGE SCALE + CONVECTIVE",
+  "kg m-2",
+  1,
+  -1,
+  14,
+  "NA",
+  0,
+  0
+ ],
+ "013205": [
+  "LARGE SCALE PRECIPITION (RAIN AND SNOW)",
+  "m",
+  4,
+  0,
+  14,
+  "NA",
+  0,
+  0
+ ],
+ "013206": [
+  "CONVECTIVE PRECIPITION (RAIN AND SNOW)",
+  "m",
+  4,
+  0,
+  14,
+  "NA",
+  0,
+  0
+ ],
+ "013207": [
+  "SKIN RESERVOIR CONTENT",
+  "m",
+  5,
+  0,
+  20,
+  "NA",
+  0,
+  0
+ ],
+ "013208": [
+  "SURFACE WATER RUNOFF",
+  "kg m-2",
+  2,
+  -1,
+  19,
+  "NA",
+  0,
+  0
+ ],
+ "013209": [
+  "GROUND WATER RUNOFF",
+  "kg m-2",
+  2,
+  -1,
+  19,
+  "NA",
+  0,
+  0
+ ],
+ "013211": [
+  "SOIL HUMIDITY",
+  "m",
+  -3,
+  0,
+  7,
+  "NA",
+  0,
+  0
+ ],
+ "013221": [
+  "TOTAL WATER CONTENTS IN LOWER SOIL LAYER",
+  "m",
+  4,
+  0,
+  14,
+  "NA",
+  0,
+  0
+ ],
+ "013222": [
+  "TOTAL WATER CONTENTS I.MIDDLE SOIL LAYER",
+  "m",
+  4,
+  0,
+  14,
+  "NA",
+  0,
+  0
+ ],
+ "013223": [
+  "TOTAL WATER CONTENTS I.UPPER SOIL LAYER",
+  "m",
+  4,
+  0,
+  14,
+  "NA",
+  0,
+  0
+ ],
+ "013224": [
+  "SPECIFIC HUMIDITY AT SURF./EARTH OR SNOW",
+  "kg/kg",
+  5,
+  0,
+  14,
+  "NA",
+  0,
+  0
+ ],
+ "013225": [
+  "LARGE SCALE RAIN DURING FORECAST TIME",
+  "m",
+  4,
+  0,
+  14,
+  "NA",
+  0,
+  0
+ ],
+ "013226": [
+  "LARGE SCALE SNOW DURING FORECAST TIME",
+  "m",
+  4,
+  0,
+  14,
+  "NA",
+  0,
+  0
+ ],
+ "013227": [
+  "CONVECTIVE RAIN DURING FORECAST TIME",
+  "m",
+  4,
+  0,
+  14,
+  "NA",
+  0,
+  0
+ ],
+ "013228": [
+  "CONVECTIVE SNOW DURING FORECAST TIME",
+  "m",
+  4,
+  0,
+  14,
+  "NA",
+  0,
+  0
+ ],
+ "013229": [
+  "MIXING RATIO IN FOG",
+  "kg/kg",
+  5,
+  0,
+  14,
+  "NA",
+  0,
+  0
+ ],
+ "013230": [
+  "CLOUD WATER CONTENT",
+  "kg/kg",
+  7,
+  0,
+  14,
+  "NA",
+  0,
+  0
+ ],
+ "013231": [
+  "TOTAL PRECIPITATION PAST 10 MINUTES",
+  "kg m-2",
+  2,
+  -1,
+  14,
+  "NA",
+  0,
+  0
+ ],
+ "013232": [
+  "PRECIPITATION OCCURED",
+  "Code table",
+  0,
+  0,
+  2,
+  "NA",
+  0,
+  0
+ ],
+ "013233": [
+  "HUMID TEMPERATURE",
+  "K",
+  2,
+  0,
+  16,
+  "NA",
+  0,
+  0
+ ],
+ "013234": [
+  "STATE OF HUMIDITY",
+  "Code table",
+  0,
+  0,
+  2,
+  "NA",
+  0,
+  0
+ ],
+ "013235": [
+  "NUMBER OF DAYS FOR CONTROLLING MEASURME.",
+  "d",
+  0,
+  0,
+  5,
+  "NA",
+  0,
+  0
+ ],
+ "013236": [
+  "BLOCK OF PRECIPITATION AND SNOW COVER",
+  "CCITT IA5",
+  0,
+  0,
+  64,
+  "NA",
+  0,
+  0
+ ],
+ "013237": [
+  "SNOW COVER",
+  "Code table",
+  0,
+  0,
+  3,
+  "NA",
+  0,
+  0
+ ],
+ "013241": [
+  "WATER FILM THICKNESS",
+  "m",
+  3,
+  0,
+  7,
+  "NA",
+  0,
+  0
+ ],
+ "014192": [
+  "TOTAL SUNSHINE FOR THE MONTH",
+  "%",
+  0,
+  0,
+  9,
+  "NA",
+  0,
+  0
+ ],
+ "014193": [
+  "SURFACE HEAT FLUX DENSITY",
+  "W m-2",
+  1,
+  -5000,
+  14,
+  "NA",
+  0,
+  0
+ ],
+ "014198": [
+  "SUNSHINE",
+  "%",
+  0,
+  0,
+  7,
+  "NA",
+  0,
+  0
+ ],
+ "014201": [
+  "PHOTOSYTHETIC ACTIVE RADIATION AT SURF.",
+  "J m-2",
+  -3,
+  -2048,
+  12,
+  "NA",
+  0,
+  0
+ ],
+ "014202": [
+  "ALBEDO OF SURFACE (SHORT WAVE)",
+  "%",
+  0,
+  0,
+  7,
+  "NA",
+  0,
+  0
+ ],
+ "014203": [
+  "THERMAL RADIATION OF THE ATMOSPHERE",
+  "J m-2",
+  -2,
+  0,
+  16,
+  "NA",
+  0,
+  0
+ ],
+ "014204": [
+  "DURATION OF SUNSHINE USING THE WOZ",
+  "min",
+  0,
+  0,
+  11,
+  "NA",
+  0,
+  0
+ ],
+ "014205": [
+  "Corrected diffuse solar radiation (high accuracy), integrated over period specified",
+  "J m-2",
+  -2,
+  0,
+  20,
+  "NA",
+  0,
+  0
+ ],
+ "014206": [
+  "Calculated total sunshine",
+  "min",
+  0,
+  0,
+  11,
+  "NA",
+  0,
+  0
+ ],
+ "015192": [
+  "OZONE, VERTICALLY INTEGRATED",
+  "Pa",
+  4,
+  0,
+  14,
+  "NA",
+  0,
+  0
+ ],
+ "015193": [
+  "PRESSURE OF OZONE MAXIMUM",
+  "Pa",
+  -1,
+  0,
+  14,
+  "NA",
+  0,
+  0
+ ],
+ "015195": [
+  "Path delay due to neutral atmosphere",
+  "m",
+  4,
+  0,
+  20,
+  "NA",
+  0,
+  0
+ ],
+ "015196": [
+  "Estimated error in neutral atmosphere path delay",
+  "m",
+  4,
+  0,
+  14,
+  "NA",
+  0,
+  0
+ ],
+ "015197": [
+  "Zenith path delay due to neutral atmosphere",
+  "m",
+  4,
+  0,
+  15,
+  "NA",
+  0,
+  0
+ ],
+ "015198": [
+  "Estimated error in neutral atmosphere zenith path delay",
+  "m",
+  4,
+  0,
+  12,
+  "NA",
+  0,
+  0
+ ],
+ "015199": [
+  "Wet path delay due to neutral atmosphere",
+  "m",
+  4,
+  0,
+  18,
+  "NA",
+  0,
+  0
+ ],
+ "015200": [
+  "Path integrated water vapour",
+  "kg m-2",
+  1,
+  0,
+  16,
+  "NA",
+  0,
+  0
+ ],
+ "015201": [
+  "GNSS derived neutral atmosphere gradient",
+  "m",
+  5,
+  0,
+  14,
+  "NA",
+  0,
+  0
+ ],
+ "015202": [
+  "GNSS least squares residual",
+  "m",
+  4,
+  0,
+  14,
+  "NA",
+  0,
+  0
+ ],
+ "015203": [
+  "GNSS multi-path delay",
+  "m",
+  4,
+  0,
+  14,
+  "NA",
+  0,
+  0
+ ],
+ "015204": [
+  "GNSS hydrostatic mapping function",
+  "Numeric",
+  3,
+  0,
+  16,
+  "NA",
+  0,
+  0
+ ],
+ "015205": [
+  "GNSS wet mapping function",
+  "Numeric",
+  3,
+  0,
+  16,
+  "NA",
+  0,
+  0
+ ],
+ "015206": [
+  "GNSS gradient mapping function",
+  "Numeric",
+  3,
+  0,
+  16,
+  "NA",
+  0,
+  0
+ ],
+ "015207": [
+  "Zenith path delay due to neutral hydrostatic atmosphere",
+  "m",
+  4,
+  0,
+  15,
+  "NA",
+  0,
+  0
+ ],
+ "015208": [
+  "Path delay due to neutral hydrostatic atmosphere",
+  "m",
+  4,
+  0,
+  20,
+  "NA",
+  0,
+  0
+ ],
+ "020192": [
+  "TYPE OF SPECIAL WEATHER PHENOMENA",
+  "Code table",
+  0,
+  0,
+  5,
+  "NA",
+  0,
+  0
+ ],
+ "020193": [
+  "ADDITIONAL WEATHER PHENOMENA",
+  "Code table",
+  0,
+  0,
+  7,
+  "NA",
+  0,
+  0
+ ],
+ "020194": [
+  "HEIGHT OF TOP OF PHENOMENA",
+  "m",
+  -1,
+  -40,
+  11,
+  "NA",
+  0,
+  0
+ ],
+ "020195": [
+  "WEATHER PHENOMENA",
+  "Code table",
+  0,
+  0,
+  4,
+  "NA",
+  0,
+  0
+ ],
+ "020196": [
+  "DIRECTION OF MAIN OCC.OF WEATHER PHEN.",
+  "deg",
+  0,
+  0,
+  12,
+  "NA",
+  0,
+  0
+ ],
+ "020197": [
+  "BASE OF CLOUD CLASS",
+  "Numeric",
+  0,
+  0,
+  4,
+  "NA",
+  0,
+  0
+ ],
+ "020198": [
+  "NUMBER OF VALUES IN BASE OF CLOUD CLASS",
+  "Numeric",
+  0,
+  0,
+  4,
+  "NA",
+  0,
+  0
+ ],
+ "020199": [
+  "LOWEST HEIGHT O.BASE O.CLOUD DUR.LAST H.",
+  "m",
+  -1,
+  -40,
+  11,
+  "NA",
+  0,
+  0
+ ],
+ "020200": [
+  "AMOUNT OF (CONVECTIVE) CLOUDS",
+  "%",
+  0,
+  0,
+  7,
+  "NA",
+  0,
+  0
+ ],
+ "020201": [
+  "PRECIPIT.AT TIME OF OBSERV.(AUTOM.STAT.)",
+  "Code table",
+  0,
+  0,
+  2,
+  "NA",
+  0,
+  0
+ ],
+ "020202": [
+  "PRESENT WEATHER (CLIMATOLOG.OBSERVATION)",
+  "Code table",
+  0,
+  0,
+  8,
+  "NA",
+  0,
+  0
+ ],
+ "020203": [
+  "FORM OF PRECIPITATION",
+  "Code table",
+  0,
+  0,
+  4,
+  "NA",
+  0,
+  0
+ ],
+ "020204": [
+  "FALLEN PRECIPITATION (DAY BEFORE)",
+  "Code table",
+  0,
+  0,
+  6,
+  "NA",
+  0,
+  0
+ ],
+ "020205": [
+  "DEW, RIME ETC. (DAY BEFORE)",
+  "Code table",
+  0,
+  0,
+  7,
+  "NA",
+  0,
+  0
+ ],
+ "020206": [
+  "OTHER WEATHER (DAY BEFORE)",
+  "Code table",
+  0,
+  0,
+  4,
+  "NA",
+  0,
+  0
+ ],
+ "020207": [
+  "FLIGHT CONDITIONS",
+  "Code table",
+  0,
+  0,
+  3,
+  "NA",
+  0,
+  0
+ ],
+ "020208": [
+  "PRESENT WEATHER (MAWEC)",
+  "Code table",
+  0,
+  0,
+  4,
+  "NA",
+  0,
+  0
+ ],
+ "020209": [
+  "MOISTURE OF GROUND",
+  "Code table",
+  0,
+  0,
+  3,
+  "NA",
+  0,
+  0
+ ],
+ "020210": [
+  "SIGNIFICANT WEATRHER PHENOMENA (METGM)",
+  "Code table",
+  0,
+  0,
+  4,
+  "NA",
+  0,
+  0
+ ],
+ "020211": [
+  "PRECIPITATION DURING PRECEDING HOUR Y/N",
+  "Code table",
+  0,
+  0,
+  2,
+  "NA",
+  0,
+  0
+ ],
+ "020212": [
+  "AMOUNT OF SEA ICE",
+  "Code table",
+  0,
+  0,
+  4,
+  "NA",
+  0,
+  0
+ ],
+ "020213": [
+  "AMOUNT OF FAST ICE",
+  "Code table",
+  0,
+  0,
+  4,
+  "NA",
+  0,
+  0
+ ],
+ "020214": [
+  "SEA-ICE TOPOGRAPHY",
+  "Code table",
+  0,
+  0,
+  4,
+  "NA",
+  0,
+  0
+ ],
+ "020215": [
+  "SEA-ICE OPENINGS",
+  "Code table",
+  0,
+  0,
+  4,
+  "NA",
+  0,
+  0
+ ],
+ "020216": [
+  "DIRECTION MAIN OCC.OF WEATHER PHEN. TAB.",
+  "Code table",
+  0,
+  0,
+  4,
+  "NA",
+  0,
+  0
+ ],
+ "020217": [
+  "SIGNIFICANT WEATHER PHENOMENA (NBC CDM)",
+  "Code table",
+  0,
+  0,
+  4,
+  "NA",
+  0,
+  0
+ ],
+ "020218": [
+  "CLOUD COVER (NBC CDM)",
+  "Code table",
+  0,
+  0,
+  2,
+  "NA",
+  0,
+  0
+ ],
+ "020219": [
+  "PRESENT WEATHER (SUPREP)",
+  "Code table",
+  0,
+  0,
+  4,
+  "NA",
+  0,
+  0
+ ],
+ "020220": [
+  "AMPLIFICATION OF PHE. REP. BY 020219",
+  "Code table",
+  0,
+  0,
+  4,
+  "NA",
+  0,
+  0
+ ],
+ "020221": [
+  "INTENSITY OR PROXIMITY OF WEATHER",
+  "Code table",
+  0,
+  0,
+  3,
+  "NA",
+  0,
+  0
+ ],
+ "020222": [
+  "DESCRIPTOR OF WEATHER",
+  "CCITT IA5",
+  0,
+  0,
+  16,
+  "NA",
+  0,
+  0
+ ],
+ "020223": [
+  "WEATHER PHENOMENA (METAR)",
+  "CCITT IA5",
+  0,
+  0,
+  48,
+  "NA",
+  0,
+  0
+ ],
+ "020224": [
+  "STATE OF ROAD IN VICINITY OF OBS POINT",
+  "Code table",
+  0,
+  0,
+  4,
+  "NA",
+  0,
+  0
+ ],
+ "020225": [
+  "STATE OF TERRAIN PREV. IN VICI. OF OBS P",
+  "Code table",
+  0,
+  0,
+  4,
+  "NA",
+  0,
+  0
+ ],
+ "020226": [
+  "PRESENT WEATHER (TARWI)",
+  "Code table",
+  0,
+  0,
+  4,
+  "NA",
+  0,
+  0
+ ],
+ "020227": [
+  "AMPLITUDE OF LIGHTNING STRIKE",
+  "A",
+  -2,
+  -16384,
+  15,
+  "NA",
+  0,
+  0
+ ],
+ "020228": [
+  "LIGHTNING STRIKE CLASSIFICATION",
+  "Code table",
+  0,
+  0,
+  2,
+  "NA",
+  0,
+  0
+ ],
+ "020229": [
+  "LIGHTNING DETECTION ERROR",
+  "m",
+  0,
+  0,
+  16,
+  "NA",
+  0,
+  0
+ ],
+ "020230": [
+  "CLOUD COVER OF THE HILL - CODE TABLE 50",
+  "Code table",
+  0,
+  0,
+  4,
+  "NA",
+  0,
+  0
+ ],
+ "020231": [
+  "VERTICAL CLOUD AMOUNT",
+  "%",
+  0,
+  0,
+  7,
+  "NA",
+  0,
+  0
+ ],
+ "020232": [
+  "MODIFIED CLOUD AMOUNT",
+  "%",
+  0,
+  0,
+  7,
+  "NA",
+  0,
+  0
+ ],
+ "020233": [
+  "VERIFICATION: DERIVED LOW CLOUD COVER",
+  "%",
+  0,
+  0,
+  7,
+  "NA",
+  0,
+  0
+ ],
+ "020234": [
+  "MAX. METEOROLOG. OPTICAL RANGE",
+  "m",
+  0,
+  0,
+  14,
+  "NA",
+  0,
+  0
+ ],
+ "020235": [
+  "MIN. METEOROLOG. OPTICAL RANGE",
+  "m",
+  0,
+  0,
+  14,
+  "NA",
+  0,
+  0
+ ],
+ "020236": [
+  "METEOROLOG. OPTICAL RANGE",
+  "m",
+  0,
+  0,
+  14,
+  "NA",
+  0,
+  0
+ ],
+ "020237": [
+  "METEOROLOGICAL OPTICAL RANGE",
+  "m",
+  0,
+  0,
+  18,
+  "NA",
+  0,
+  0
+ ],
+ "020238": [
+  "MINIMUM METEOROLOGICAL OPTICAL RANGE",
+  "m",
+  0,
+  0,
+  18,
+  "NA",
+  0,
+  0
+ ],
+ "020239": [
+  "MAXIMUM METEOROLOGICAL OPTICAL RANGE",
+  "m",
+  0,
+  0,
+  18,
+  "NA",
+  0,
+  0
+ ],
+ "020240": [
+  "HORIZONTAL VISIBILITY (ESTIMATED)",
+  "Code table",
+  0,
+  0,
+  4,
+  "NA",
+  0,
+  0
+ ],
+ "020241": [
+  "ROAD SURFACE CONDITION",
+  "Code table",
+  0,
+  0,
+  4,
+  "NA",
+  0,
+  0
+ ],
+ "021192": [
+  "ORIENTATION OF ELLIPSE",
+  "Code table",
+  0,
+  0,
+  4,
+  "NA",
+  0,
+  0
+ ],
+ "021193": [
+  "ECHO WIDTH OR DIAMETER",
+  "m",
+  -1,
+  0,
+  15,
+  "NA",
+  0,
+  0
+ ],
+ "021194": [
+  "LENGTH OF ECHO AXIS",
+  "m",
+  -1,
+  0,
+  15,
+  "NA",
+  0,
+  0
+ ],
+ "021195": [
+  "CHARACTER OF ECHO",
+  "Code table",
+  0,
+  0,
+  3,
+  "NA",
+  0,
+  0
+ ],
+ "021196": [
+  "INTENSITY OF ECHO",
+  "Code table",
+  0,
+  0,
+  3,
+  "NA",
+  0,
+  0
+ ],
+ "022192": [
+  "LENGTH OF SWELL (METGM)",
+  "m",
+  -2,
+  0,
+  2,
+  "NA",
+  0,
+  0
+ ],
+ "022193": [
+  "STATE OF WATER SURFACE",
+  "Code table",
+  0,
+  0,
+  4,
+  "NA",
+  0,
+  0
+ ],
+ "022194": [
+  "DIRECTION OF APPROACH OF WAVES TO BEACH",
+  "Code table",
+  0,
+  0,
+  2,
+  "NA",
+  0,
+  0
+ ],
+ "022195": [
+  "WIDTH OF SURF ZONE",
+  "Code table",
+  0,
+  0,
+  3,
+  "NA",
+  0,
+  0
+ ],
+ "024192": [
+  "TYPE OF OBSERVATION",
+  "Code table",
+  0,
+  0,
+  4,
+  "NA",
+  0,
+  0
+ ],
+ "024193": [
+  "METHOD OF OBSERVATION",
+  "Code table",
+  0,
+  0,
+  7,
+  "NA",
+  0,
+  0
+ ],
+ "024194": [
+  "STATUS OF OBSERVATION",
+  "Code table",
+  0,
+  0,
+  7,
+  "NA",
+  0,
+  0
+ ],
+ "024195": [
+  "NUCLID",
+  "Code table",
+  0,
+  0,
+  10,
+  "NA",
+  0,
+  0
+ ],
+ "024196": [
+  "BASE OF OBSERVED VALUE",
+  "Numeric",
+  0,
+  0,
+  10,
+  "NA",
+  0,
+  0
+ ],
+ "024197": [
+  "EXPONENT OF OBSERVED VALUE",
+  "Numeric",
+  0,
+  -15,
+  5,
+  "NA",
+  0,
+  0
+ ],
+ "024198": [
+  "INDICATOR ON OBSERVED VALUE",
+  "Code table",
+  0,
+  0,
+  2,
+  "NA",
+  0,
+  0
+ ],
+ "024199": [
+  "UNIT OF OBSERVED VALUE",
+  "Code table",
+  0,
+  0,
+  7,
+  "NA",
+  0,
+  0
+ ],
+ "024200": [
+  "ERROR OF OBSERVED DATA",
+  "%",
+  1,
+  0,
+  10,
+  "NA",
+  0,
+  0
+ ],
+ "024201": [
+  "ROUTINE/SPECIAL/TEST OBSERVATION",
+  "Code table",
+  0,
+  0,
+  2,
+  "NA",
+  0,
+  0
+ ],
+ "024202": [
+  "SAMPLE VOLUME",
+  "m3",
+  2,
+  0,
+  27,
+  "NA",
+  0,
+  0
+ ],
+ "024203": [
+  "DETECTOR IDENTIFIER",
+  "Code table",
+  0,
+  0,
+  10,
+  "NA",
+  0,
+  0
+ ],
+ "024204": [
+  "GEOMETRY IDENTIFIER",
+  "Code table",
+  0,
+  0,
+  7,
+  "NA",
+  0,
+  0
+ ],
+ "024205": [
+  "TYP OF FILTER",
+  "Code table",
+  0,
+  0,
+  7,
+  "NA",
+  0,
+  0
+ ],
+ "024206": [
+  "PUMP IDENTIFIER",
+  "Code table",
+  0,
+  0,
+  10,
+  "NA",
+  0,
+  0
+ ],
+ "024207": [
+  "REPORT STATUS",
+  "Code table",
+  0,
+  0,
+  2,
+  "NA",
+  0,
+  0
+ ],
+ "024208": [
+  "SAMPLE TYP IDENTIFIER",
+  "Code table",
+  0,
+  0,
+  7,
+  "NA",
+  0,
+  0
+ ],
+ "024209": [
+  "BASE OF LIMIT OF DETECTION",
+  "Numeric",
+  0,
+  0,
+  10,
+  "NA",
+  0,
+  0
+ ],
+ "024210": [
+  "EXPONENT OF LIMIT OF DETECTION",
+  "Numeric",
+  0,
+  -15,
+  5,
+  "NA",
+  0,
+  0
+ ],
+ "024211": [
+  "CHEMICAL RECOVERY",
+  "%",
+  2,
+  0,
+  14,
+  "NA",
+  0,
+  0
+ ],
+ "024212": [
+  "LIVE TIME",
+  "s",
+  0,
+  0,
+  24,
+  "NA",
+  0,
+  0
+ ],
+ "024213": [
+  "BASE OF DECISION THRESHOLD",
+  "Numeric",
+  0,
+  0,
+  10,
+  "NA",
+  0,
+  0
+ ],
+ "024214": [
+  "EXPONENT OF DECISION THRESHOLD",
+  "Numeric",
+  0,
+  -15,
+  5,
+  "NA",
+  0,
+  0
+ ],
+ "025192": [
+  "DEW POINT,AIRCRAFT ALTI+AIR TT ID(RECCO)",
+  "Code table",
+  0,
+  0,
+  4,
+  "NA",
+  0,
+  0
+ ],
+ "033192": [
+  "QUALITY INFORMATION OF LIGHTNING NET",
+  "Code table",
+  0,
+  0,
+  2,
+  "NA",
+  0,
+  0
+ ],
+ "033193": [
+  "Extended quality flags for ground-based GNSS data",
+  "Flag table",
+  0,
+  0,
+  32,
+  "NA",
+  0,
+  0
+ ],
+ "051192": [
+  "SHORT DISTANCE LIGHTNING",
+  "Numeric",
+  0,
+  0,
+  7,
+  "NA",
+  0,
+  0
+ ],
+ "051193": [
+  "DISTANT LIGHTNING",
+  "Numeric",
+  0,
+  0,
+  7,
+  "NA",
+  0,
+  0
+ ],
+ "052192": [
+  "LAND SEA RATIO",
+  "%",
+  0,
+  0,
+  7,
+  "NA",
+  0,
+  0
+ ],
+ "052193": [
+  "COEFF.OF TURB.TRANF.OF IMPULSE,SURFACE",
+  "Code table",
+  5,
+  0,
+  17,
+  "NA",
+  0,
+  0
+ ],
+ "052194": [
+  "COEFF.OF TURB.TRANF.OF HEAT/HUM.,SURFACE",
+  "Code table",
+  5,
+  0,
+  17,
+  "NA",
+  0,
+  0
+ ],
+ "052195": [
+  "IMPULSE FLOW(U) AT SURF.,PERIOD SPECIF.",
+  "G/(M*S**2)",
+  0,
+  -2048,
+  12,
+  "NA",
+  0,
+  0
+ ],
+ "052196": [
+  "IMPULSE FLOW(V) AT SURF.,PERIOD SPECIF.",
+  "G/(M*S**2)",
+  0,
+  -2048,
+  12,
+  "NA",
+  0,
+  0
+ ],
+ "052197": [
+  "FLOW OF SENS.HEAT AT SURF.,PERIOD SPEC.",
+  "J m-2",
+  -3,
+  -16384,
+  15,
+  "NA",
+  0,
+  0
+ ],
+ "052198": [
+  "FLOW OF LAT.HEAT AT SURF.,PERIOD SPECIF.",
+  "J m-2",
+  -3,
+  -16384,
+  15,
+  "NA",
+  0,
+  0
+ ],
+ "052199": [
+  "ROUGHNESS LENGTH (MULTIPLIED BY G)",
+  "m2 s-2",
+  2,
+  0,
+  12,
+  "NA",
+  0,
+  0
+ ],
+ "052200": [
+  "BOUNDARY LAYER DISSIPATION",
+  "J m-2",
+  -3,
+  -2048,
+  12,
+  "NA",
+  0,
+  0
+ ],
+ "052201": [
+  "SOIL HEAT FLUX, SURFACE",
+  "J m-2",
+  -2,
+  -16384,
+  15,
+  "NA",
+  0,
+  0
+ ],
+ "052202": [
+  "SOIL HEAT FLUX, BOTTOM OF LAYER 1",
+  "J m-2",
+  -2,
+  -16384,
+  15,
+  "NA",
+  0,
+  0
+ ],
+ "052210": [
+  "REFERENCE NO AND DD OF THE HILL - TAB 32",
+  "Code table",
+  0,
+  0,
+  4,
+  "NA",
+  0,
+  0
+ ],
+ "053001": [
+  "GEOPOTENTIAL,DEV.FROM FIRST GUESS",
+  "m2 s-2",
+  0,
+  -10000,
+  16,
+  "NA",
+  0,
+  0
+ ],
+ "053002": [
+  "U-COMPONENT,DEV.FROM FIRST GUESS",
+  "m/s",
+  1,
+  -2000,
+  13,
+  "NA",
+  0,
+  0
+ ],
+ "053003": [
+  "V-COMPONENT,DEV.FROM FIRST GUESS",
+  "m/s",
+  1,
+  -2000,
+  13,
+  "NA",
+  0,
+  0
+ ],
+ "053004": [
+  "REL.HUMIDITY,DEV.FROM FIRST GUESS",
+  "%",
+  1,
+  -1000,
+  12,
+  "NA",
+  0,
+  0
+ ],
+ "053005": [
+  "THICKNESS,DEV.FROM FIRST GUESS",
+  "m2 s-2",
+  0,
+  -10000,
+  16,
+  "NA",
+  0,
+  0
+ ],
+ "053011": [
+  "GEOPOTENTIAL,DEV.FROM ANALYSIS",
+  "m2 s-2",
+  0,
+  -10000,
+  16,
+  "NA",
+  0,
+  0
+ ],
+ "053012": [
+  "U-COMPONENT,DEV.FROM ANALYSIS",
+  "m/s",
+  1,
+  -2000,
+  13,
+  "NA",
+  0,
+  0
+ ],
+ "053013": [
+  "V-COMPONENT,DEV.FROM ANALYSIS",
+  "m/s",
+  1,
+  -2000,
+  13,
+  "NA",
+  0,
+  0
+ ],
+ "053014": [
+  "REL.HUMIDITY,DEV.FROM ANALYSIS",
+  "%",
+  1,
+  -1000,
+  12,
+  "NA",
+  0,
+  0
+ ],
+ "053015": [
+  "THICKNESS,DEV.FROM ANALYSIS",
+  "m2 s-2",
+  0,
+  -10000,
+  16,
+  "NA",
+  0,
+  0
+ ],
+ "053021": [
+  "GEOPOTENTIAL,DEV.FR.INITIALIZED ANALYSIS",
+  "m2 s-2",
+  0,
+  -10000,
+  16,
+  "NA",
+  0,
+  0
+ ],
+ "053022": [
+  "U-COMPONENT,DEV.FR.INITIALIZED ANALYSIS",
+  "m/s",
+  1,
+  -2000,
+  13,
+  "NA",
+  0,
+  0
+ ],
+ "053023": [
+  "V-COMPONENT,DEV.FR.INITIALIZED ANALYSIS",
+  "m/s",
+  1,
+  -2000,
+  13,
+  "NA",
+  0,
+  0
+ ],
+ "053024": [
+  "REL.HUMIDITY,DEV.FR.INITIALIZED ANALYSIS",
+  "%",
+  1,
+  -1000,
+  12,
+  "NA",
+  0,
+  0
+ ],
+ "053025": [
+  "THICKNESS,DEV.FR.INITIALIZED ANALYSIS",
+  "m2 s-2",
+  0,
+  -10000,
+  16,
+  "NA",
+  0,
+  0
+ ],
+ "053031": [
+  "GEOPOTENTIAL,DEV.FROM FORECAST A",
+  "m2 s-2",
+  0,
+  -10000,
+  16,
+  "NA",
+  0,
+  0
+ ],
+ "053032": [
+  "U-COMPONENT,DEV.FROM FORECAST A",
+  "m/s",
+  1,
+  -2000,
+  13,
+  "NA",
+  0,
+  0
+ ],
+ "053033": [
+  "V-COMPONENT,DEV.FROM FORECAST A",
+  "m/s",
+  1,
+  -2000,
+  13,
+  "NA",
+  0,
+  0
+ ],
+ "053034": [
+  "REL.HUMIDITY,DEV.FROM FORECAST A",
+  "%",
+  1,
+  -1000,
+  12,
+  "NA",
+  0,
+  0
+ ],
+ "053035": [
+  "THICKNESS,DEV.FROM FORECAST A",
+  "m2 s-2",
+  0,
+  -10000,
+  16,
+  "NA",
+  0,
+  0
+ ],
+ "053041": [
+  "GEOPOTENTIAL,DEV.FROM FORECAST B",
+  "m2 s-2",
+  0,
+  -10000,
+  16,
+  "NA",
+  0,
+  0
+ ],
+ "053042": [
+  "U-COMPONENT,DEV.FROM FORECAST B",
+  "m/s",
+  1,
+  -2000,
+  13,
+  "NA",
+  0,
+  0
+ ],
+ "053043": [
+  "V-COMPONENT,DEV.FROM FORECAST B",
+  "m/s",
+  1,
+  -2000,
+  13,
+  "NA",
+  0,
+  0
+ ],
+ "053044": [
+  "REL.HUMIDITY,DEV.FROM FORECAST B",
+  "%",
+  1,
+  -1000,
+  12,
+  "NA",
+  0,
+  0
+ ],
+ "053045": [
+  "THICKNESS,DEV.FROM FORECAST B",
+  "m2 s-2",
+  0,
+  -10000,
+  16,
+  "NA",
+  0,
+  0
+ ],
+ "053051": [
+  "GEOPOTENTIAL,DEV.FROM FORECAST C",
+  "m2 s-2",
+  0,
+  -10000,
+  16,
+  "NA",
+  0,
+  0
+ ],
+ "053052": [
+  "U-COMPONENT,DEV.FROM FORECAST C",
+  "m/s",
+  1,
+  -2000,
+  13,
+  "NA",
+  0,
+  0
+ ],
+ "053053": [
+  "V-COMPONENT,DEV.FROM FORECAST C",
+  "m/s",
+  1,
+  -2000,
+  13,
+  "NA",
+  0,
+  0
+ ],
+ "053054": [
+  "REL.HUMIDITY,DEV.FROM FORECAST C",
+  "%",
+  1,
+  -1000,
+  12,
+  "NA",
+  0,
+  0
+ ],
+ "053055": [
+  "THICKNESS,DEV.FROM FORECAST C",
+  "m2 s-2",
+  0,
+  -10000,
+  16,
+  "NA",
+  0,
+  0
+ ],
+ "053061": [
+  "GEOPOTENTIAL, QUALITY FLAGS",
+  "Flag table",
+  0,
+  0,
+  32,
+  "NA",
+  0,
+  0
+ ],
+ "053062": [
+  "U-COMPONENT, QUALITY FLAGS",
+  "Flag table",
+  0,
+  0,
+  32,
+  "NA",
+  0,
+  0
+ ],
+ "053063": [
+  "V-COMPONENT, QUALITY FLAGS",
+  "Flag table",
+  0,
+  0,
+  32,
+  "NA",
+  0,
+  0
+ ],
+ "053064": [
+  "REL.HUMIDITY, QUALITY FLAGS",
+  "Flag table",
+  0,
+  0,
+  32,
+  "NA",
+  0,
+  0
+ ],
+ "053065": [
+  "THICKNESS, QUALITY FLAGS",
+  "Flag table",
+  0,
+  0,
+  32,
+  "NA",
+  0,
+  0
+ ],
+ "053066": [
+  "TEMPERATURE,QUALITY FLAGS",
+  "Flag table",
+  0,
+  0,
+  32,
+  "NA",
+  0,
+  0
+ ],
+ "053067": [
+  "PRESSURE AT OBS.LEVEL,QUALITY FLAGS",
+  "Flag table",
+  0,
+  0,
+  32,
+  "NA",
+  0,
+  0
+ ],
+ "053068": [
+  "DEW POINT TEMPERATURE,QUALITY FLAGS",
+  "Flag table",
+  0,
+  0,
+  32,
+  "NA",
+  0,
+  0
+ ],
+ "053069": [
+  "MAX WIND (GUSTS), QUALITY FLAGS",
+  "Flag table",
+  0,
+  0,
+  32,
+  "NA",
+  0,
+  0
+ ],
+ "053070": [
+  "MAX TEMPERATURE(2M), QUALITY FLAGS",
+  "Flag table",
+  0,
+  0,
+  32,
+  "NA",
+  0,
+  0
+ ],
+ "053071": [
+  "MIN TEMPERATURE(2M), QUALITY FLAGS",
+  "Flag table",
+  0,
+  0,
+  32,
+  "NA",
+  0,
+  0
+ ],
+ "053072": [
+  "GROUND MIN.TEMPERATURE, QUALITY FLAGS",
+  "Flag table",
+  0,
+  0,
+  32,
+  "NA",
+  0,
+  0
+ ],
+ "053073": [
+  "CLOUD COVER, QUALITY FLAGS",
+  "Flag table",
+  0,
+  0,
+  32,
+  "NA",
+  0,
+  0
+ ],
+ "053074": [
+  "LOW CLOUD COVER, QUALITY FLAGS",
+  "Flag table",
+  0,
+  0,
+  32,
+  "NA",
+  0,
+  0
+ ],
+ "053075": [
+  "HORIZONTAL VISIBILITY, QUALITY FLAGS",
+  "Flag table",
+  0,
+  0,
+  32,
+  "NA",
+  0,
+  0
+ ],
+ "053076": [
+  "TOTAL PRECIPITATION, QUALITY FLAGS",
+  "Flag table",
+  0,
+  0,
+  32,
+  "NA",
+  0,
+  0
+ ],
+ "053077": [
+  "GLOBAL RADIATION, QUALITY FLAGS",
+  "Flag table",
+  0,
+  0,
+  32,
+  "NA",
+  0,
+  0
+ ],
+ "053101": [
+  "GEOPOTENTIAL,DEV.FR.DEF.FIELD",
+  "m2 s-2",
+  0,
+  -16384,
+  15,
+  "NA",
+  0,
+  0
+ ],
+ "053102": [
+  "U-COMPONENT,DEV.FR.DEF.FIELD",
+  "m/s",
+  1,
+  -2048,
+  12,
+  "NA",
+  0,
+  0
+ ],
+ "053103": [
+  "V-COMPONENT,DEV.FR.DEF.FIELD",
+  "m/s",
+  1,
+  -2048,
+  12,
+  "NA",
+  0,
+  0
+ ],
+ "053104": [
+  "RELATIVE HUMIDITY,DEV.FR.DEF.FIELD",
+  "%",
+  1,
+  -1024,
+  11,
+  "NA",
+  0,
+  0
+ ],
+ "053105": [
+  "THICKNESS,DEV.FR.DEF.FIELD",
+  "m2 s-2",
+  0,
+  -16384,
+  15,
+  "NA",
+  0,
+  0
+ ],
+ "053106": [
+  "TEMPERATURE,DEV.FR.DEF.FIELD",
+  "K",
+  2,
+  -8096,
+  14,
+  "NA",
+  0,
+  0
+ ],
+ "053107": [
+  "PRESSURE AT OBS.LEVEL,DEV.FR.DEF.FIELD",
+  "Pa",
+  0,
+  -16384,
+  15,
+  "NA",
+  0,
+  0
+ ],
+ "053108": [
+  "DEW POINT TEMPERATURE,DEV.FR.DEF.FIELD",
+  "K",
+  1,
+  -1024,
+  11,
+  "NA",
+  0,
+  0
+ ],
+ "053109": [
+  "MAX WIND (GUSTS),DEV.FR.DEF.FIELD",
+  "m/s",
+  1,
+  -2048,
+  12,
+  "NA",
+  0,
+  0
+ ],
+ "053110": [
+  "MAX TEMPERATURE(2M),DEV.FR.DEF.FIELD",
+  "K",
+  1,
+  -1024,
+  11,
+  "NA",
+  0,
+  0
+ ],
+ "053111": [
+  "MIN TEMPERATURE(2M),DEV.FR.DEF.FIELD",
+  "K",
+  1,
+  -1024,
+  11,
+  "NA",
+  0,
+  0
+ ],
+ "053112": [
+  "GROUND MIN.TEMPERATURE,DEV.FR.DEF.FIELD",
+  "K",
+  1,
+  -1024,
+  11,
+  "NA",
+  0,
+  0
+ ],
+ "053113": [
+  "CLOUD COVER,DEV.FR.DEF.FIELD",
+  "%",
+  0,
+  -128,
+  8,
+  "NA",
+  0,
+  0
+ ],
+ "053114": [
+  "LOW CLOUD COVER,DEV.FR.DEF.FIELD",
+  "%",
+  0,
+  -128,
+  8,
+  "NA",
+  0,
+  0
+ ],
+ "053115": [
+  "HORIZONTAL VISIBILITY,DEV.FR.DEF.FIELD",
+  "m",
+  -1,
+  -8192,
+  14,
+  "NA",
+  0,
+  0
+ ],
+ "053116": [
+  "TOTAL PRECIPITATION,DEV.FR.DEF.FIELD",
+  "kg m-2",
+  1,
+  -16384,
+  15,
+  "NA",
+  0,
+  0
+ ],
+ "053117": [
+  "GLOBAL RADIATION,DEV.FR.DEF.FIELD",
+  "J m-2",
+  -4,
+  -32768,
+  16,
+  "NA",
+  0,
+  0
+ ],
+ "054201": [
+  "YEAR OF DECODING",
+  "a",
+  0,
+  0,
+  12,
+  "NA",
+  0,
+  0
+ ],
+ "054202": [
+  "MONTH OF DECODING",
+  "mon",
+  0,
+  0,
+  4,
+  "NA",
+  0,
+  0
+ ],
+ "054203": [
+  "DAY OF DECODING",
+  "d",
+  0,
+  0,
+  6,
+  "NA",
+  0,
+  0
+ ],
+ "054204": [
+  "HOUR OF DECODING",
+  "h",
+  0,
+  0,
+  5,
+  "NA",
+  0,
+  0
+ ],
+ "054205": [
+  "MINUTE OF DECODING",
+  "min",
+  0,
+  0,
+  6,
+  "NA",
+  0,
+  0
+ ],
+ "054211": [
+  "NUMBER OF DAY OF MRZ BACK-UP FILE",
+  "d",
+  0,
+  0,
+  6,
+  "NA",
+  0,
+  0
+ ],
+ "054212": [
+  "NUMBER OF RECORD ON MRZ BACK-UP FILE",
+  "Numeric",
+  0,
+  0,
+  18,
+  "NA",
+  0,
+  0
+ ],
+ "054213": [
+  "DECODING RUNNING ON MFA/MFB (VALUES 1/0)",
+  "Numeric",
+  0,
+  0,
+  2,
+  "NA",
+  0,
+  0
+ ],
+ "055192": [
+  "KIND OF PLANTS",
+  "Code table",
+  0,
+  0,
+  7,
+  "NA",
+  0,
+  0
+ ],
+ "055193": [
+  "STEP OF GROWTH",
+  "Code table",
+  0,
+  0,
+  7,
+  "NA",
+  0,
+  0
+ ],
+ "055194": [
+  "PROGRESS OF GROWTH",
+  "Code table",
+  0,
+  0,
+  4,
+  "NA",
+  0,
+  0
+ ],
+ "055195": [
+  "PLANT DAMAGE",
+  "Code table",
+  0,
+  0,
+  4,
+  "NA",
+  0,
+  0
+ ],
+ "055196": [
+  "LAND USE",
+  "Code table",
+  0,
+  0,
+  3,
+  "NA",
+  0,
+  0
+ ],
+ "055201": [
+  "TYPE OF LAND SURFACE",
+  "Code table",
+  0,
+  0,
+  5,
+  "NA",
+  0,
+  0
+ ],
+ "055202": [
+  "PLANT COVER",
+  "%",
+  0,
+  0,
+  7,
+  "NA",
+  0,
+  0
+ ],
+ "055203": [
+  "LEAF AREA INDEX",
+  "%",
+  0,
+  0,
+  7,
+  "NA",
+  0,
+  0
+ ],
+ "056001": [
+  "FLIGHT CONDITIONS (RECCO)",
+  "Code table",
+  0,
+  0,
+  4,
+  "NA",
+  0,
+  0
+ ],
+ "056002": [
+  "PRESENT WEATHER (RECCO)",
+  "Code table",
+  0,
+  0,
+  4,
+  "NA",
+  0,
+  0
+ ],
+ "056003": [
+  "SIGNIFICANT WEATHER CHANGES",
+  "Code table",
+  0,
+  0,
+  4,
+  "NA",
+  0,
+  0
+ ],
+ "056004": [
+  "DISTANT WEATHER",
+  "Code table",
+  0,
+  0,
+  4,
+  "NA",
+  0,
+  0
+ ],
+ "056005": [
+  "RATE OF ICING",
+  "Code table",
+  0,
+  0,
+  2,
+  "NA",
+  0,
+  0
+ ],
+ "056006": [
+  "TYPE OF ICING AND TYPE OF CONTRAILS",
+  "Code table",
+  0,
+  0,
+  4,
+  "NA",
+  0,
+  0
+ ],
+ "056007": [
+  "ALTITUDE OF BASE OF LAYER IN WHICH I OCC",
+  "m",
+  -1,
+  -40,
+  11,
+  "NA",
+  0,
+  0
+ ],
+ "056008": [
+  "ALTITUDE OF TOP OF LAYER IN WHICH I OCC",
+  "m",
+  -1,
+  -40,
+  11,
+  "NA",
+  0,
+  0
+ ],
+ "056009": [
+  "IN-FLIGHT HORIZONTAL VISIBILITY",
+  "Code table",
+  0,
+  0,
+  2,
+  "NA",
+  0,
+  0
+ ],
+ "056010": [
+  "AMOUNT OF ICE",
+  "Code table",
+  0,
+  0,
+  4,
+  "NA",
+  0,
+  0
+ ],
+ "056011": [
+  "ICE TOPOGRAPHY",
+  "Code table",
+  0,
+  0,
+  4,
+  "NA",
+  0,
+  0
+ ],
+ "056012": [
+  "ICE PUDDLES",
+  "Code table",
+  0,
+  0,
+  4,
+  "NA",
+  0,
+  0
+ ],
+ "056013": [
+  "ORIENTATION OF OPENINGS IN THE ICE",
+  "Code table",
+  0,
+  0,
+  4,
+  "NA",
+  0,
+  0
+ ],
+ "056014": [
+  "WIDTH OF THE OPENINGS IN THE ICE",
+  "m",
+  -1,
+  0,
+  13,
+  "NA",
+  0,
+  0
+ ],
+ "056015": [
+  "INTENSITY OF BIRDSTRIKE WARNING",
+  "Numeric",
+  0,
+  0,
+  4,
+  "NA",
+  0,
+  0
+ ],
+ "056192": [
+  "BLOCK OF THE CONTINUOUS WEATHER TREND",
+  "CCITT IA5",
+  0,
+  0,
+  64,
+  "NA",
+  0,
+  0
+ ],
+ "056193": [
+  "BLOCK OF THE NOTES",
+  "CCITT IA5",
+  0,
+  0,
+  64,
+  "NA",
+  0,
+  0
+ ],
+ "056194": [
+  "BLOCK OF DANGEROUS WEATHER",
+  "CCITT IA5",
+  0,
+  0,
+  64,
+  "NA",
+  0,
+  0
+ ],
+ "056195": [
+  "BLOCK OF WINTER SPORTS OBSERVATION",
+  "CCITT IA5",
+  0,
+  0,
+  64,
+  "NA",
+  0,
+  0
+ ],
+ "056196": [
+  "BLOCK OF ORNITHOLOGICAL OBSERVATION",
+  "CCITT IA5",
+  0,
+  0,
+  64,
+  "NA",
+  0,
+  0
+ ],
+ "056197": [
+  "BLOCK OF WEATHER HISTORY",
+  "CCITT IA5",
+  0,
+  0,
+  64,
+  "NA",
+  0,
+  0
+ ],
+ "056198": [
+  "BLOCK OF ADDITIONAL OBSERVATION",
+  "CCITT IA5",
+  0,
+  0,
+  64,
+  "NA",
+  0,
+  0
+ ],
+ "056199": [
+  "BLOCK OF 9SPSPSPSP",
+  "CCITT IA5",
+  0,
+  0,
+  64,
+  "NA",
+  0,
+  0
+ ],
+ "056200": [
+  "BLOCK OF PHAENOLOGICAL REPORT",
+  "CCITT IA5",
+  0,
+  0,
+  64,
+  "NA",
+  0,
+  0
+ ],
+ "056201": [
+  "BLOCK OF ADDITIONAL COMMENT",
+  "CCITT IA5",
+  0,
+  0,
+  64,
+  "NA",
+  0,
+  0
+ ],
+ "056202": [
+  "BLOCK OF ADDITIONAL COMMENT",
+  "CCITT IA5",
+  0,
+  0,
+  200,
+  "NA",
+  0,
+  0
+ ],
+ "056203": [
+  "BLOCK OF LAST CHANGE USER",
+  "CCITT IA5",
+  0,
+  0,
+  64,
+  "NA",
+  0,
+  0
+ ],
+ "056204": [
+  "BLOCK OF LAST CHANGE COMMENT",
+  "CCITT IA5",
+  0,
+  0,
+  64,
+  "NA",
+  0,
+  0
+ ],
+ "056205": [
+  "BLOCK OF PRECIPITATION IN KWV",
+  "CCITT IA5",
+  0,
+  0,
+  64,
+  "NA",
+  0,
+  0
+ ],
+ "056206": [
+  "BLOCK OF PRECIPITATION ACCRETION IN KWV",
+  "CCITT IA5",
+  0,
+  0,
+  64,
+  "NA",
+  0,
+  0
+ ],
+ "056207": [
+  "BLOCK OF OTHER WEATHER PHENOMENA IN KWV",
+  "CCITT IA5",
+  0,
+  0,
+  64,
+  "NA",
+  0,
+  0
+ ]
+}

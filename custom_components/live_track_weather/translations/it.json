@@ -24,7 +24,8 @@
           "map_layers": "Strati della mappa: regioni degli incendi e terremoti",
           "knmi": "Radar sui Paesi Bassi (chiave KNMI)",
           "geonames": "Nome utente GeoNames",
-          "frost": "Norvegia e Svalbard (ID client MET Norway Frost)"
+          "frost": "Norvegia e Svalbard (ID client MET Norway Frost)",
+          "stations": "Stazioni meteo di tutto il mondo (WMO WIS2)"
         }
       },
       "polling": {
@@ -102,6 +103,15 @@
         },
         "data_description": {
           "frost_client_id": "Il tuo ID client gratuito di Frost di MET Norway (frost.met.no/auth/requestCredentials.html; serve solo l'ID client). Con esso la mappa mostra un punto verde acqua per ogni stazione meteo delle Svalbard e di Jan Mayen che trasmette temperatura e vento, etichettato con la temperatura e con le ultime letture al clic; e in Norvegia e alle Svalbard \"Wind at ...\" e \"Temperature at ...\" vengono dalle stazioni Frost più vicine, prima di GeoNames. La posizione di ciascuno di questi luoghi viene inviata a Frost (arrotondata a circa 11 m) per trovarne le stazioni più vicine, una volta e dopo ogni spostamento di oltre 1 km; le loro letture vengono richieste ogni 10 minuti, e quelle della mappa ogni 10 minuti. Lascia vuoto per smettere di usare Frost."
+        }
+      },
+      "stations": {
+        "title": "Stazioni meteo di tutto il mondo (WMO WIS2)",
+        "data": {
+          "wis2_stations": "Stazioni meteo da WMO WIS2 sulla mappa"
+        },
+        "data_description": {
+          "wis2_stations": "Aggiunge alla mappa uno strato di piccoli punti, uno per ogni stazione meteo di cui i servizi meteorologici nazionali condividono l'ultimo rilevamento come dati essenziali dell'OMM su WIS2, colorati in base alla temperatura e con le letture nelle tue unità al clic. Un rilevamento resta sulla mappa fino a 12 ore. Lo strato parte deselezionato nel controllo degli strati della mappa. Finché questa opzione è attiva, Home Assistant tiene aperta una connessione con un Global Broker dell'OMM (prima quello di Météo-France, altri se non risponde), scarica dai server dei servizi meteorologici i rilevamenti non contenuti nelle notifiche, in tutto circa 15-30 MB all'ora, e una volta al mese il registro delle stazioni dell'OMM (circa 24 MB) per collocare le stazioni i cui rilevamenti non riportano la posizione. Nessuna tua posizione viene inviata. Disattivato per impostazione predefinita."
         }
       }
     },

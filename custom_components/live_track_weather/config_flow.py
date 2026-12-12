@@ -12,6 +12,7 @@ own accounts: the KNMI key for radar over the Netherlands (item 278; left empty,
 username (item 352 step 4b; METAR weather where NWS has no station, the sea's name on "Depth at ...") and the
 MET Norway Frost client ID (item 311; Svalbard and Jan Mayen station markers, measured weather in Norway and
 Svalbard). Each key or account is checked once with its own service when it is new; left empty, that part is off.
+Last, weather stations worldwide from WMO WIS2 (item 378, contract D23): one switch, off by default.
 """
 
 from __future__ import annotations
@@ -42,9 +43,11 @@ from .const import (
     CONF_SMOKE_AQI,
     CONF_WATCH_ENTITIES,
     CONF_WATCH_HOME,
+    CONF_WIS2_STATIONS,
     DEFAULT_OBSERVE_AIRPORTS_ONLY,
     DEFAULT_SCAN_INTERVAL,
     DEFAULT_WATCH_HOME,
+    DEFAULT_WIS2_STATIONS,
     DOMAIN,
     MAP_REGIONS,
     MAX_SCAN_INTERVAL,
@@ -128,6 +131,9 @@ class LiveTrackWeatherOptions(OptionsFlow):
     async def async_step_frost(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
         return await self._page("frost", user_input)
 
+    async def async_step_stations(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
+        return await self._page("stations", user_input)
+
     # ------------------------------------------------------------------ shared
 
     @staticmethod
@@ -147,6 +153,8 @@ class LiveTrackWeatherOptions(OptionsFlow):
                                                         translation_key=CONF_ALERT_THRESHOLD)))
         if key == CONF_OBSERVE_AIRPORTS_ONLY:
             return vol.Required(key, default=current.get(key, DEFAULT_OBSERVE_AIRPORTS_ONLY)), BooleanSelector()
+        if key == CONF_WIS2_STATIONS:
+            return vol.Required(key, default=current.get(key, DEFAULT_WIS2_STATIONS)), BooleanSelector()
         if key == CONF_FIRE_KM:
             return (vol.Required(key, default=current.get(key, FIRE_KM_DEFAULT)),
                     NumberSelector(NumberSelectorConfig(min=5, max=150, step=1, unit_of_measurement="km",
@@ -175,6 +183,8 @@ class LiveTrackWeatherOptions(OptionsFlow):
             return bool(user_input.get(key, DEFAULT_WATCH_HOME))
         if key == CONF_OBSERVE_AIRPORTS_ONLY:
             return bool(user_input.get(key, DEFAULT_OBSERVE_AIRPORTS_ONLY))
+        if key == CONF_WIS2_STATIONS:
+            return bool(user_input.get(key, DEFAULT_WIS2_STATIONS))
         if key == CONF_WATCH_ENTITIES:
             return list(user_input.get(key) or [])
         if key == CONF_ALERT_THRESHOLD:

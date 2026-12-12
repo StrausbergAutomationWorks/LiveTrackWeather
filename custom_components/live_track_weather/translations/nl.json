@@ -24,7 +24,8 @@
           "map_layers": "Kaartlagen: brandregio's en aardbevingen",
           "knmi": "Radar boven Nederland (KNMI-sleutel)",
           "geonames": "GeoNames-gebruikersnaam",
-          "frost": "Noorwegen en Spitsbergen (MET Norway Frost-client-ID)"
+          "frost": "Noorwegen en Spitsbergen (MET Norway Frost-client-ID)",
+          "stations": "Weerstations wereldwijd (WMO WIS2)"
         }
       },
       "polling": {
@@ -102,6 +103,15 @@
         },
         "data_description": {
           "frost_client_id": "Je eigen gratis client-ID van Frost van MET Norway (frost.met.no/auth/requestCredentials.html; alleen de client-ID is nodig). Daarmee toont de kaart een blauwgroene stip voor elk weerstation op Spitsbergen en Jan Mayen dat temperatuur en wind meldt, met de temperatuur als label en bij aanklikken de laatste metingen; en in Noorwegen en op Spitsbergen komen \"Wind at ...\" en \"Temperature at ...\" van de dichtstbijzijnde Frost-stations, vóór GeoNames. De locatie van elke zo'n plaats wordt naar Frost gestuurd (afgerond op ongeveer 11 m) om de dichtstbijzijnde stations te vinden, één keer en na elke verplaatsing van meer dan 1 km; hun metingen worden elke 10 minuten opgevraagd, en die van de kaart elke 10 minuten. Laat leeg om Frost niet meer te gebruiken."
+        }
+      },
+      "stations": {
+        "title": "Weerstations wereldwijd (WMO WIS2)",
+        "data": {
+          "wis2_stations": "Weerstations van WMO WIS2 op de kaart"
+        },
+        "data_description": {
+          "wis2_stations": "Voegt een kaartlaag met kleine stippen toe, één per weerstation waarvan de nationale weerdiensten de laatste waarneming delen als WMO-kerngegevens op WIS2, gekleurd naar temperatuur en bij aanklikken met de metingen in jouw eenheden. Een waarneming blijft tot 12 uur op de kaart. De laag staat eerst uit in de laagkeuze van de kaart. Zolang dit aan staat, houdt Home Assistant één verbinding open met een WMO Global Broker (eerst die van Météo-France, andere als die niet antwoordt), downloadt de waarnemingen die niet in de meldingen zitten van de servers van de weerdiensten zelf, samen ongeveer 15 tot 30 MB per uur, en eens per maand het stationsregister van de WMO (ongeveer 24 MB) om stations te plaatsen waarvan de waarnemingen geen positie bevatten. Er wordt geen locatie van jou verzonden. Standaard uit."
         }
       }
     },

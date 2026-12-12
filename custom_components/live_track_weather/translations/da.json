@@ -24,7 +24,8 @@
           "map_layers": "Kortlag: brandregioner og jordskælv",
           "knmi": "Radar over Nederlandene (KNMI-nøgle)",
           "geonames": "GeoNames-brugernavn",
-          "frost": "Norge og Svalbard (MET Norway Frost klient-ID)"
+          "frost": "Norge og Svalbard (MET Norway Frost klient-ID)",
+          "stations": "Vejrstationer i hele verden (WMO WIS2)"
         }
       },
       "polling": {
@@ -102,6 +103,15 @@
         },
         "data_description": {
           "frost_client_id": "Dit eget gratis klient-ID fra MET Norways Frost (frost.met.no/auth/requestCredentials.html; kun klient-ID'et behøves). Med det viser kortet en blågrøn prik for hver vejrstation på Svalbard og Jan Mayen, der melder temperatur og vind, mærket med temperaturen og med de seneste målinger, når der klikkes; og i Norge og på Svalbard kommer \"Wind at ...\" og \"Temperature at ...\" fra de nærmeste Frost-stationer, før GeoNames. Hvert sådant steds placering sendes til Frost (afrundet til omkring 11 m) for at finde de nærmeste stationer, én gang og efter hver flytning på mere end 1 km; deres målinger hentes hvert 10. minut, og kortets hvert 10. minut. Lad feltet stå tomt for at holde op med at bruge Frost."
+        }
+      },
+      "stations": {
+        "title": "Vejrstationer i hele verden (WMO WIS2)",
+        "data": {
+          "wis2_stations": "Vejrstationer fra WMO WIS2 på kortet"
+        },
+        "data_description": {
+          "wis2_stations": "Tilføjer et kortlag med små prikker, én for hver vejrstation, hvis seneste melding de nationale vejrtjenester deler som WMO-kernedata på WIS2, farvet efter temperaturen og med målingerne i dine enheder, når der klikkes. En melding bliver på kortet i op til 12 timer. Laget starter uden flueben i kortets lagvælger. Mens dette er slået til, holder Home Assistant én forbindelse åben til en WMO Global Broker (Météo-Frances først, andre hvis den ikke svarer), henter de meldinger, der ikke følger med i notitserne, fra vejrtjenesternes egne servere, i alt omkring 15 til 30 MB i timen, og en gang om måneden WMO's stationsregister (omkring 24 MB) for at placere stationer, hvis meldinger ikke har nogen position. Ingen af dine positioner sendes. Slået fra som standard."
         }
       }
     },

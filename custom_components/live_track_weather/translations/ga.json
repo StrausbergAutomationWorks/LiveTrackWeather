@@ -24,7 +24,8 @@
           "map_layers": "Sraitheanna léarscáile: réigiúin tine agus creathanna talún",
           "knmi": "Radar os cionn na hÍsiltíre (eochair KNMI)",
           "geonames": "Ainm úsáideora GeoNames",
-          "frost": "An Iorua agus Svalbard (aitheantas cliaint MET Norway Frost)"
+          "frost": "An Iorua agus Svalbard (aitheantas cliaint MET Norway Frost)",
+          "stations": "Stáisiúin aimsire ar fud an domhain (WMO WIS2)"
         }
       },
       "polling": {
@@ -102,6 +103,15 @@
         },
         "data_description": {
           "frost_client_id": "D'aitheantas cliaint saor in aisce féin ó Frost MET Norway (frost.met.no/auth/requestCredentials.html; níl ag teastáil ach an t-aitheantas cliaint). Leis, taispeánann an léarscáil ponc glasghorm do gach stáisiún aimsire i Svalbard agus Jan Mayen a thuairiscíonn teocht agus gaoth, lipéadaithe leis an teocht agus na léamha is déanaí á dtaispeáint nuair a chliceáiltear air; agus san Iorua agus i Svalbard tagann \"Wind at ...\" agus \"Temperature at ...\" ó na stáisiúin Frost is gaire, roimh GeoNames. Seoltar suíomh gach áite den sórt sin chuig Frost (slánaithe go dtí thart ar 11 m) chun a stáisiúin is gaire a aimsiú, uair amháin agus tar éis gach bogadh níos mó ná 1 km; iarrtar a léamha gach 10 nóiméad, agus léamha na léarscáile gach 10 nóiméad. Fág folamh chun stop a chur le Frost a úsáid."
+        }
+      },
+      "stations": {
+        "title": "Stáisiúin aimsire ar fud an domhain (WMO WIS2)",
+        "data": {
+          "wis2_stations": "Stáisiúin aimsire ó WMO WIS2 ar an léarscáil"
+        },
+        "data_description": {
+          "wis2_stations": "Cuireann sé sraith léarscáile de phoncanna beaga leis, ponc amháin do gach stáisiún aimsire a roinneann na seirbhísí náisiúnta aimsire a thuairisc is déanaí mar shonraí lárnacha WMO ar WIS2, daite de réir na teochta, agus na léamha i d'aonaid féin á dtaispeáint nuair a chliceáiltear air. Fanann tuairisc ar an léarscáil suas le 12 uair an chloig. Níl tic leis an sraith ar dtús i rialú sraitheanna na léarscáile. Fad atá sé seo ar siúl, coinníonn Home Assistant nasc amháin oscailte le Global Broker de chuid WMO (ceann Météo-France ar dtús, cinn eile mura bhfreagraíonn sé), íoslódálann sé ó fhreastalaithe na seirbhísí aimsire na tuairiscí nach bhfuil sna fógraí, timpeall 15 go 30 MB san uair ar fad, agus uair sa mhí clár stáisiún WMO (timpeall 24 MB) chun stáisiúin a shuíomh nach bhfuil suíomh ina dtuairiscí. Ní sheoltar aon suíomh de do chuid. Múchta de réir réamhshocraithe."
         }
       }
     },

@@ -44,6 +44,7 @@ from .shared_map_card import async_offer_map_card, async_withdraw_map_card
 from . import usgs
 from .usgs_coordinator import (QuakeCoordinator, RiverCoordinator, StormReportCoordinator, VolcanoCoordinator,
                                WinterReportCoordinator)
+from .wis2_coordinator import Wis2Stations, wanted as wis2_wanted
 
 # ! A new platform needs a FULL Home Assistant restart, not a reload
 # (06_MAP_CONTRACT.md D6a-0c).
@@ -154,6 +155,12 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
     winter = WinterReportCoordinator(hass, entry)
     data[f"{entry.entry_id}_winter_reports"] = winter
     entry.async_create_background_task(hass, winter.async_refresh(), f"{DOMAIN} winter reports first refresh")
+    # Observed weather from WMO WIS2 (item 378, contract D23): only with the option on. Its start reads .storage,
+    # connects and builds the first file in the background; set-up never waits on a broker.
+    if wis2_wanted(entry):
+        stations = Wis2Stations(hass, entry)
+        data[f"{entry.entry_id}_wis2"] = stations
+        entry.async_create_background_task(hass, stations.async_start(), f"{DOMAIN} wis2 start")
     # Places (Weather SSOT item 334): home and any watched person, tracker or zone, each inside an alert or
     # not. Reads the alerts and MET warnings above; adds only NWS /zones lookups, kept in .storage.
     watch = PlaceWatch(hass, entry, coordinator, data[f"{entry.entry_id}_met_warnings"])
@@ -185,7 +192,7 @@ async def async_unload_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
         hass.data.get(DOMAIN, {}).pop(f"{entry.entry_id}_storms", None)
         hass.data.get(DOMAIN, {}).pop(f"{entry.entry_id}_outlook", None)
         for suffix in ("met_warnings", "met_marine", "met_points", "knmi", "places", "fire_map", "air_sites_map",
-                       "quakes", "volcanoes", "rivers", "storm_reports", "winter_reports", "frost"):
+                       "quakes", "volcanoes", "rivers", "storm_reports", "winter_reports", "frost", "wis2"):
             hass.data.get(DOMAIN, {}).pop(f"{entry.entry_id}_{suffix}", None)
         hass.data.get(DOMAIN, {}).pop("knmi_relay", None)
     return unloaded

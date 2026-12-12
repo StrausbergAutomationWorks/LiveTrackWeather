@@ -24,7 +24,8 @@
           "map_layers": "Camadas do mapa: regiões de incêndio e terremotos",
           "knmi": "Radar sobre a Holanda (chave do KNMI)",
           "geonames": "Nome de usuário do GeoNames",
-          "frost": "Noruega e Svalbard (ID de cliente do MET Norway Frost)"
+          "frost": "Noruega e Svalbard (ID de cliente do MET Norway Frost)",
+          "stations": "Estações meteorológicas do mundo todo (WMO WIS2)"
         }
       },
       "polling": {
@@ -102,6 +103,15 @@
         },
         "data_description": {
           "frost_client_id": "Seu próprio ID de cliente gratuito do Frost do MET Norway (frost.met.no/auth/requestCredentials.html; só o ID de cliente é necessário). Com ele, o mapa mostra um ponto verde-azulado para cada estação meteorológica de Svalbard e Jan Mayen que informa temperatura e vento, com a temperatura como rótulo e as leituras mais recentes ao clicar; e na Noruega e em Svalbard \"Wind at ...\" e \"Temperature at ...\" vêm das estações Frost mais próximas, antes do GeoNames. A localização de cada um desses locais é enviada ao Frost (arredondada para cerca de 11 m) para encontrar as estações mais próximas, uma vez e depois de cada deslocamento de mais de 1 km; as leituras delas são pedidas a cada 10 minutos, e as do mapa a cada 10 minutos. Deixe vazio para parar de usar o Frost."
+        }
+      },
+      "stations": {
+        "title": "Estações meteorológicas do mundo todo (WMO WIS2)",
+        "data": {
+          "wis2_stations": "Estações meteorológicas do WMO WIS2 no mapa"
+        },
+        "data_description": {
+          "wis2_stations": "Adiciona uma camada do mapa com pequenos pontos, um para cada estação meteorológica cujo relatório mais recente os serviços meteorológicos nacionais compartilham como dados essenciais da OMM no WIS2, coloridos pela temperatura e com as leituras nas suas unidades ao clicar. Um relatório fica no mapa por até 12 horas. A camada começa desmarcada no controle de camadas do mapa. Enquanto isso estiver ligado, o Home Assistant mantém uma conexão aberta com um Global Broker da OMM (primeiro o da Météo-France, outros se ele não responder), baixa dos servidores dos serviços meteorológicos os relatórios que não vêm nas notificações, ao todo cerca de 15 a 30 MB por hora, e uma vez por mês o registro de estações da OMM (cerca de 24 MB) para posicionar estações cujos relatórios não trazem posição. Nenhuma localização sua é enviada. Desligado por padrão."
         }
       }
     },

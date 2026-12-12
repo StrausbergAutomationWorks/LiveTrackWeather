@@ -24,7 +24,8 @@
           "map_layers": "Kartenebenen: Brandregionen und Erdbeben",
           "knmi": "Radar über den Niederlanden (KNMI-Schlüssel)",
           "geonames": "GeoNames-Benutzername",
-          "frost": "Norwegen und Svalbard (MET Norway Frost Client-ID)"
+          "frost": "Norwegen und Svalbard (MET Norway Frost Client-ID)",
+          "stations": "Wetterstationen weltweit (WMO WIS2)"
         }
       },
       "polling": {
@@ -102,6 +103,15 @@
         },
         "data_description": {
           "frost_client_id": "Ihre eigene kostenlose Client-ID von MET Norways Frost (frost.met.no/auth/requestCredentials.html; nur die Client-ID wird gebraucht). Damit zeigt die Karte einen türkisfarbenen Punkt für jede Wetterstation auf Svalbard und Jan Mayen, die Temperatur und Wind meldet, beschriftet mit der Temperatur und beim Anklicken mit den neuesten Messwerten; und in Norwegen und auf Svalbard kommen \"Wind at ...\" und \"Temperature at ...\" von den nächsten Frost-Stationen, vor GeoNames. Der Standort jedes solchen Orts wird an Frost gesendet (auf etwa 11 m gerundet), um seine nächsten Stationen zu finden, einmal und nach jeder Bewegung um mehr als 1 km; deren Messwerte werden alle 10 Minuten abgefragt, die der Karte ebenfalls alle 10 Minuten. Leer lassen, um Frost nicht mehr zu nutzen."
+        }
+      },
+      "stations": {
+        "title": "Wetterstationen weltweit (WMO WIS2)",
+        "data": {
+          "wis2_stations": "Wetterstationen aus WMO WIS2 auf der Karte"
+        },
+        "data_description": {
+          "wis2_stations": "Fügt eine Kartenebene mit kleinen Punkten hinzu, einen für jede Wetterstation, deren neueste Meldung die nationalen Wetterdienste als WMO-Kerndaten über WIS2 teilen, gefärbt nach der Temperatur und beim Anklicken mit den Messwerten in Ihren Einheiten. Eine Meldung bleibt bis zu 12 Stunden auf der Karte. Die Ebene ist in der Ebenenauswahl der Karte zunächst abgewählt. Solange dies eingeschaltet ist, hält Home Assistant eine Verbindung zu einem WMO Global Broker offen (zuerst dem von Météo-France, andere, wenn er nicht antwortet), lädt die Meldungen, die nicht in den Benachrichtigungen enthalten sind, von den Servern der Wetterdienste, zusammen etwa 15 bis 30 MB pro Stunde, und einmal im Monat das Stationsregister der WMO (etwa 24 MB), um Stationen zu platzieren, deren Meldungen keine Position enthalten. Kein Standort von Ihnen wird gesendet. Standardmäßig aus."
         }
       }
     },

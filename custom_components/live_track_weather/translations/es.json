@@ -24,7 +24,8 @@
           "map_layers": "Capas del mapa: regiones de incendios y terremotos",
           "knmi": "Radar sobre los Países Bajos (clave de KNMI)",
           "geonames": "Usuario de GeoNames",
-          "frost": "Noruega y Svalbard (ID de cliente de MET Norway Frost)"
+          "frost": "Noruega y Svalbard (ID de cliente de MET Norway Frost)",
+          "stations": "Estaciones meteorológicas de todo el mundo (WMO WIS2)"
         }
       },
       "polling": {
@@ -102,6 +103,15 @@
         },
         "data_description": {
           "frost_client_id": "Tu propio ID de cliente gratuito de Frost de MET Norway (frost.met.no/auth/requestCredentials.html; solo hace falta el ID de cliente). Con él, el mapa muestra un punto verde azulado por cada estación meteorológica de Svalbard y Jan Mayen que informa de temperatura y viento, rotulado con la temperatura y con las últimas lecturas al hacer clic; y en Noruega y Svalbard \"Wind at ...\" y \"Temperature at ...\" vienen de las estaciones de Frost más cercanas, por delante de GeoNames. La ubicación de cada uno de esos lugares se envía a Frost (redondeada a unos 11 m) para encontrar sus estaciones más cercanas, una vez y tras cada desplazamiento de más de 1 km; sus lecturas se piden cada 10 minutos, y las del mapa cada 10 minutos. Déjalo vacío para dejar de usar Frost."
+        }
+      },
+      "stations": {
+        "title": "Estaciones meteorológicas de todo el mundo (WMO WIS2)",
+        "data": {
+          "wis2_stations": "Estaciones meteorológicas de WMO WIS2 en el mapa"
+        },
+        "data_description": {
+          "wis2_stations": "Añade una capa del mapa de puntos pequeños, uno por cada estación meteorológica cuyo último informe comparten los servicios meteorológicos nacionales como datos básicos de la OMM en WIS2, coloreados según la temperatura y con las lecturas en tus unidades al hacer clic. Un informe se queda en el mapa hasta 12 horas. La capa empieza desmarcada en el control de capas del mapa. Mientras esto está activado, Home Assistant mantiene abierta una conexión con un Global Broker de la OMM (primero el de Météo-France, otros si no responde), descarga de los servidores de los servicios meteorológicos los informes que no vienen en los avisos, en total unos 15 a 30 MB por hora, y una vez al mes el registro de estaciones de la OMM (unos 24 MB) para situar las estaciones cuyos informes no traen posición. No se envía ninguna ubicación tuya. Desactivado por defecto."
         }
       }
     },

@@ -24,7 +24,8 @@
           "map_layers": "Warstwy mapy: regiony pożarów i trzęsienia ziemi",
           "knmi": "Radar nad Holandią (klucz KNMI)",
           "geonames": "Nazwa użytkownika GeoNames",
-          "frost": "Norwegia i Svalbard (identyfikator klienta MET Norway Frost)"
+          "frost": "Norwegia i Svalbard (identyfikator klienta MET Norway Frost)",
+          "stations": "Stacje pogodowe na całym świecie (WMO WIS2)"
         }
       },
       "polling": {
@@ -102,6 +103,15 @@
         },
         "data_description": {
           "frost_client_id": "Twój własny bezpłatny identyfikator klienta z Frost MET Norway (frost.met.no/auth/requestCredentials.html; potrzebny jest tylko identyfikator klienta). Z nim mapa pokazuje turkusową kropkę dla każdej stacji pogodowej na Svalbardzie i Jan Mayen, która podaje temperaturę i wiatr, opisaną temperaturą i pokazującą najnowsze odczyty po kliknięciu; a w Norwegii i na Svalbardzie \"Wind at ...\" i \"Temperature at ...\" pochodzą z najbliższych stacji Frost, przed GeoNames. Lokalizacja każdego takiego miejsca jest wysyłana do Frost (zaokrąglona do około 11 m), aby znaleźć najbliższe stacje, raz i po każdym przemieszczeniu o ponad 1 km; ich odczyty są pobierane co 10 minut, a odczyty mapy co 10 minut. Pozostaw puste, aby przestać korzystać z Frost."
+        }
+      },
+      "stations": {
+        "title": "Stacje pogodowe na całym świecie (WMO WIS2)",
+        "data": {
+          "wis2_stations": "Stacje pogodowe z WMO WIS2 na mapie"
+        },
+        "data_description": {
+          "wis2_stations": "Dodaje warstwę mapy z małymi kropkami, po jednej na każdą stację pogodową, której najnowszy raport krajowe służby meteorologiczne udostępniają jako podstawowe dane WMO w WIS2, pokolorowanymi według temperatury i pokazującymi po kliknięciu odczyty w twoich jednostkach. Raport zostaje na mapie do 12 godzin. Warstwa jest na początku odznaczona w wyborze warstw mapy. Gdy ta opcja jest włączona, Home Assistant utrzymuje jedno otwarte połączenie z Global Brokerem WMO (najpierw z brokerem Météo-France, z innymi, gdy ten nie odpowiada), pobiera z serwerów służb meteorologicznych raporty nieprzesłane w powiadomieniach, łącznie około 15–30 MB na godzinę, a raz w miesiącu rejestr stacji WMO (około 24 MB), aby umieścić stacje, których raporty nie podają położenia. Nie jest wysyłana żadna twoja lokalizacja. Domyślnie wyłączone."
         }
       }
     },

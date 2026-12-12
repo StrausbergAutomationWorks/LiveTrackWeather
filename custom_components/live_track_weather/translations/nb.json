@@ -24,7 +24,8 @@
           "map_layers": "Kartlag: brannregioner og jordskjelv",
           "knmi": "Radar over Nederland (KNMI-nøkkel)",
           "geonames": "GeoNames-brukernavn",
-          "frost": "Norge og Svalbard (MET Norway Frost klient-ID)"
+          "frost": "Norge og Svalbard (MET Norway Frost klient-ID)",
+          "stations": "Værstasjoner over hele verden (WMO WIS2)"
         }
       },
       "polling": {
@@ -102,6 +103,15 @@
         },
         "data_description": {
           "frost_client_id": "Din egen gratis klient-ID fra MET Norways Frost (frost.met.no/auth/requestCredentials.html; bare klient-ID-en trengs). Med den viser kartet en blågrønn prikk for hver værstasjon på Svalbard og Jan Mayen som melder temperatur og vind, merket med temperaturen og med de siste målingene når du klikker; og i Norge og på Svalbard kommer \"Wind at ...\" og \"Temperature at ...\" fra de nærmeste Frost-stasjonene, foran GeoNames. Hvert slikt steds posisjon sendes til Frost (avrundet til omtrent 11 m) for å finne de nærmeste stasjonene, én gang og etter hver flytting på mer enn 1 km; målingene deres hentes hvert 10. minutt, og kartets hvert 10. minutt. La feltet stå tomt for å slutte å bruke Frost."
+        }
+      },
+      "stations": {
+        "title": "Værstasjoner over hele verden (WMO WIS2)",
+        "data": {
+          "wis2_stations": "Værstasjoner fra WMO WIS2 på kartet"
+        },
+        "data_description": {
+          "wis2_stations": "Legger til et kartlag med små prikker, én for hver værstasjon som de nasjonale værtjenestene deler siste observasjon fra som WMO-kjernedata på WIS2, farget etter temperaturen og med målingene i dine enheter når du klikker. En observasjon blir værende på kartet i opptil 12 timer. Laget er ikke avkrysset i kartets lagvelger i starten. Mens dette er slått på, holder Home Assistant én forbindelse åpen til en WMO Global Broker (Météo-Frances først, andre hvis den ikke svarer), henter observasjonene som ikke følger med i varslene fra værtjenestenes egne servere, til sammen omtrent 15 til 30 MB i timen, og én gang i måneden WMOs stasjonsregister (omtrent 24 MB) for å plassere stasjoner som ikke oppgir posisjon. Ingen posisjon fra deg sendes. Av som standard."
         }
       }
     },

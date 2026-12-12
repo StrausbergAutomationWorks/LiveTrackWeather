@@ -218,6 +218,12 @@ KNMI_TILE_PATH = f"/api/{DOMAIN}/radar/knmi"
 KNMI_ATTRIBUTION = "Radar: KNMI, CC BY 4.0, modified"
 
 
+# Observed weather from WMO WIS2 (Weather SSOT item 378, contract D23): station dots worldwide, behind this option,
+# off by default. The rest of the layer's numbers are in wis2.py.
+CONF_WIS2_STATIONS = "wis2_stations"
+DEFAULT_WIS2_STATIONS = False
+
+
 # The options' pages (config_flow.py): page -> its fields, in the order shown. Each page saves only its own fields, so
 # a new source is a new page here, with its step in config_flow.py and its texts under options.step.<page> in
 # strings.json and every translation (Weather SSOT 9.7).
@@ -229,4 +235,5 @@ OPTION_PAGES: dict[str, tuple[str, ...]] = {
     "knmi": (CONF_KNMI_KEY,),
     "geonames": (CONF_GEONAMES_USER,),
     "frost": (CONF_FROST_ID,),
+    "stations": (CONF_WIS2_STATIONS,),
 }

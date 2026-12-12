@@ -60,6 +60,9 @@ async def async_setup_entry(
     async_add_entities([StormReportsSensor(data[f"{entry.entry_id}_storm_reports"], entry)])
     # item 353: winter reports, a second D19 point layer (D21 amended)
     async_add_entities([WinterReportsSensor(data[f"{entry.entry_id}_winter_reports"], entry)])
+    # item 378: weather stations worldwide from WMO WIS2, a D19 point layer (D23); unavailable with the option off
+    from .wis2_coordinator import Wis2StationsSensor
+    async_add_entities([Wis2StationsSensor(data.get(f"{entry.entry_id}_wis2"), entry, _device(entry))])
     # item 350: wind and temperature observed at each watched place
     place_sensors.async_add(hass, entry, async_add_entities)
 

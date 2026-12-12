@@ -24,7 +24,8 @@
           "map_layers": "Couches de la carte : régions de feux et séismes",
           "knmi": "Radar sur les Pays-Bas (clé KNMI)",
           "geonames": "Nom d'utilisateur GeoNames",
-          "frost": "Norvège et Svalbard (identifiant client MET Norway Frost)"
+          "frost": "Norvège et Svalbard (identifiant client MET Norway Frost)",
+          "stations": "Stations météo du monde entier (WMO WIS2)"
         }
       },
       "polling": {
@@ -102,6 +103,15 @@
         },
         "data_description": {
           "frost_client_id": "Votre propre identifiant client gratuit de Frost de MET Norway (frost.met.no/auth/requestCredentials.html ; seul l'identifiant client est nécessaire). Avec lui, la carte affiche un point bleu sarcelle pour chaque station météo du Svalbard et de Jan Mayen qui transmet température et vent, étiqueté avec la température et affichant les dernières mesures au clic ; et en Norvège et au Svalbard, \"Wind at ...\" et \"Temperature at ...\" viennent des stations Frost les plus proches, avant GeoNames. La position de chacun de ces lieux est envoyée à Frost (arrondie à environ 11 m) pour trouver ses stations les plus proches, une fois puis après chaque déplacement de plus de 1 km ; leurs mesures sont demandées toutes les 10 minutes, et celles de la carte toutes les 10 minutes. Laissez vide pour ne plus utiliser Frost."
+        }
+      },
+      "stations": {
+        "title": "Stations météo du monde entier (WMO WIS2)",
+        "data": {
+          "wis2_stations": "Stations météo de WMO WIS2 sur la carte"
+        },
+        "data_description": {
+          "wis2_stations": "Ajoute à la carte une couche de petits points, un par station météo dont les services météorologiques nationaux partagent le dernier relevé en données essentielles de l'OMM sur WIS2, colorés selon la température et affichant les mesures dans vos unités au clic. Un relevé reste sur la carte jusqu'à 12 heures. La couche est décochée au départ dans le sélecteur de couches de la carte. Tant que c'est activé, Home Assistant garde une connexion ouverte avec un Global Broker de l'OMM (celui de Météo-France d'abord, d'autres s'il ne répond pas), télécharge sur les serveurs des services météorologiques les relevés absents des notifications, environ 15 à 30 Mo par heure au total, et une fois par mois le registre des stations de l'OMM (environ 24 Mo) pour placer les stations dont les relevés n'indiquent pas de position. Aucune position vous concernant n'est envoyée. Désactivé par défaut."
         }
       }
     },

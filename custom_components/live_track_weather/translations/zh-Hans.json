@@ -24,7 +24,8 @@
           "map_layers": "地图图层：火点区域和地震",
           "knmi": "荷兰雷达（KNMI 密钥）",
           "geonames": "GeoNames 用户名",
-          "frost": "挪威和斯瓦尔巴（MET Norway Frost 客户端 ID）"
+          "frost": "挪威和斯瓦尔巴（MET Norway Frost 客户端 ID）",
+          "stations": "全球气象站（WMO WIS2）"
         }
       },
       "polling": {
@@ -102,6 +103,15 @@
         },
         "data_description": {
           "frost_client_id": "你自己在 MET Norway 的 Frost 申请的免费客户端 ID（frost.met.no/auth/requestCredentials.html；只需要客户端 ID）。有了它，地图会为斯瓦尔巴和扬马延岛每个报告温度和风的气象站显示一个青绿色圆点，标注温度，点击时显示最新读数；在挪威和斯瓦尔巴，\"Wind at ...\" 和 \"Temperature at ...\" 取自最近的 Frost 气象站，优先于 GeoNames。每个此类地点的位置（四舍五入到约 11 米）会发送给 Frost 以查找最近的气象站，首次一次，之后每移动超过 1 公里一次；它们的读数每 10 分钟请求一次，地图的读数也是每 10 分钟一次。留空即停止使用 Frost。"
+        }
+      },
+      "stations": {
+        "title": "全球气象站（WMO WIS2）",
+        "data": {
+          "wis2_stations": "在地图上显示 WMO WIS2 的气象站"
+        },
+        "data_description": {
+          "wis2_stations": "在地图上添加一个由小圆点组成的图层，每个气象站一个点；这些站点的最新观测由各国气象部门作为 WMO 核心数据在 WIS2 上共享。圆点按温度着色，点击时以你的单位显示读数。一条观测最多在地图上保留 12 小时。该图层在地图的图层控件中默认不勾选。开启后，Home Assistant 会与一个 WMO 全球代理（Global Broker）保持一个连接（优先使用 Météo-France 的，若无响应则换用其他代理），从各气象部门自己的服务器下载通知中未附带的观测，总计约每小时 15 到 30 MB，并每月下载一次 WMO 的站点登记册（约 24 MB），用于定位观测中没有位置的站点。不会发送你的任何位置。默认关闭。"
         }
       }
     },

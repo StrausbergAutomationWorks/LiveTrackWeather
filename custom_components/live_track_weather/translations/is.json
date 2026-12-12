@@ -24,7 +24,8 @@
           "map_layers": "Kortalög: eldsvæði og jarðskjálftar",
           "knmi": "Ratsjá yfir Hollandi (KNMI-lykill)",
           "geonames": "GeoNames notandanafn",
-          "frost": "Noregur og Svalbarði (MET Norway Frost biðlaraauðkenni)"
+          "frost": "Noregur og Svalbarði (MET Norway Frost biðlaraauðkenni)",
+          "stations": "Veðurstöðvar um allan heim (WMO WIS2)"
         }
       },
       "polling": {
@@ -102,6 +103,15 @@
         },
         "data_description": {
           "frost_client_id": "Þitt eigið ókeypis biðlaraauðkenni frá Frost hjá MET Norway (frost.met.no/auth/requestCredentials.html; aðeins biðlaraauðkennið þarf). Með því sýnir kortið grænbláan punkt fyrir hverja veðurstöð á Svalbarða og Jan Mayen sem tilkynnir hita og vind, merktan með hitanum og með nýjustu mælingum þegar smellt er á hann; og í Noregi og á Svalbarða koma \"Wind at ...\" og \"Temperature at ...\" frá næstu Frost-stöðvum, á undan GeoNames. Staðsetning hvers slíks staðar er send til Frost (námunduð að um 11 m) til að finna næstu stöðvar hans, einu sinni og eftir hverja færslu um meira en 1 km; mælinga þeirra er spurt á 10 mínútna fresti, og mælinga kortsins á 10 mínútna fresti. Skildu eftir autt til að hætta að nota Frost."
+        }
+      },
+      "stations": {
+        "title": "Veðurstöðvar um allan heim (WMO WIS2)",
+        "data": {
+          "wis2_stations": "Veðurstöðvar frá WMO WIS2 á kortinu"
+        },
+        "data_description": {
+          "wis2_stations": "Bætir við kortalagi með litlum punktum, einum fyrir hverja veðurstöð sem veðurstofur landanna deila nýjustu athugun frá sem kjarnagögnum WMO á WIS2, lituðum eftir hita og með mælingunum í þínum einingum þegar smellt er á þá. Athugun er á kortinu í allt að 12 klukkustundir. Lagið er ekki valið í fyrstu í lagavali kortsins. Á meðan kveikt er á þessu heldur Home Assistant einni tengingu opinni við Global Broker hjá WMO (fyrst Météo-France, aðra ef hún svarar ekki), sækir af netþjónum veðurstofanna þær athuganir sem fylgja ekki tilkynningunum, alls um 15 til 30 MB á klukkustund, og einu sinni í mánuði stöðvaskrá WMO (um 24 MB) til að staðsetja stöðvar sem gefa ekki upp staðsetningu. Engin staðsetning þín er send. Slökkt sjálfgefið."
         }
       }
     },

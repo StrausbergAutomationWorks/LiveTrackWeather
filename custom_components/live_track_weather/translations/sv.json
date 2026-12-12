@@ -24,7 +24,8 @@
           "map_layers": "Kartlager: brandregioner och jordbävningar",
           "knmi": "Radar över Nederländerna (KNMI-nyckel)",
           "geonames": "GeoNames-användarnamn",
-          "frost": "Norge och Svalbard (MET Norway Frost klient-ID)"
+          "frost": "Norge och Svalbard (MET Norway Frost klient-ID)",
+          "stations": "Väderstationer i hela världen (WMO WIS2)"
         }
       },
       "polling": {
@@ -102,6 +103,15 @@
         },
         "data_description": {
           "frost_client_id": "Ditt eget kostnadsfria klient-ID från MET Norways Frost (frost.met.no/auth/requestCredentials.html; bara klient-ID:t behövs). Med det visar kartan en blågrön prick för varje väderstation på Svalbard och Jan Mayen som rapporterar temperatur och vind, märkt med temperaturen och med de senaste mätningarna vid klick; och i Norge och på Svalbard kommer \"Wind at ...\" och \"Temperature at ...\" från de närmaste Frost-stationerna, före GeoNames. Varje sådan plats position skickas till Frost (avrundad till ungefär 11 m) för att hitta dess närmaste stationer, en gång och efter varje förflyttning på mer än 1 km; deras mätningar hämtas var 10:e minut, och kartans var 10:e minut. Lämna tomt för att sluta använda Frost."
+        }
+      },
+      "stations": {
+        "title": "Väderstationer i hela världen (WMO WIS2)",
+        "data": {
+          "wis2_stations": "Väderstationer från WMO WIS2 på kartan"
+        },
+        "data_description": {
+          "wis2_stations": "Lägger till ett kartlager med små prickar, en för varje väderstation vars senaste observation de nationella vädertjänsterna delar som WMO-kärndata på WIS2, färgade efter temperaturen och med mätvärdena i dina enheter vid klick. En observation stannar på kartan i upp till 12 timmar. Lagret är från början avmarkerat i kartans lagerval. Medan detta är påslaget håller Home Assistant en anslutning öppen till en WMO Global Broker (Météo-Frances först, andra om den inte svarar), hämtar de observationer som inte följer med i aviseringarna från vädertjänsternas egna servrar, sammanlagt ungefär 15 till 30 MB i timmen, och en gång i månaden WMO:s stationsregister (ungefär 24 MB) för att placera stationer vars observationer saknar position. Ingen position från dig skickas. Av som standard."
         }
       }
     },

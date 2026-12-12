@@ -24,7 +24,8 @@
           "map_layers": "Map layers: fire regions and earthquakes",
           "knmi": "Netherlands radar (KNMI key)",
           "geonames": "GeoNames username",
-          "frost": "Norway and Svalbard (MET Norway Frost client ID)"
+          "frost": "Norway and Svalbard (MET Norway Frost client ID)",
+          "stations": "Weather stations worldwide (WMO WIS2)"
         }
       },
       "polling": {
@@ -102,6 +103,15 @@
         },
         "data_description": {
           "frost_client_id": "Your own free client ID from MET Norway's Frost (frost.met.no/auth/requestCredentials.html; only the client ID is needed). With it, the map shows a teal dot for each weather station in Svalbard and Jan Mayen that reports temperature and wind, labelled with the temperature and showing the latest readings when clicked; and in Norway and Svalbard \"Wind at ...\" and \"Temperature at ...\" come from the nearest Frost stations, ahead of GeoNames. Each such place's location is sent to Frost (rounded to about 11 m) to find its nearest stations, once and after each move of more than 1 km; their readings are asked every 10 minutes, and the map's every 10 minutes. Leave empty to stop using Frost."
+        }
+      },
+      "stations": {
+        "title": "Weather stations worldwide (WMO WIS2)",
+        "data": {
+          "wis2_stations": "Weather stations from WMO WIS2 on the map"
+        },
+        "data_description": {
+          "wis2_stations": "Adds one map layer of small dots, one per weather station whose latest report the national weather services share as WMO core data on WIS2, coloured by temperature, with the readings in your units when clicked. A report stays on the map up to 12 hours. The layer starts unticked in the map's layer control. While this is on, Home Assistant keeps one connection open to a WMO Global Broker (M\u00e9t\u00e9o-France's first, others if it does not answer), downloads the reports not carried in the notices from the weather services' own servers, roughly 15 to 30 MB an hour in all, and once a month WMO's station register (about 24 MB) to place stations whose reports carry no position. No location of yours is sent. Off by default."
         }
       }
     },

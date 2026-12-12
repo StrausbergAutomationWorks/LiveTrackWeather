@@ -24,7 +24,8 @@
           "map_layers": "Karttatasot: palojen alueet ja maanjäristykset",
           "knmi": "Alankomaiden tutka (KNMI-avain)",
           "geonames": "GeoNames-käyttäjätunnus",
-          "frost": "Norja ja Huippuvuoret (MET Norway Frostin asiakastunnus)"
+          "frost": "Norja ja Huippuvuoret (MET Norway Frostin asiakastunnus)",
+          "stations": "Sääasemat kaikkialla maailmassa (WMO WIS2)"
         }
       },
       "polling": {
@@ -102,6 +103,15 @@
         },
         "data_description": {
           "frost_client_id": "Oma ilmainen asiakastunnuksesi MET Norwayn Frostista (frost.met.no/auth/requestCredentials.html; vain asiakastunnus tarvitaan). Sen kanssa kartta näyttää turkoosin pisteen jokaiselle Huippuvuorten ja Jan Mayenin sääasemalle, joka ilmoittaa lämpötilan ja tuulen, merkittynä lämpötilalla ja napsautettaessa uusimmilla lukemilla; ja Norjassa ja Huippuvuorilla \"Wind at ...\" ja \"Temperature at ...\" tulevat lähimmiltä Frost-asemilta ennen GeoNamesia. Kunkin tällaisen paikan sijainti lähetetään Frostille (pyöristettynä noin 11 metriin) lähimpien asemien löytämiseksi, kerran ja jokaisen yli 1 km:n siirtymän jälkeen; niiden lukemat haetaan 10 minuutin välein, samoin kartan. Jätä tyhjäksi lopettaaksesi Frostin käytön."
+        }
+      },
+      "stations": {
+        "title": "Sääasemat kaikkialla maailmassa (WMO WIS2)",
+        "data": {
+          "wis2_stations": "WMO WIS2:n sääasemat kartalla"
+        },
+        "data_description": {
+          "wis2_stations": "Lisää karttaan tason pieniä pisteitä, yhden jokaiselle sääasemalle, jonka uusimman havainnon kansalliset säälaitokset jakavat WMO:n perusaineistona WIS2:ssa, värjättynä lämpötilan mukaan ja napsautettaessa lukemat omissa yksiköissäsi. Havainto pysyy kartalla enintään 12 tuntia. Taso on aluksi valitsematta kartan tasovalitsimessa. Kun tämä on päällä, Home Assistant pitää yhden yhteyden auki WMO:n Global Brokeriin (ensin Météo-Francen, muihin, jos se ei vastaa), lataa ilmoituksissa mukana tulemattomat havainnot säälaitosten omilta palvelimilta, yhteensä noin 15–30 Mt tunnissa, ja kerran kuukaudessa WMO:n asemarekisterin (noin 24 Mt) sijoittaakseen asemat, joiden havainnoissa ei ole sijaintia. Sijaintiasi ei lähetetä. Oletuksena pois päältä."
         }
       }
     },

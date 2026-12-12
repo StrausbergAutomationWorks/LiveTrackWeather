@@ -17,7 +17,7 @@ takutinneqarput. Live Track Weather Home Assistant-imut ilassutaavoq:
 angerlarsimaffippit, ilaquttavit oqarasuaataasa angallatillu sumiiffii
 ulorianartunut nakkutigai.
 
-**Killiffik: 0.1.11, saqqummiussaq.**
+**Killiffik: 0.1.12, saqqummiussaq.**
 
 > ⛔ **Ikke tilgængelig i Rusland og Belarus.** Opsætningen afvises, når landet
 > i Home Assistant er Rusland eller Belarus, eller hjemmet ligger der. Et hjem

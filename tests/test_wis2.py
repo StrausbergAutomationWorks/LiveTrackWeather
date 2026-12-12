@@ -158,6 +158,38 @@ class TestStore(unittest.TestCase):
         self.assertEqual(list(self.s.groups), ["0-804-0-1"])
         self.assertEqual(len(self.s.snapshot()), 3)
 
+    def test_an_empty_report_never_replaces_one_with_values(self):
+        self.s.add([rep(wigos_id="0-1-0-A", hour=1, air_temperature_k=270.0)], {"centre": "a"}, NOW)
+        self.assertEqual(self.s.add([rep(wigos_id="0-1-0-A", hour=3, present_weather=2)], {"centre": "b"}, NOW), 0)
+        self.assertEqual([(r["hour"], r["source"]) for r in self.s.snapshot()], [(1, "a")])
+        self.assertEqual(self.s.add([rep(wigos_id="0-1-0-A", hour=3, wind_speed_ms=2.0)], {"centre": "c"}, NOW), 1)
+        self.assertEqual([(r["hour"], r["source"]) for r in self.s.snapshot()], [(3, "c")])
+        self.assertEqual(self.s.add([rep(wigos_id="0-1-0-A", hour=3)], {"centre": "d"}, NOW), 1)   # same time: kept
+        self.assertEqual(len(self.s.snapshot()), 2)
+
+    def test_empty_replaces_empty_and_values_replace_empty(self):
+        self.s.add([rep(wigos_id="0-1-0-A", hour=1)], {"centre": "a"}, NOW)
+        self.assertEqual(self.s.add([rep(wigos_id="0-1-0-A", hour=2)], {"centre": "b"}, NOW), 1)
+        self.assertEqual(self.s.add([rep(wigos_id="0-1-0-A", hour=3, pressure_msl_pa=1e5)], {}, NOW), 1)
+        self.assertEqual(self.s.groups["0-1-0-A"]["obs"], True)
+
+    def test_values_arriving_at_the_same_time_count(self):
+        self.s.add([rep(wigos_id="0-1-0-A", hour=1)], {"centre": "a"}, NOW)
+        self.s.add([rep(wigos_id="0-1-0-A", hour=1, air_temperature_k=270.0)], {"centre": "b"}, NOW)
+        self.assertEqual(self.s.add([rep(wigos_id="0-1-0-A", hour=3)], {"centre": "c"}, NOW), 0)
+
+    def test_the_rule_holds_after_a_restart(self):
+        self.s.add([rep(wigos_id="0-1-0-A", hour=1, air_temperature_k=270.0)], {"centre": "a"}, NOW)
+        back = wis2.StationStore.from_json(json.loads(json.dumps(self.s.to_json())), NOW)
+        self.assertEqual(back.add([rep(wigos_id="0-1-0-A", hour=3)], {"centre": "b"}, NOW), 0)
+
+    def test_an_empty_station_with_an_older_full_report_keeps_its_dot(self):
+        self.s.add([rep(wigos_id="0-1-0-A", hour=1, latitude=1.0, longitude=1.0, air_temperature_k=280.0)],
+                   {"centre": "a"}, NOW)
+        self.s.add([rep(wigos_id="0-1-0-A", hour=3, latitude=1.0, longitude=1.0)], {"centre": "a"}, NOW)
+        points, _, counts = wis2.build(self.s.snapshot(), None, wis2.METRIC)
+        self.assertEqual((len(points), counts["no_observation"], points[0][4]), (1, 0, "01:00 UTC 11 Dec"))
+
     def test_slim_and_meta(self):
         self.s.add([rep(wigos_id="0-1-0-A", air_temperature_k=270.0, present_weather=2,
                         precipitation_periods=[{"minutes": 60, "kg_m2": 0}])],
@@ -173,6 +205,7 @@ class TestStore(unittest.TestCase):
         doc = json.loads(json.dumps(self.s.to_json()))
         back = wis2.StationStore.from_json(doc, NOW + 60)
         self.assertEqual(back.groups, self.s.groups)
+        self.assertEqual(back.groups["0-804-0-1"]["obs"], True)
         self.assertEqual(back.alias, {"0-20000-0-33345": "0-804-0-1"})
 
     def test_from_json_drops_old_and_malformed(self):

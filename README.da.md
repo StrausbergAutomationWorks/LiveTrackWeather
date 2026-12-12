@@ -30,7 +30,7 @@ Eget værk af StrausbergAutomationWorks. Ikke tilknyttet eller godkendt af
 nogen af de organisationer, hvis data den viser: i USA National Weather
 Service, NOAA, National Hurricane Center, Storm Prediction Center, Joint
 Typhoon Warning Center, NASA, US Geological Survey og EPA; MET Norway (Norge);
-KNMI (Nederlandene); eller GeoNames.
+KNMI (Nederlandene); GeoNames; eller WMO og de vejrtjenester, der deler data gennem WMO.
 
 > ⚠ **Ikke et nødvarslingssystem.** Det viser offentlige data, i bedste fald
 > et par minutter forsinket. Brug din telefons nødvarsler, din nationale
@@ -111,6 +111,14 @@ du vælger at overvåge. Hvert sted får (entiteternes navne er på engelsk):
 
 Hver tager få minutter at få: [trin for trin nedenfor](#gratis-nøgler-der-slår-mere-til-trin-for-trin).
 
+### Slås til i indstillingerne, uden nøgle
+
+| Hvad | Hvor | Kilde |
+|---|---|---|
+| **Vejrstationer**: en lille prik for hver station, farvet efter temperaturen; klik på en for dens seneste rapport, i dine enheder | hele verden, hvor de nationale vejrtjenester deler deres rapporter | nationale vejrtjenester, gennem WMO WIS2 |
+
+Slået fra som standard: [vejrstationer i hele verden](#vejrstationer-i-hele-verden-wmo-wis2).
+
 ---
 
 ## Hvor den virker
@@ -120,6 +128,7 @@ Hver tager få minutter at få: [trin for trin nedenfor](#gratis-nøgler-der-sl�
 | **Hele verden** | orkaner, tyfoner og cykloner; jordskælv; vejrradar, lyn og skyer; en vejrudsigt ved hvert af dine steder; højde over havet og havdybde ved dine steder | National Hurricane Center, Joint Typhoon Warning Center og NASA (USA); US Geological Survey; radarkilderne i kortkortet; MET Norway; Mapzen Terrain Tiles; NOAA NCEI | intet |
 | **Hele verden** | satellitdetekterede brande på kortet og skovbrandsvarsler ved dine steder | NASA FIRMS (USA) | en gratis FIRMS-kortnøgle |
 | **Hele verden** uden for USA | målt vind og temperatur ved dine steder fra den nærmeste lufthavn; havets navn | GeoNames | et gratis GeoNames-brugernavn |
+| **Hele verden** | vejrstationer på kortet, hver med sin seneste rapport | nationale vejrtjenester, gennem WMO WIS2 | at slå det til i indstillingerne |
 | **Asien**: Japan | skarpere radar | Japan Meteorological Agency | intet |
 | **Europa**: Finland | skarpere radar | Finnish Meteorological Institute | intet |
 | **Europa**: Nederlandene | skarpere radar | KNMI | en gratis KNMI-nøgle |
@@ -253,8 +262,9 @@ Konfigurér** (tandhjulet). Hver indstilling med almindelige ord:
 | **KNMI API-nøgle** | skarpere radar over Nederlandene | tom |
 | **GeoNames-brugernavn** | vejr uden for USA, havnavne | tom |
 | **MET Norway Frost klient-ID** | stationer på Svalbard og Jan Mayen; målt vejr i Norge | tom |
+| **Vejrstationer fra WMO WIS2 på kortet** | et kortlag af små prikker, én pr. vejrstation, hvis seneste rapport de nationale vejrtjenester deler på WMO WIS2; laget starter fravalgt i kortets lagvælger | fra |
 
-Indstillingerne ligger på hver sin side, i tabellens rækkefølge: **Hentning**, **Steder, der overvåges for varsler**, **Brand og røg**, **Kortlag: brandregioner og jordskælv**, **Radar over Nederlandene (KNMI-nøgle)**, **GeoNames-brugernavn** og **Norge og Svalbard (MET Norway Frost klient-ID)**. Hver side gemmer kun sine egne indstillinger.
+Indstillingerne ligger på hver sin side, i tabellens rækkefølge: **Hentning**, **Steder, der overvåges for varsler**, **Brand og røg**, **Kortlag: brandregioner og jordskælv**, **Radar over Nederlandene (KNMI-nøgle)**, **GeoNames-brugernavn**, **Norge og Svalbard (MET Norway Frost klient-ID)** og **Vejrstationer i hele verden (WMO WIS2)**. Hver side gemmer kun sine egne indstillinger.
 
 Hver nøgle kontrolleres én gang, når du skriver den, og du får besked, hvis
 den ikke virker. Lad et felt stå tomt for at slå den del fra.
@@ -536,6 +546,30 @@ eller fejlagtige, bruges ikke; værdier, der indtil videre kun er kontrolleret
 automatisk (det er METs nyeste time som regel), vises, og pop op-vinduet
 siger "Automatic check only".
 
+### Vejrstationer i hele verden (WMO WIS2)
+
+Slås til i indstillingerne (**Vejrstationer fra WMO WIS2 på kortet**), uden
+nøgle. En lille prik for hver vejrstation, skib og bøje, hvis seneste rapport de
+nationale vejrtjenester deler som WMO-kernedata på WIS2, WMO's
+informationssystem: over 8.000 stationer i vores første test på 90 minutter.
+Laget starter fravalgt: vælg det i kortets lagvælger. Det ligger under alle
+andre lag af prikker. **Sensor `Weather stations (WMO WIS2)`**.
+
+* **Farve**: lufttemperaturen, i syv trin fra under -20 °C (-4 °F) til 30 °C
+  (86 °F) og derover, mærket i din enhed; grå, hvor rapporten ingen temperatur
+  har.
+* **Klik på en** for stationens navn og WIGOS-id, hvornår der blev målt,
+  temperatur med dugpunkt og luftfugtighed, vind med vindstød, lufttryk,
+  sigtbarhed og skydække, nedbør over de rapporterede perioder, højeste og
+  laveste temperatur, snedybde, havtemperatur og bølger, og hvilken
+  vejrtjeneste der sendte den. Enhederne følger dit Home Assistant-enhedssystem.
+* **Hvilken rapport**: stationens seneste, som bliver i op til 12 timer. En
+  rapport uden målte værdier erstatter aldrig én med værdier. En station uden
+  målinger eller uden position får ingen prik.
+* **Hvor**: fra rapporten; ellers fra den meddelelse, WMO sender med den; ellers
+  fra WMO's stationsregister, OSCAR/Surface, hvilket pop op-vinduet så oplyser.
+* Prikkerne bygges om hvert 10. minut og bevares ved en genstart.
+
 ### Skovbrande og luftkvalitet (FIRMS- og AirNow-nøgler)
 
 Vælg regioner under **Branddetektioner og luftkvalitetsstationer på kortet**:
@@ -659,6 +693,7 @@ overvåget sted, kontrolleret ved opstart og efter en flytning på mere end
 | `sensor.live_track_weather_fire_detections` | branddetektioner (FIRMS-nøgle og en region) |
 | `sensor.live_track_weather_air_quality_sites` | luftkvalitetsstationer (AirNow-nøgle og en region) |
 | `sensor.live_track_weather_knmi_radar` | nyeste radarbillede fra KNMI (KNMI-nøgle) |
+| `sensor.live_track_weather_wis2_stations` | vejrstationsprikker på kortet (slås til i indstillingerne) |
 | `geo_location.storm_…`, `quake_…`, `volcano_…`, `river_…`, `met_forecast_…`, `frost_…` | markørerne; de kommer og går og har intet unikt ID |
 | `binary_sensor.live_track_weather_alert_at_home` | Alert at Home (og én pr. overvåget sted) |
 | `weather.live_track_weather_forecast_at_home` | Forecast at Home (og én pr. overvåget sted) |
@@ -693,6 +728,12 @@ om, og intet i 30 minutter efter en afvisning); USGS' jordskælv hvert 5. minut
 dets 10.000 gratis point om dagen; KNMI højst omkring 24 forespørgsler i
 timen, og kun mens et kort viser det. Efter en fejl får hver tjeneste lov at
 være i fred et stykke tid, før den spørges igen.
+
+**Vejrstationer**, mens de er slået til: én forbindelse holdt åben til en WMO
+Global Broker (Météo-Frances; CMA's, INMET's eller NOAA's, når den ikke svarer);
+de rapporter, en meddelelse ikke selv bærer, fra hver vejrtjenestes egen
+server, i alt omkring 15 til 30 MB i timen; og WMO's stationsregister, omkring
+24 MB, én gang om måneden. Intet om dig eller din placering sendes.
 
 ---
 
@@ -784,6 +825,11 @@ det til os på <https://github.com/StrausbergAutomationWorks/LiveTrackWeather/is
   til kortfliser.
 * **GeoNames**: METAR-meldinger og havnavne under Creative Commons Attribution
   4.0.
+* **WMO WIS2**: stationsobservationer fra de nationale vejrtjenester, delt som
+  WMO-kernedata under WMO's Unified Data Policy, frit og uden begrænsninger;
+  positioner fra WMO's stationsregister OSCAR/Surface, hvor en rapport ingen
+  har. Afkodet med pybufrkit (MIT) og Deutscher Wetterdiensts lokale
+  BUFR-tabeller fra ECMWF's ecCodes (Apache-2.0).
 * **Højde**: Natural Resources Canadas CDEM, Open Government Licence - Canada;
   Kartverket, Creative Commons Attribution 4.0; NOAA NCEI, den amerikanske
   regering. **Terrain Tiles**: Mapzen og kilderne i Mapzens Joerd-attribution
@@ -828,7 +874,7 @@ hagl · snemængde · snestorm · isstorm · skovbrandskort · skovbrandsvarsel 
 branddetektion · NASA FIRMS · VIIRS · røgvarsel · luftkvalitet · AQI · PM2.5 ·
 AirNow · vejrradar · regnradar · lynkort · MET Norway · yr · vejret på
 Svalbard · Longyearbyen · Jan Mayen · Frost API · havudsigt · KNMI radar ·
-GeoNames · METAR · vejrstation · vindstødssensor · temperatursensor · udsigt
+GeoNames · METAR · WMO WIS2 · SYNOP · BUFR · vejrstation · vindstødssensor · temperatursensor · udsigt
 for en enhedstracker · vejr til autocamperen · vejr til båden ·
 højdesensor · vanddybde · geo_location · binary_sensor · weather entity ·
 kortkort · Lovelace · HACS · Marketplace · Live Track · LiveTrack ·

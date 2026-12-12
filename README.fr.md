@@ -33,7 +33,7 @@ ci-dessous](#installation-pas-à-pas)).
 de, aucune des organisations dont il affiche les données : aux États-Unis, le
 National Weather Service, la NOAA, le National Hurricane Center, le Storm
 Prediction Center, le Joint Typhoon Warning Center, la NASA, l'US Geological
-Survey et l'EPA ; MET Norway (Norvège) ; le KNMI (Pays-Bas) ; ou GeoNames.
+Survey et l'EPA ; MET Norway (Norvège) ; le KNMI (Pays-Bas)  ; GeoNames ; ou l'OMM et les services météorologiques qui partagent des données par son intermédiaire.
 
 > ⚠ **Ce n'est pas un système d'alerte d'urgence.** Il affiche des données
 > publiques, avec au mieux quelques minutes de retard. Pour les alertes qui
@@ -117,6 +117,14 @@ noms des entités sont en anglais) :
 
 Chacun s'obtient en quelques minutes : [pas à pas ci-dessous](#clés-gratuites-qui-activent-davantage-pas-à-pas).
 
+### Activé dans les options, sans clé
+
+| Quoi | Où | Source |
+|---|---|---|
+| **Stations météo** : un petit point par station, coloré selon la température ; cliquez-en un pour son dernier relevé, dans vos unités | le monde entier, partout où les services météorologiques nationaux partagent leurs relevés | services météorologiques nationaux, via WMO WIS2 |
+
+Désactivé par défaut : [stations météo du monde entier](#stations-météo-du-monde-entier-wmo-wis2).
+
 ---
 
 ## Où il fonctionne
@@ -126,6 +134,7 @@ Chacun s'obtient en quelques minutes : [pas à pas ci-dessous](#clés-gratuites-
 | **Le monde entier** | ouragans, typhons et cyclones ; séismes ; radar météo, foudre et nuages ; une prévision à chacun de vos lieux ; altitude et profondeur de la mer à vos lieux | National Hurricane Center, Joint Typhoon Warning Center et NASA (États-Unis) ; US Geological Survey ; les sources radar de la carte ; MET Norway ; Mapzen Terrain Tiles ; NOAA NCEI | rien |
 | **Le monde entier** | détections de feux par satellite sur la carte, et alertes de feux de forêt à vos lieux | NASA FIRMS (États-Unis) | une clé de carte FIRMS gratuite |
 | **Le monde entier**, hors des États-Unis | vent et température mesurés à vos lieux, depuis l'aéroport le plus proche ; le nom de la mer | GeoNames | un nom d'utilisateur GeoNames gratuit |
+| **Le monde entier** | les stations météo sur la carte, chacune avec son dernier relevé | services météorologiques nationaux, via WMO WIS2 | l'activer dans les options |
 | **Amérique du Nord** : Canada | un radar plus net ; l'altitude à vos lieux | Environnement et Changement climatique Canada (GeoMet) ; Ressources naturelles Canada | rien |
 | **Amérique du Nord** : Canada | stations de qualité de l'air sur la carte | AirNow (États-Unis) et partenaires | une clé AirNow gratuite |
 | **Amérique du Nord** : États-Unis | alertes météo et avertissements d'orage ; la prévision d'orages violents ; volcans ; rivières en crue ; rapports d'orage et d'hiver ; la prévision et la météo mesurée du Weather Service à vos lieux ; altitude | National Weather Service, NOAA, US Geological Survey | rien |
@@ -260,8 +269,9 @@ Configurer** (la roue dentée). Chaque option, en termes simples :
 | **Clé API KNMI** | un radar plus net sur les Pays-Bas | vide |
 | **Nom d'utilisateur GeoNames** | météo hors des États-Unis, noms des mers | vide |
 | **Identifiant client MET Norway Frost** | stations du Svalbard et de Jan Mayen ; météo mesurée en Norvège | vide |
+| **Stations météo de WMO WIS2 sur la carte** | une couche de la carte faite de petits points, un par station météo dont les services météorologiques nationaux partagent le dernier relevé sur WMO WIS2 ; la couche est d'abord décochée dans le sélecteur de couches de la carte | désactivé |
 
-Les options sont réparties sur des pages, dans l'ordre du tableau : **Interrogations**, **Lieux surveillés pour les alertes**, **Feux et fumée**, **Couches de la carte : régions de feux et séismes**, **Radar sur les Pays-Bas (clé KNMI)**, **Nom d'utilisateur GeoNames** et **Norvège et Svalbard (identifiant client MET Norway Frost)**. Chaque page n'enregistre que ses propres options.
+Les options sont réparties sur des pages, dans l'ordre du tableau : **Interrogations**, **Lieux surveillés pour les alertes**, **Feux et fumée**, **Couches de la carte : régions de feux et séismes**, **Radar sur les Pays-Bas (clé KNMI)**, **Nom d'utilisateur GeoNames**, **Norvège et Svalbard (identifiant client MET Norway Frost)** et **Stations météo du monde entier (WMO WIS2)**. Chaque page n'enregistre que ses propres options.
 
 Chaque clé est vérifiée une fois à la saisie, et vous êtes prévenu si elle ne
 fonctionne pas. Laissez un champ vide pour désactiver cette partie.
@@ -565,6 +575,35 @@ sont pas utilisées ; les valeurs vérifiées seulement automatiquement pour
 l'instant (c'est généralement le cas de l'heure la plus récente de MET) sont
 affichées, et la fenêtre indique « Automatic check only ».
 
+### Stations météo du monde entier (WMO WIS2)
+
+Activé dans les options (**Stations météo de WMO WIS2 sur la carte**), sans
+clé. Un petit point pour chaque station météo, navire et bouée dont les
+services météorologiques nationaux partagent le dernier relevé comme données de
+base de l'OMM sur WIS2, le système d'information de l'OMM : plus de
+8 000 stations lors de notre premier essai de 90 minutes. La couche est d'abord
+décochée : cochez-la dans le sélecteur de couches de la carte. Elle passe sous
+toutes les autres couches de points. **Capteur `Weather stations (WMO WIS2)`**.
+
+* **Couleur** : la température de l'air, en sept tranches de moins de -20 °C
+  (-4 °F) à 30 °C (86 °F) et plus, libellées dans votre unité ; gris quand le
+  relevé n'a pas de température.
+* **Cliquez-en un** pour le nom et l'identifiant WIGOS de la station, l'heure
+  de l'observation, la température avec le point de rosée et l'humidité, le
+  vent avec les rafales, la pression, la visibilité et la nébulosité, les
+  précipitations sur les périodes relevées, les maximum et minimum, la hauteur
+  de neige, la température de la mer et les vagues, et le service
+  météorologique qui l'a envoyé. Les unités suivent le système d'unités de
+  votre Home Assistant.
+* **Quel relevé** : le dernier de la station, conservé jusqu'à 12 heures. Un
+  relevé sans aucune valeur observée ne remplace jamais un relevé qui en a.
+  Une station sans rien d'observé, ou sans position, n'a pas de point.
+* **Où** : selon le relevé ; sinon selon la notification que l'OMM envoie avec
+  lui ; sinon selon le registre des stations de l'OMM, OSCAR/Surface, ce que la
+  fenêtre contextuelle indique alors.
+* Les points sont reconstruits toutes les 10 minutes et conservés après un
+  redémarrage.
+
 ### Feux de forêt et qualité de l'air (clés FIRMS et AirNow)
 
 Choisissez des régions sous **Détections de feux et stations de qualité de
@@ -697,6 +736,7 @@ surveillé, vérifiés au démarrage et après un déplacement de plus de 500 m.
 | `sensor.live_track_weather_fire_detections` | détections de feux (clé FIRMS et une région) |
 | `sensor.live_track_weather_air_quality_sites` | stations de qualité de l'air (clé AirNow et une région) |
 | `sensor.live_track_weather_knmi_radar` | image radar KNMI la plus récente (clé KNMI) |
+| `sensor.live_track_weather_wis2_stations` | points des stations météo sur la carte (activé dans les options) |
 | `geo_location.storm_…`, `quake_…`, `volcano_…`, `river_…`, `met_forecast_…`, `frost_…` | les marqueurs ; ils vont et viennent et n'ont pas d'identifiant unique |
 | `binary_sensor.live_track_weather_alert_at_home` | Alert at Home (et un par lieu surveillé) |
 | `weather.live_track_weather_forecast_at_home` | Forecast at Home (et une par lieu surveillé) |
@@ -736,6 +776,13 @@ rivières toutes les 30, les rapports d'orage toutes les 10 ; Frost toutes les
 10 000 crédits gratuits quotidiens ; le KNMI au plus environ 24 requêtes par
 heure, et seulement pendant qu'une carte l'affiche. Après une erreur, chaque
 service est laissé tranquille un moment avant d'être sollicité de nouveau.
+
+**Stations météo**, tant qu'elles sont activées : une connexion gardée ouverte
+vers un Global Broker de l'OMM (celui de Météo-France ; celui de la CMA, de
+l'INMET ou de la NOAA s'il ne répond pas) ; les relevés qu'une notification ne
+contient pas, depuis le serveur de chaque service météorologique, en tout
+environ 15 à 30 Mo par heure ; et une fois par mois le registre des stations de
+l'OMM, environ 24 Mo. Rien sur vous ni sur votre position n'est envoyé.
 
 ---
 
@@ -831,6 +878,12 @@ langue ? Dites-le-nous sur
   redimensionné en tuiles de carte.
 * **GeoNames** : bulletins METAR et noms des mers sous Creative Commons
   Attribution 4.0.
+* **WMO WIS2** : observations des stations des services météorologiques
+  nationaux, partagées comme données de base de l'OMM selon la politique
+  unifiée de l'OMM en matière de données, librement et sans restriction ;
+  positions tirées du registre des stations OSCAR/Surface de l'OMM quand un
+  relevé n'en a pas. Décodées avec pybufrkit (MIT) et les tables BUFR locales
+  du Deutscher Wetterdienst issues d'ecCodes de l'ECMWF (Apache-2.0).
 * **Altitude** : le CDEM de Ressources naturelles Canada, Open Government
   Licence - Canada ; Kartverket, Creative Commons Attribution 4.0 ; NOAA NCEI,
   gouvernement des États-Unis. **Terrain Tiles** : Mapzen, et les sources
@@ -879,7 +932,7 @@ verglas · carte des feux de forêt · alerte feu de forêt · détection de feu
 NASA FIRMS · VIIRS · alerte fumée · qualité de l'air · AQI · PM2.5 · AirNow ·
 radar météo · radar de pluie · carte de la foudre · MET Norway · yr · météo
 Svalbard · Longyearbyen · Jan Mayen · Frost API · prévision marine · KNMI
-radar · GeoNames · METAR · station météo · capteur de rafales · capteur de
+radar · GeoNames · METAR · WMO WIS2 · SYNOP · BUFR · station météo · capteur de rafales · capteur de
 température · prévision pour un traceur · météo camping-car · météo bateau ·
 capteur d'altitude · profondeur de l'eau · geo_location · binary_sensor ·
 weather entity · carte · Lovelace · HACS · Marketplace · Live Track ·

@@ -29,6 +29,11 @@ None of these organisations made or endorsed this integration.
 requirement in `manifest.json`, decodes WMO BUFR in pure Python; it carries
 WMO's published BUFR tables.
 
+[aiomqtt](https://github.com/empicano/aiomqtt) 2.5.1 (BSD licence), also a requirement, keeps the
+connection to WMO's WIS2 Global Broker while weather stations are switched on;
+it uses [paho-mqtt](https://eclipse.dev/paho/) (EPL-2.0 or BSD-3-Clause). Home Assistant
+already installs both for its own MQTT integration.
+
 ## Read at runtime, with no key
 
 US Government works, no copyright; the credit lines name the source:
@@ -89,6 +94,19 @@ attribution (`tilezen/joerd`, `docs/attribution.md`) asks for, verbatim:
 > Agency copyright and/or database right 2015. All rights reserved; United
 > States 3DEP (formerly NED) and global GMTED2010 and SRTM terrain data
 > courtesy of the U.S. Geological Survey.
+
+**WMO WIS2** (weather stations worldwide), read only while switched on in the
+options. Station reports from the national weather services, exchanged as WMO
+core data under the WMO Unified Data Policy (Resolution 1 (Cg-Ext(2021))), free
+and unrestricted. Live Track Weather decodes them, converts units and keeps
+each station's latest report; the credit line names the source:
+
+> Observations: national weather services through WMO WIS2 (WMO Unified Data Policy, core data)
+
+Where a report carries no position, the station is placed from WMO's station
+register, OSCAR/Surface (<https://oscar.wmo.int/surface/>), which each
+installation fetches for itself once a month; nothing of the register is
+shipped, and the station's popup says when its position came from there.
 
 ## Read at runtime with the user's own key or account
 

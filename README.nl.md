@@ -31,7 +31,7 @@ Eigen werk van StrausbergAutomationWorks. Niet verbonden met, of
 onderschreven door, een van de organisaties waarvan het gegevens toont: in de
 VS de National Weather Service, NOAA, het National Hurricane Center, het Storm
 Prediction Center, het Joint Typhoon Warning Center, NASA, de US Geological
-Survey en de EPA; MET Norway (Noorwegen); het KNMI (Nederland); of GeoNames.
+Survey en de EPA; MET Norway (Noorwegen); het KNMI (Nederland); GeoNames; of de WMO en de weerdiensten die er gegevens via delen.
 
 > ⚠ **Geen noodwaarschuwingssysteem.** Het toont openbare gegevens, op zijn
 > best een paar minuten vertraagd. Gebruik voor waarschuwingen die levens
@@ -115,6 +115,14 @@ Engels):
 
 Elk is in een paar minuten te krijgen: [stap voor stap hieronder](#gratis-sleutels-die-meer-aanzetten-stap-voor-stap).
 
+### Aan te zetten in de opties, zonder sleutel
+
+| Wat | Waar | Bron |
+|---|---|---|
+| **Weerstations**: een kleine stip per station, gekleurd naar de temperatuur; klik erop voor het laatste rapport, in jouw eenheden | de hele wereld, overal waar nationale weerdiensten hun rapporten delen | nationale weerdiensten, via WMO WIS2 |
+
+Standaard uit: [weerstations wereldwijd](#weerstations-wereldwijd-wmo-wis2).
+
 ---
 
 ## Waar het werkt
@@ -124,6 +132,7 @@ Elk is in een paar minuten te krijgen: [stap voor stap hieronder](#gratis-sleute
 | **De hele wereld** | orkanen, tyfoons en cyclonen; aardbevingen; weerradar, bliksem en wolken; een verwachting bij elk van je plaatsen; hoogte en zeediepte bij je plaatsen | National Hurricane Center, Joint Typhoon Warning Center en NASA (VS); US Geological Survey; de radarbronnen van de kaartkaart; MET Norway; Mapzen Terrain Tiles; NOAA NCEI | niets |
 | **De hele wereld** | satellietdetecties van brand op de kaart, en natuurbrandwaarschuwingen bij je plaatsen | NASA FIRMS (VS) | een gratis FIRMS-kaartsleutel |
 | **De hele wereld**, buiten de VS | gemeten wind en temperatuur bij je plaatsen, van de dichtstbijzijnde luchthaven; de naam van de zee | GeoNames | een gratis GeoNames-gebruikersnaam |
+| **De hele wereld** | weerstations op de kaart, elk met het laatste rapport | nationale weerdiensten, via WMO WIS2 | het aanzetten in de opties |
 | **Azië**: Japan | scherpere radar | Japan Meteorological Agency | niets |
 | **Europa**: Duitsland | scherpere radar | Deutscher Wetterdienst | niets |
 | **Europa**: Finland | scherpere radar | Finnish Meteorological Institute | niets |
@@ -258,8 +267,9 @@ Configureer** (het tandwiel). Elke optie in gewone woorden:
 | **KNMI-API-sleutel** | scherpere radar boven Nederland | leeg |
 | **GeoNames-gebruikersnaam** | weer buiten de VS, namen van zeeën | leeg |
 | **MET Norway Frost-client-ID** | stations op Spitsbergen en Jan Mayen; gemeten weer in Noorwegen | leeg |
+| **Weerstations van WMO WIS2 op de kaart** | een kaartlaag van kleine stippen, één per weerstation waarvan nationale weerdiensten het laatste rapport op WMO WIS2 delen; de laag staat eerst uitgevinkt in de lagenkeuze van de kaart | uit |
 
-De opties staan op aparte pagina's, in de volgorde van de tabel: **Opvragen**, **Plaatsen bewaakt op waarschuwingen**, **Brand en rook**, **Kaartlagen: brandregio's en aardbevingen**, **Radar boven Nederland (KNMI-sleutel)**, **GeoNames-gebruikersnaam** en **Noorwegen en Spitsbergen (MET Norway Frost-client-ID)**. Elke pagina bewaart alleen haar eigen opties.
+De opties staan op aparte pagina's, in de volgorde van de tabel: **Opvragen**, **Plaatsen bewaakt op waarschuwingen**, **Brand en rook**, **Kaartlagen: brandregio's en aardbevingen**, **Radar boven Nederland (KNMI-sleutel)**, **GeoNames-gebruikersnaam**, **Noorwegen en Spitsbergen (MET Norway Frost-client-ID)** en **Weerstations wereldwijd (WMO WIS2)**. Elke pagina bewaart alleen haar eigen opties.
 
 Elke sleutel wordt één keer gecontroleerd als je hem invult, en je hoort het
 als hij niet werkt. Laat een veld leeg om dat deel uit te zetten.
@@ -555,6 +565,34 @@ markeert, worden niet gebruikt; waarden die tot nu toe alleen automatisch zijn
 gecontroleerd (meestal het nieuwste uur van MET), worden getoond, en de popup
 zegt "Automatic check only".
 
+### Weerstations wereldwijd (WMO WIS2)
+
+Aan te zetten in de opties (**Weerstations van WMO WIS2 op de kaart**), zonder
+sleutel. Een kleine stip voor elk weerstation, schip en elke boei waarvan de
+nationale weerdiensten het laatste rapport delen als WMO-kerngegevens op WIS2,
+het informatiesysteem van de WMO: meer dan 8.000 stations in onze eerste test
+van 90 minuten. De laag staat eerst uitgevinkt: vink haar aan in de lagenkeuze
+van de kaart. Ze ligt onder alle andere lagen met stippen.
+**Sensor `Weather stations (WMO WIS2)`**.
+
+* **Kleur**: de luchttemperatuur, in zeven klassen van onder -20 °C (-4 °F) tot
+  30 °C (86 °F) en hoger, gelabeld in jouw eenheid; grijs als het rapport geen
+  temperatuur heeft.
+* **Klik erop** voor de naam en WIGOS-ID van het station, het tijdstip van de
+  waarneming, de temperatuur met dauwpunt en luchtvochtigheid, de wind met
+  windstoten, de luchtdruk, het zicht en de bewolking, de neerslag over de
+  gemelde perioden, de hoogste en laagste temperatuur, de sneeuwdiepte, de
+  zeetemperatuur en de golven, en welke weerdienst het stuurde. De eenheden
+  volgen het eenhedenstelsel van je Home Assistant.
+* **Welk rapport**: het laatste van het station, tot 12 uur bewaard. Een
+  rapport zonder enige waargenomen waarde vervangt nooit een rapport met
+  waarden. Een station zonder waarneming, of zonder positie, krijgt geen stip.
+* **Waar**: uit het rapport; anders uit het bericht dat de WMO erbij stuurt;
+  anders uit het stationsregister van de WMO, OSCAR/Surface, wat de pop-up dan
+  vermeldt.
+* De stippen worden elke 10 minuten opnieuw gemaakt en blijven na een herstart
+  bewaard.
+
 ### Natuurbranden en luchtkwaliteit (FIRMS- en AirNow-sleutels)
 
 Kies regio's onder **Branddetecties en luchtkwaliteitsstations op de kaart**:
@@ -685,6 +723,7 @@ plaats, gecontroleerd bij het opstarten en na een verplaatsing van meer dan
 | `sensor.live_track_weather_fire_detections` | branddetecties (FIRMS-sleutel en een regio) |
 | `sensor.live_track_weather_air_quality_sites` | luchtkwaliteitsstations (AirNow-sleutel en een regio) |
 | `sensor.live_track_weather_knmi_radar` | nieuwste radarbeeld van het KNMI (KNMI-sleutel) |
+| `sensor.live_track_weather_wis2_stations` | weerstationstippen op de kaart (aan te zetten in de opties) |
 | `geo_location.storm_…`, `quake_…`, `volcano_…`, `river_…`, `met_forecast_…`, `frost_…` | de markeringen; ze komen en gaan en hebben geen unieke ID |
 | `binary_sensor.live_track_weather_alert_at_home` | Alert at Home (en één per bewaakte plaats) |
 | `weather.live_track_weather_forecast_at_home` | Forecast at Home (en één per bewaakte plaats) |
@@ -722,6 +761,13 @@ rivieren elke 30, stormmeldingen elke 10; Frost elke 10 minuten (ongeveer
 KNMI hooguit ongeveer 24 verzoeken per uur, en alleen zolang een kaart het
 toont. Na een fout wordt elke dienst een tijdje met rust gelaten voordat hij
 weer wordt bevraagd.
+
+**Weerstations**, zolang ze aanstaan: één verbinding die openblijft naar een
+WMO Global Broker (die van Météo-France; die van CMA, INMET of NOAA als hij niet
+antwoordt); de rapporten die een bericht niet zelf bevat, van de eigen server
+van elke weerdienst, in totaal ongeveer 15 tot 30 MB per uur; en eens per maand
+het stationsregister van de WMO, ongeveer 24 MB. Er wordt niets over jou of je
+locatie verstuurd.
 
 ---
 
@@ -811,6 +857,12 @@ weten op <https://github.com/StrausbergAutomationWorks/LiveTrackWeather/issues>,
   geschaald tot kaarttegels.
 * **GeoNames**: METAR-berichten en namen van zeeën onder Creative Commons
   Attribution 4.0.
+* **WMO WIS2**: stationswaarnemingen van de nationale weerdiensten, gedeeld als
+  WMO-kerngegevens onder het Unified Data Policy van de WMO, vrij en zonder
+  beperkingen; posities uit het stationsregister OSCAR/Surface van de WMO waar
+  een rapport er geen heeft. Gedecodeerd met pybufrkit (MIT) en de lokale
+  BUFR-tabellen van de Deutscher Wetterdienst uit ecCodes van ECMWF
+  (Apache-2.0).
 * **Hoogte**: de CDEM van Natural Resources Canada, Open Government Licence -
   Canada; Kartverket, Creative Commons Attribution 4.0; NOAA NCEI,
   Amerikaanse overheid. **Terrain Tiles**: Mapzen, en de bronnen in de
@@ -858,7 +910,7 @@ ijsstorm · natuurbrandkaart · natuurbrandwaarschuwing · branddetectie · NASA
 FIRMS · VIIRS · rookwaarschuwing · luchtkwaliteit · AQI · PM2.5 · AirNow ·
 weerradar · buienradar · bliksemkaart · MET Norway · yr · weer Spitsbergen ·
 Svalbard · Longyearbyen · Jan Mayen · Frost API · zeeweerbericht · KNMI radar ·
-GeoNames · METAR · weerstation · windstootsensor · temperatuursensor ·
+GeoNames · METAR · WMO WIS2 · SYNOP · BUFR · weerstation · windstootsensor · temperatuursensor ·
 verwachting voor een apparaattracker · camperweer · bootweer · hoogtesensor ·
 waterdiepte · geo_location · binary_sensor · weather entity · kaartkaart ·
 Lovelace · HACS · Marketplace · Live Track · LiveTrack · weather warning ·

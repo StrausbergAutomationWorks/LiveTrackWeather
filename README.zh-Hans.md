@@ -25,7 +25,7 @@ StrausbergAutomationWorks 的原创作品。与其所显示数据的任何机构
 也未获其认可：美国的国家气象局、NOAA、国家飓风中心（National Hurricane
 Center）、风暴预测中心（Storm Prediction Center）、联合台风警报中心（Joint
 Typhoon Warning Center）、NASA、美国地质调查局（US Geological Survey）和
-EPA；挪威的 MET Norway；荷兰的 KNMI；以及 GeoNames。
+EPA；挪威的 MET Norway；荷兰的 KNMI；GeoNames；以及 WMO 和通过它共享数据的各国气象部门。
 
 > ⚠ **这不是紧急警报系统。** 它显示的是公开数据，最快也会晚几分钟。对于
 > 保护生命的警报，请使用手机的紧急警报、你所在国家的气象服务、所在国家
@@ -102,6 +102,14 @@ EPA；挪威的 MET Norway；荷兰的 KNMI；以及 GeoNames。
 
 每一项都只需几分钟即可获得：[见下方步骤](#解锁更多功能的免费密钥)。
 
+### 在选项中开启，无需密钥
+
+| 内容 | 范围 | 来源 |
+|---|---|---|
+| **气象站**：每个站点一个小圆点，按温度着色；点击可查看其最新报告，使用你的单位 | 全世界，凡是各国气象部门共享报告的地方 | 各国气象部门，经由 WMO WIS2 |
+
+默认关闭：[全球气象站](#全球气象站wmo-wis2)。
+
 ---
 
 ## 适用地区
@@ -111,6 +119,7 @@ EPA；挪威的 MET Norway；荷兰的 KNMI；以及 GeoNames。
 | **全世界** | 飓风、台风和气旋；地震；天气雷达、闪电和云；你每个地点的天气预报；你所在地点的海拔和海水深度 | 国家飓风中心、联合台风警报中心和 NASA（美国）；美国地质调查局；地图卡片的雷达来源；MET Norway；Mapzen Terrain Tiles；NOAA NCEI | 无 |
 | **全世界** | 地图上的卫星火点探测，以及你所在地点的野火警报 | NASA FIRMS（美国） | 免费的 FIRMS 地图密钥 |
 | **全世界**，美国以外 | 你所在地点的实测风和温度，来自最近的机场；海域名称 | GeoNames | 免费的 GeoNames 用户名 |
+| **全世界** | 地图上的气象站，各带最新报告 | 各国气象部门，经由 WMO WIS2 | 在选项中开启 |
 | **北美洲**：加拿大 | 更清晰的雷达；你所在地点的海拔 | 加拿大环境与气候变化部（GeoMet）；加拿大自然资源部 | 无 |
 | **北美洲**：加拿大 | 地图上的空气质量站点 | AirNow（美国）及其合作伙伴 | 免费的 AirNow 密钥 |
 | **北美洲**：美国 | 天气警报和基于风暴的警告；强天气展望；火山；泛滥的河流；风暴和冬季报告；气象局对你所在地点的预报和实测天气；海拔 | 美国国家气象局、NOAA、美国地质调查局 | 无 |
@@ -230,8 +239,9 @@ Live Track 是一组 Home Assistant 集成，每种移动的东西对应一个�
 | **KNMI API 密钥** | 荷兰上空更清晰的雷达 | 空 |
 | **GeoNames 用户名** | 美国以外的天气、海域名称 | 空 |
 | **MET Norway Frost 客户端 ID** | 斯瓦尔巴和扬马延岛的气象站；挪威的实测天气 | 空 |
+| **在地图上显示 WMO WIS2 的气象站** | 一个由小圆点组成的地图图层，每个气象站一个点，其最新报告由各国气象部门在 WMO WIS2 上共享；该图层在地图的图层控件中默认不勾选 | 关 |
 
-这些选项分布在不同页面上，顺序与上表相同：**轮询**、**监视警报的地点**、**火灾和烟雾**、**地图图层：火点区域和地震**、**荷兰雷达（KNMI 密钥）**、**GeoNames 用户名**和**挪威和斯瓦尔巴（MET Norway Frost 客户端 ID）**。每个页面只保存它自己的选项。
+这些选项分布在不同页面上，顺序与上表相同：**轮询**、**监视警报的地点**、**火灾和烟雾**、**地图图层：火点区域和地震**、**荷兰雷达（KNMI 密钥）**、**GeoNames 用户名**、**挪威和斯瓦尔巴（MET Norway Frost 客户端 ID）**和**全球气象站（WMO WIS2）**。每个页面只保存它自己的选项。
 
 每个密钥在输入时检查一次，如果不能用会提示你。某个字段留空即关闭对应的
 功能。
@@ -466,6 +476,24 @@ Home Assistant 请求文本，取自它已有的警报；不会另外保存任�
 使用；目前只经过自动检查的值（通常是 MET 最新一小时的数据）会显示，弹出框
 会注明"Automatic check only"。
 
+### 全球气象站（WMO WIS2）
+
+在选项中开启（**在地图上显示 WMO WIS2 的气象站**），无需密钥。各国气象部门以 WMO
+核心数据形式在 WMO 信息系统 WIS2 上共享最新报告的每个气象站、船舶和浮标，都显示为
+一个小圆点：在我们首次 90 分钟的测试中超过 8,000 个站点。该图层默认不勾选：请在地图
+的图层控件中勾选它。它位于所有其他圆点图层之下。**传感器 `Weather stations (WMO WIS2)`**。
+
+* **颜色**：气温，分七档，从低于 -20 °C（-4 °F）到 30 °C（86 °F）及以上，按你的单位
+  标注；报告中没有温度时为灰色。
+* **点击一个点**可查看站名和 WIGOS 编号、观测时间、气温及露点和湿度、风及阵风、气压、
+  能见度和云量、所报告各时段的降水、最高和最低气温、积雪深度、海温和海浪，以及发送
+  报告的气象部门。单位跟随你的 Home Assistant 单位制。
+* **哪份报告**：该站最新的一份，最多保留 12 小时。没有任何观测值的报告绝不会取代有
+  观测值的报告。没有任何观测值或没有位置的站点不显示圆点。
+* **位置**：取自报告；否则取自 WMO 随报告发送的通知；否则取自 WMO 的站点登记册
+  OSCAR/Surface，此时弹出窗口会注明。
+* 圆点每 10 分钟重建一次，重启后仍会保留。
+
 ### 野火和空气质量（FIRMS 和 AirNow 密钥）
 
 在 **地图上的火点探测和空气质量站点** 下选择区域：
@@ -576,6 +604,7 @@ nowCOAST 的闪电和来自 GOES 与 EUMETSAT 卫星的云图。
 | `sensor.live_track_weather_fire_detections` | 火点探测（需 FIRMS 密钥和一个区域） |
 | `sensor.live_track_weather_air_quality_sites` | 空气质量站点（需 AirNow 密钥和一个区域） |
 | `sensor.live_track_weather_knmi_radar` | 最新的 KNMI 雷达帧（需 KNMI 密钥） |
+| `sensor.live_track_weather_wis2_stations` | 地图上的气象站圆点（在选项中开启） |
 | `geo_location.storm_…`、`quake_…`、`volcano_…`、`river_…`、`met_forecast_…`、`frost_…` | 各种标记；随事件出现和消失，没有唯一 ID |
 | `binary_sensor.live_track_weather_alert_at_home` | Alert at Home（每个被监视地点各一个） |
 | `weather.live_track_weather_forecast_at_home` | Forecast at Home（每个被监视地点各一个） |
@@ -606,6 +635,11 @@ MET Norway 的警报每 5 分钟，海洋预报每 15-30 分钟，点预报每 3
 分钟（约 80 KB）；GeoNames 控制在其每天 10,000 免费点数的一半以内；KNMI 每小时
 最多约 24 次请求，而且只在有地图显示它时。出错后，每个服务都会被搁置一段时间
 再重新请求。
+
+**气象站**开启时：与一个 WMO Global Broker 保持一个连接（Météo-France 的；它不响应
+时用 CMA、INMET 或 NOAA 的）；通知中未附带的报告，从各气象部门自己的服务器下载，合计
+每小时约 15 到 30 MB；以及每月一次 WMO 的站点登记册，约 24 MB。不会发送任何关于你或
+你位置的信息。
 
 ---
 
@@ -688,6 +722,9 @@ Nederlands、Norsk Bokmål、Polski、Português、Português (BR)、Suomi、Sve
   瓦片。
 * **GeoNames**：METAR 报告和海域名称采用 Creative Commons Attribution 4.0
   许可。
+* **WMO WIS2**：各国气象部门的站点观测，按 WMO 统一数据政策作为 WMO 核心数据免费、
+  无限制地共享；报告不带位置时，位置取自 WMO 的 OSCAR/Surface 站点登记册。使用
+  pybufrkit（MIT）和 ECMWF ecCodes 中德国气象局的本地 BUFR 表（Apache-2.0）解码。
 * **海拔**：加拿大自然资源部的 CDEM，Open Government Licence - Canada；
   Kartverket，Creative Commons Attribution 4.0；NOAA NCEI，美国政府。
   **Terrain Tiles**：Mapzen，以及 Mapzen 的 Joerd 署名（`tilezen/joerd`、
@@ -729,7 +766,7 @@ Home Assistant 天气 · Home Assistant 天气警报 · NWS 警报 · 美国国�
 NWPS · 风暴报告 · 冰雹 · 降雪量 · 暴风雪 · 冰暴 · 野火地图 · 野火警报 · 火点
 探测 · NASA FIRMS · VIIRS · 烟雾警报 · 空气质量 · AQI · PM2.5 · AirNow · 天气
 雷达 · 降雨雷达 · 闪电地图 · MET Norway · yr · 斯瓦尔巴天气 · 朗伊尔城 ·
-扬马延岛 · Frost API · 海洋预报 · KNMI 雷达 · GeoNames · METAR · 气象站 · 阵风
+扬马延岛 · Frost API · 海洋预报 · KNMI 雷达 · GeoNames · METAR · WMO WIS2 · SYNOP · BUFR · 气象站 · 阵风
 传感器 · 温度传感器 · 设备追踪器天气预报 · 房车天气 · 船舶天气 · 海拔传感器 ·
 水深 · geo_location · binary_sensor · weather 实体 · 地图卡片 · Lovelace ·
 HACS · Marketplace · Live Track · LiveTrack · weather warning · vejrvarsel ·

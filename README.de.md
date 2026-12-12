@@ -31,7 +31,7 @@ Eigenes Werk von StrausbergAutomationWorks. Nicht verbunden mit oder
 unterstützt von einer der Organisationen, deren Daten es zeigt: in den USA
 National Weather Service, NOAA, National Hurricane Center, Storm Prediction
 Center, Joint Typhoon Warning Center, NASA, US Geological Survey und EPA;
-MET Norway (Norwegen); KNMI (Niederlande); oder GeoNames.
+MET Norway (Norwegen); KNMI (Niederlande); GeoNames; oder die WMO und die Wetterdienste, die über sie Daten teilen.
 
 > ⚠ **Kein Notfallwarnsystem.** Es zeigt öffentliche Daten, bestenfalls ein
 > paar Minuten verspätet. Für Warnungen, die Leben schützen, nutzen Sie die
@@ -115,6 +115,14 @@ Entitäten sind englisch):
 
 Jeder ist in wenigen Minuten beschafft: [Schritt für Schritt unten](#kostenlose-schlüssel-die-mehr-freischalten-schritt-für-schritt).
 
+### In den Optionen eingeschaltet, ohne Schlüssel
+
+| Was | Wo | Quelle |
+|---|---|---|
+| **Wetterstationen**: ein kleiner Punkt je Station, nach Temperatur gefärbt; ein Klick zeigt ihre letzte Meldung, in Ihren Einheiten | die ganze Welt, wo nationale Wetterdienste ihre Meldungen teilen | nationale Wetterdienste, über WMO WIS2 |
+
+Standardmäßig aus: [Wetterstationen weltweit](#wetterstationen-weltweit-wmo-wis2).
+
 ---
 
 ## Wo es funktioniert
@@ -124,6 +132,7 @@ Jeder ist in wenigen Minuten beschafft: [Schritt für Schritt unten](#kostenlose
 | **Die ganze Welt** | Hurrikane, Taifune und Zyklone; Erdbeben; Wetterradar, Blitze und Wolken; eine Vorhersage an jedem Ihrer Orte; Höhe und Meerestiefe an Ihren Orten | National Hurricane Center, Joint Typhoon Warning Center und NASA (USA); US Geological Survey; die Radarquellen der Kartenkarte; MET Norway; Mapzen Terrain Tiles; NOAA NCEI | nichts |
 | **Die ganze Welt** | Satelliten-Branderkennungen auf der Karte und Waldbrandwarnungen an Ihren Orten | NASA FIRMS (USA) | einen kostenlosen FIRMS-Map-Key |
 | **Die ganze Welt** außerhalb der USA | gemessener Wind und gemessene Temperatur an Ihren Orten, vom nächsten Flughafen; der Name des Meeres | GeoNames | einen kostenlosen GeoNames-Benutzernamen |
+| **Die ganze Welt** | Wetterstationen auf der Karte, jede mit ihrer letzten Meldung | nationale Wetterdienste, über WMO WIS2 | Einschalten in den Optionen |
 | **Asien**: Japan | schärferes Radar | Japan Meteorological Agency | nichts |
 | **Europa**: Deutschland | schärferes Radar | Deutscher Wetterdienst | nichts |
 | **Europa**: Finnland | schärferes Radar | Finnish Meteorological Institute | nichts |
@@ -262,8 +271,9 @@ Konfigurieren** (das Zahnrad). Jede Option in einfachen Worten:
 | **KNMI-API-Schlüssel** | schärferes Radar über den Niederlanden | leer |
 | **GeoNames-Benutzername** | Wetter außerhalb der USA, Meeresnamen | leer |
 | **MET Norway Frost Client-ID** | Stationen auf Svalbard und Jan Mayen; gemessenes Wetter in Norwegen | leer |
+| **Wetterstationen aus WMO WIS2 auf der Karte** | eine Kartenebene kleiner Punkte, einer je Wetterstation, deren letzte Meldung nationale Wetterdienste auf WMO WIS2 teilen; die Ebene ist in der Ebenenauswahl der Karte zunächst abgewählt | aus |
 
-Die Optionen liegen auf einzelnen Seiten, in der Reihenfolge der Tabelle: **Abfragen**, **Für Warnungen überwachte Orte**, **Brände und Rauch**, **Kartenebenen: Brandregionen und Erdbeben**, **Radar über den Niederlanden (KNMI-Schlüssel)**, **GeoNames-Benutzername** und **Norwegen und Svalbard (MET Norway Frost Client-ID)**. Jede Seite speichert nur ihre eigenen Optionen.
+Die Optionen liegen auf einzelnen Seiten, in der Reihenfolge der Tabelle: **Abfragen**, **Für Warnungen überwachte Orte**, **Brände und Rauch**, **Kartenebenen: Brandregionen und Erdbeben**, **Radar über den Niederlanden (KNMI-Schlüssel)**, **GeoNames-Benutzername**, **Norwegen und Svalbard (MET Norway Frost Client-ID)** und **Wetterstationen weltweit (WMO WIS2)**. Jede Seite speichert nur ihre eigenen Optionen.
 
 Jeder Schlüssel wird einmal bei der Eingabe geprüft, und Sie erfahren, wenn
 er nicht funktioniert. Lassen Sie ein Feld leer, um diesen Teil abzuschalten.
@@ -563,6 +573,34 @@ werden nicht verwendet; Werte, die bisher nur automatisch geprüft wurden (die
 neueste Stunde von MET meist), werden gezeigt, und das Popup sagt „Automatic
 check only“.
 
+### Wetterstationen weltweit (WMO WIS2)
+
+In den Optionen eingeschaltet (**Wetterstationen aus WMO WIS2 auf der Karte**),
+ohne Schlüssel. Ein kleiner Punkt für jede Wetterstation, jedes Schiff und jede
+Boje, deren letzte Meldung die nationalen Wetterdienste als WMO-Kerndaten auf
+WIS2, dem Informationssystem der WMO, teilen: über 8.000 Stationen in unserem
+ersten 90-Minuten-Test. Die Ebene ist zunächst abgewählt: wählen Sie sie in der
+Ebenenauswahl der Karte. Sie liegt unter allen anderen Punktebenen.
+**Sensor `Weather stations (WMO WIS2)`**.
+
+* **Farbe**: die Lufttemperatur, in sieben Stufen von unter -20 °C (-4 °F) bis
+  30 °C (86 °F) und darüber, beschriftet in Ihrer Einheit; grau, wo die Meldung
+  keine Temperatur hat.
+* **Ein Klick** zeigt Name und WIGOS-ID der Station, die Beobachtungszeit,
+  Temperatur mit Taupunkt und Luftfeuchte, Wind mit Böen, Luftdruck, Sicht und
+  Bewölkung, Niederschlag über die gemeldeten Zeiträume, Höchst- und
+  Tiefstwert, Schneehöhe, Meerestemperatur und Wellen, und welcher Wetterdienst
+  sie gesendet hat. Die Einheiten folgen dem Einheitensystem Ihres Home
+  Assistant.
+* **Welche Meldung**: die letzte der Station, bis zu 12 Stunden lang. Eine
+  Meldung ohne Messwert ersetzt nie eine mit Werten. Eine Station ohne
+  Messwert oder ohne Position bekommt keinen Punkt.
+* **Wo**: aus der Meldung; sonst aus der Benachrichtigung, die die WMO mit ihr
+  sendet; sonst aus dem Stationsregister der WMO, OSCAR/Surface, was das Popup
+  dann angibt.
+* Die Punkte werden alle 10 Minuten neu erstellt und bleiben über einen
+  Neustart erhalten.
+
 ### Waldbrände und Luftqualität (FIRMS- und AirNow-Schlüssel)
 
 Wählen Sie Regionen unter **Branderkennungen und Luftqualitätsstationen auf der
@@ -691,6 +729,7 @@ Was die nächste Wetterstation gemessen hat, für jeden überwachten Ort
 | `sensor.live_track_weather_fire_detections` | Branderkennungen (FIRMS-Schlüssel und eine Region) |
 | `sensor.live_track_weather_air_quality_sites` | Luftqualitätsstationen (AirNow-Schlüssel und eine Region) |
 | `sensor.live_track_weather_knmi_radar` | neuestes Radarbild des KNMI (KNMI-Schlüssel) |
+| `sensor.live_track_weather_wis2_stations` | Wetterstationspunkte auf der Karte (in den Optionen eingeschaltet) |
 | `geo_location.storm_…`, `quake_…`, `volcano_…`, `river_…`, `met_forecast_…`, `frost_…` | die Markierungen; sie kommen und gehen und haben keine eindeutige ID |
 | `binary_sensor.live_track_weather_alert_at_home` | Alert at Home (und einer pro überwachtem Ort) |
 | `weather.live_track_weather_forecast_at_home` | Forecast at Home (und eine pro überwachtem Ort) |
@@ -727,6 +766,13 @@ alle 10; Frost alle 10 Minuten (etwa 80 KB); GeoNames innerhalb der Hälfte
 seiner 10.000 kostenlosen Credits pro Tag; KNMI höchstens etwa 24 Anfragen pro
 Stunde und nur, solange eine Karte es zeigt. Nach einem Fehler wird jeder
 Dienst eine Weile in Ruhe gelassen, bevor er wieder gefragt wird.
+
+**Wetterstationen**, solange eingeschaltet: eine offen gehaltene Verbindung zu
+einem WMO Global Broker (dem von Météo-France; dem von CMA, INMET oder NOAA,
+wenn er nicht antwortet); die Meldungen, die eine Benachrichtigung nicht selbst
+enthält, vom Server des jeweiligen Wetterdienstes, insgesamt etwa 15 bis 30 MB
+pro Stunde; und einmal im Monat das Stationsregister der WMO, etwa 24 MB.
+Nichts über Sie oder Ihren Standort wird gesendet.
 
 ---
 
@@ -821,6 +867,12 @@ Sagen Sie es uns unter
   zugeschnitten und skaliert.
 * **GeoNames**: METAR-Berichte und Meeresnamen unter Creative Commons
   Attribution 4.0.
+* **WMO WIS2**: Stationsbeobachtungen der nationalen Wetterdienste, als
+  WMO-Kerndaten nach der WMO Unified Data Policy frei und uneingeschränkt
+  geteilt; Positionen aus dem Stationsregister OSCAR/Surface der WMO, wo eine
+  Meldung keine hat. Dekodiert mit pybufrkit (MIT) und den lokalen
+  BUFR-Tabellen des Deutschen Wetterdienstes aus ecCodes von ECMWF
+  (Apache-2.0).
 * **Höhe**: CDEM von Natural Resources Canada, Open Government Licence -
   Canada; Kartverket, Creative Commons Attribution 4.0; NOAA NCEI,
   US-Regierung. **Terrain Tiles**: Mapzen und die in der Joerd-Attribution von
@@ -865,7 +917,7 @@ Schneehöhe · Blizzard · Eissturm · Waldbrandkarte · Waldbrandwarnung ·
 Branderkennung · NASA FIRMS · VIIRS · Rauchwarnung · Luftqualität · AQI ·
 PM2.5 · AirNow · Wetterradar · Regenradar · Blitzkarte · MET Norway · yr ·
 Svalbard Wetter · Longyearbyen · Jan Mayen · Frost API · Seewetterbericht ·
-KNMI Radar · GeoNames · METAR · Wetterstation · Windböen-Sensor ·
+KNMI Radar · GeoNames · METAR · WMO WIS2 · SYNOP · BUFR · Wetterstation · Windböen-Sensor ·
 Temperatursensor · Vorhersage für einen Gerätetracker · Wohnmobil Wetter ·
 Boot Wetter · Höhensensor · Wassertiefe · geo_location · binary_sensor ·
 weather entity · Kartenkarte · Lovelace · HACS · Marketplace · Live Track ·

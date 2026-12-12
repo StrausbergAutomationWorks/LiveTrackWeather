@@ -6,7 +6,8 @@ notifications on WMO's Global Brokers. This module holds what does not talk to t
 * parse_notification(): a notification's centre, data (when the notice carries it inline), canonical link and
   Point; core data only, by its topic.
 * StationStore: one station per WIGOS id, else WMO index, else ship call sign, holding the reports of its latest
-  observation time; a report older than KEEP_S leaves, one more than FUTURE_S ahead is not taken. It is saved to and
+  observation time; a report older than KEEP_S leaves, one more than FUTURE_S ahead is not taken, and a report with
+  no observed value never replaces one with values (it is passed over; the held report still leaves by KEEP_S). It is saved to and
   read back from .storage (to_json, from_json), so a restart does not empty the map.
 * build(): the stations merged (wmo_stations.merge), placed (the report's position, else the notice's Point, else
   WMO's register), styled by air temperature (design B: 10 degC bands) and written as a D19 point file in the user's
@@ -202,7 +203,7 @@ class StationStore:
     reports of its latest observation time. Plain data, so a snapshot can be built in an executor."""
 
     def __init__(self) -> None:
-        self.groups: dict[str, dict[str, Any]] = {}    # key -> {"t": epoch, "recs": [report, ...]}
+        self.groups: dict[str, dict[str, Any]] = {}    # key -> {"t": epoch, "recs": [report, ...], "obs": bool}
         self.alias: dict[str, str] = {}                # "0-20000-0-NNNNN" -> WIGOS id
 
     def __len__(self) -> int:
@@ -210,11 +211,15 @@ class StationStore:
 
     def _put(self, key: str, t: float, rec: dict[str, Any]) -> bool:
         g = self.groups.get(key)
+        observed = has_observation(rec)
         if g is None or t > g["t"]:
-            self.groups[key] = {"t": t, "recs": [rec]}
+            if g is not None and g["obs"] and not observed:
+                return False                # an empty report never replaces one with values
+            self.groups[key] = {"t": t, "recs": [rec], "obs": observed}
             return True
         if t == g["t"] and len(g["recs"]) < RECORDS_PER_STATION:
             g["recs"] = g["recs"] + [rec]   # a new list: a snapshot taken before keeps its own
+            g["obs"] = g["obs"] or observed
             return True
         return False
 
@@ -276,7 +281,9 @@ class StationStore:
                 continue
             recs = [slim(r) for r in g.get("recs") or [] if isinstance(r, dict)]
             if recs and -FUTURE_S <= now - g["t"] <= KEEP_S:
-                store.groups[key] = {"t": float(g["t"]), "recs": recs[:RECORDS_PER_STATION]}
+                recs = recs[:RECORDS_PER_STATION]
+                store.groups[key] = {"t": float(g["t"]), "recs": recs,
+                                     "obs": any(has_observation(r) for r in recs)}
         alias = doc.get("alias")
         if isinstance(alias, dict):
             store.alias = {a: w for a, w in alias.items()
@@ -430,6 +437,12 @@ def columns(rec: dict[str, Any], system: str, position_source: str) -> dict[str,
     if text:
         v["source"] = text.lstrip("; ")
     return v
+
+
+def has_observation(rec: dict[str, Any]) -> bool:
+    """Whether a report holds a value one of the observation columns would show (the rule build() draws a dot by)."""
+    values = columns(rec, METRIC, "report")
+    return any(values.get(k) for k in OBSERVED_COLUMNS)
 
 
 def band(rec: dict[str, Any]) -> str:

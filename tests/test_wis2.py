@@ -268,6 +268,11 @@ class TestColumns(unittest.TestCase):
                          ("BUOY 1 (ship or buoy WDC6923)", "50 °F, waves 4.9 ft every 7 s",
                           "us-noaa-nws; position from the WIS2 notice"))
 
+    def test_no_negative_zero(self):
+        r = rep(wigos_id="0-1-0-A", air_temperature_k=273.15 - 0.04, dew_point_k=255.35)
+        self.assertEqual(wis2.columns(r, wis2.METRIC, "report")["temperature"], "0.0 °C, dew point -17.8 °C")
+        self.assertEqual(wis2.columns(r, wis2.US, "report")["temperature"], "32 °F, dew point 0 °F")
+
     def test_station_name_or_id_alone(self):
         self.assertEqual(wis2.columns(rep(wmo_block=35, wmo_station=42), wis2.METRIC, "report")["station"],
                          "0-20000-0-35042")

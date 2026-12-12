@@ -138,10 +138,15 @@ class Wis2Stations(DataUpdateCoordinator[dict[str, Any]]):
                                          timeout=aiohttp.ClientTimeout(total=FETCH_TIMEOUT)) as resp:
                 if resp.status != 200:
                     return resp.status, None, dict(resp.headers)
-                body = await resp.content.read(FETCH_MAX_BYTES + 1)
-                if len(body) > FETCH_MAX_BYTES:
-                    return 0, None, {}
-                return 200, body, dict(resp.headers)
+                # read whole, chunk by chunk (StreamReader.read(n) may hand back less than the body), and give up on a
+                # file past the cap
+                chunks, size = [], 0
+                async for chunk in resp.content.iter_chunked(65536):
+                    size += len(chunk)
+                    if size > FETCH_MAX_BYTES:
+                        return 0, None, {}
+                    chunks.append(chunk)
+                return 200, b"".join(chunks), dict(resp.headers)
         except (aiohttp.ClientError, TimeoutError, ValueError):
             return 0, None, {}
 

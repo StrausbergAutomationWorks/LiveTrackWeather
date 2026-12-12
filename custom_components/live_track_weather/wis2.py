@@ -316,7 +316,10 @@ def clean_name(name: Any) -> str | None:
 
 
 def _temp(k: float, system: str) -> str:
-    return "%.0f °F" % ((k - 273.15) * 9 / 5 + 32) if system == US else "%.1f °C" % (k - 273.15)
+    """Whole degF, or degC to one decimal; never "-0" (+ 0.0 turns -0.0 into 0.0)."""
+    if system == US:
+        return "%d °F" % round((k - 273.15) * 9 / 5 + 32)
+    return "%.1f °C" % (round(k - 273.15, 1) + 0.0)
 
 
 def _speed(ms: float, system: str) -> str:

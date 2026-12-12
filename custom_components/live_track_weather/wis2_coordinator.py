@@ -4,9 +4,10 @@ Only with the option `wis2_stations` on. Then: one MQTT connection to a WMO Glob
 over aiomqtt, TLS with Home Assistant's own client context), the linked files fetched by wis2_feed.HostPool with
 Home Assistant's HTTP session, decoded by wis2_feed.DecodeQueue in the executor, held in a wis2.StationStore. Every
 BUILD_S the point file is rebuilt in the executor, in the unit system Home Assistant uses at that moment, and served
-by firemap_coordinator.PointsView under the layer "wis2_stations"; the held stations are written to
-.storage/saw_wis2_stations.json with it, so a restart does not empty the map. WMO's register (OSCAR/Surface) is
-fetched by this install when its copy in .storage/saw_oscar_stations.json is missing or a month old; a failed fetch
+by firemap_coordinator.PointsView under the layer "wis2_stations". The held stations are written to
+.storage/saw_wis2_stations every SAVE_S (wis2.save_plan), by Home Assistant's final write at shutdown, and at
+once when the entry unloads, so a restart does not empty the map. WMO's register (OSCAR/Surface) is
+fetched by this install when its copy in .storage/saw_oscar_stations is missing or a month old; a failed fetch
 keeps the last good copy and is tried again the next day.
 
 Off: no connection, no download, no register fetch, and the publisher is unavailable (D19 rule 8).
@@ -81,6 +82,8 @@ class Wis2Stations(DataUpdateCoordinator[dict[str, Any]]):
         self.index: dict[str, Any] | None = None
         self._oscar_doc: Any = None
         self._oscar_failed_at = 0.0
+        self._save_due: float | None = None
+        self._loaded = False
         self._stations_store: Store[dict[str, Any]] = Store(hass, 1, wis2.STATIONS_STORE_KEY)
         self._oscar_store: Store[dict[str, Any]] = Store(hass, 1, wis2.OSCAR_STORE_KEY)
         self.counts: Counter = Counter()
@@ -95,6 +98,8 @@ class Wis2Stations(DataUpdateCoordinator[dict[str, Any]]):
         the first file at once (the held stations, after a restart)."""
         held = await self._stations_store.async_load()
         self.store = wis2.StationStore.from_json(held, time.time())
+        self._loaded = True
+        self.entry.async_on_unload(self._async_write_now)
         self._oscar_doc = await self._oscar_store.async_load()
         if isinstance(self._oscar_doc, dict) and isinstance(self._oscar_doc.get("index"), dict):
             self.index = self._oscar_doc["index"]
@@ -198,6 +203,12 @@ class Wis2Stations(DataUpdateCoordinator[dict[str, Any]]):
         await self._oscar_store.async_save(self._oscar_doc)
         _LOGGER.info("WMO's station register: %d stations", len(index["wigos"]))
 
+    async def _async_write_now(self) -> None:
+        """At unload (a reload, or the switch turned off): write the held stations at once, which also drops a
+        pending delayed write, so a later write of this instance cannot replace what the next one wrote."""
+        if self._loaded:
+            await self._stations_store.async_save(self.store.to_json())
+
     # ------------------------------------------------------------------ the point file
 
     def _system(self) -> str:
@@ -216,9 +227,11 @@ class Wis2Stations(DataUpdateCoordinator[dict[str, Any]]):
         files[wis2.LAYER] = (digest, gz)
         if prev and prev[0] != digest:
             files[f"{wis2.LAYER}:prev"] = prev
-        # The document is built here, in the event loop, where the store changes; Store encodes it in the executor.
+        # The document is built here, in the event loop, where the store changes (Store encodes it in the loop too:
+        # serialize_in_event_loop defaults to True). Written at the planned time, or by the final write at shutdown.
         doc = self.store.to_json()
-        self._stations_store.async_delay_save(lambda: doc, 0)
+        delay, self._save_due = wis2.save_plan(self.hass.loop.time(), self._save_due)
+        self._stations_store.async_delay_save(lambda: doc, delay)
         return {"count": len(points), "url": f"{MAP_POINTS_PATH}/{wis2.LAYER}/{digest}",
                 "styles": wis2.styles(system), "placed": placed,
                 "updated": datetime.now(timezone.utc).isoformat(timespec="seconds")}

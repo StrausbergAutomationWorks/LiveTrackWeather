@@ -51,6 +51,7 @@ GTS_SKIP = (("I", "S", "X", "X"), "EUSR")
 KEEP_S = 12 * 3600          # a report older than this leaves the map
 FUTURE_S = 15 * 60          # a report dated further ahead than this is not taken
 BUILD_S = 600               # the point file is rebuilt this often
+SAVE_S = 3600               # the held stations are written to .storage this often, and at shutdown
 LINK_MAX_AGE_S = 1800       # a link not fetched within this long is dropped
 BLOCK_DEFAULT_S = 600       # a host answering 429 or 503 without Retry-After is left alone this long
 BACKOFF_MIN_S = 5           # reconnecting: 5 s, doubling ...
@@ -498,6 +499,19 @@ def build(reports: list[dict[str, Any]], index: dict[str, Any] | None,
 
 
 # ---------------------------------------------------------------------------------------------- WMO's register
+
+def save_plan(now: float, due: float | None) -> tuple[float, float]:
+    """(delay, due): when the held stations are next written, on the event loop's clock. The first write is
+    planned SAVE_S less half a build after the start (the file just read counts as fresh), so it falls between
+    two builds; a passed time moves on by whole SAVE_S, keeping that phase. The same `due` comes back at every
+    build until it has passed: Home Assistant's Store, asked again with a later time, pushes a pending delayed
+    write back to it, so a delay of SAVE_S given at every build would never write."""
+    if due is None:
+        due = now + SAVE_S - BUILD_S / 2
+    while due <= now:
+        due += SAVE_S
+    return due - now, due
+
 
 def oscar_due(doc: Any, now: float) -> bool:
     """Whether the held register is missing, malformed or older than OSCAR_REFRESH_S."""

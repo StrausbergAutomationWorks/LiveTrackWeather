@@ -373,6 +373,33 @@ class TestBuild(unittest.TestCase):
         self.assertEqual((points, counts["not_placed"]), ([], 33))   # no register, no position: no dots
 
 
+class TestSavePlan(unittest.TestCase):
+    def test_first_write_falls_between_builds(self):
+        self.assertEqual(wis2.save_plan(1000.0, None), (3300.0, 4300.0))
+
+    def test_the_same_time_comes_back_until_it_passes(self):
+        due = 4300.0
+        for now in (1600.0, 2200.0, 3700.0, 4299.0):
+            self.assertEqual(wis2.save_plan(now, due), (due - now, due))
+
+    def test_a_passed_time_moves_on_by_whole_hours(self):
+        self.assertEqual(wis2.save_plan(4300.0, 4300.0), (3600.0, 7900.0))
+        self.assertEqual(wis2.save_plan(4600.0, 4300.0), (3300.0, 7900.0))
+        self.assertEqual(wis2.save_plan(12000.0, 4300.0), (3100.0, 15100.0))   # a stalled loop: no backlog
+
+    def test_one_write_an_hour_with_builds_every_ten_minutes(self):
+        due, writes = None, []
+        for k in range(0, 24 * 6 + 1):
+            now = 1000.0 + k * wis2.BUILD_S + (k % 3)       # builds drift a little
+            if due is not None and due <= now:
+                writes.append(due)
+            delay, due = wis2.save_plan(now, due)
+            self.assertGreater(delay, 0)
+            self.assertGreaterEqual(min(abs(due - (1000.0 + j * wis2.BUILD_S)) for j in range(200)), 250)
+        self.assertEqual(len(writes), 24)
+        self.assertEqual({round(b - a) for a, b in zip(writes, writes[1:])}, {3600})
+
+
 class TestOscar(unittest.TestCase):
     def test_due(self):
         self.assertTrue(wis2.oscar_due(None, NOW))

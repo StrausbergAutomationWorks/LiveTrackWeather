@@ -63,6 +63,15 @@ Marketplace-imi `StrausbergAutomationWorks/LiveTrackWeather` ilannguguk,
 Tamakkiisumik ilitsersuut: [qallunaatut](README.da.md#installation-trin-for-trin)
 imaluunniit [tuluttut](README.md#install-it-step-by-step).
 
+## Andre Live Track-moduler · Other Live Track modules
+
+* [Live Track Aircraft](https://github.com/StrausbergAutomationWorks/LiveTrackAircraft)
+* [Live Track Ships](https://github.com/StrausbergAutomationWorks/LiveTrackShips)
+* [Live Track Commuter Rail](https://github.com/StrausbergAutomationWorks/LiveTrackCommuterRail)
+* [Live Track Intercity Rail](https://github.com/StrausbergAutomationWorks/LiveTrackIntercityRail)
+* [Live Track SALT](https://github.com/StrausbergAutomationWorks/LiveTrackSALT)
+* [Live Track Internet](https://github.com/StrausbergAutomationWorks/LiveTrackInternet)
+
 ## Forslag og hjælp · Suggestions and help
 
 **Qujanaq!** Kalaallisut, qallunaatut imaluunniit tuluttut allagit.

@@ -11,6 +11,14 @@ phones and your camper for danger. Storms, earthquakes, radar and forecasts
 cover the whole world; the United States, Norway and Svalbard are covered in
 the most detail ([where it works](#where-it-works)).
 
+![Weather alerts, weather radar and river flood markers over the southeastern United States on a Home Assistant map](docs/live-track-weather.png)
+
+*Weather alerts, radar and rivers in flood over the southeastern United States.
+Map © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
+Alerts: National Weather Service. Outlook: NOAA Storm Prediction Center.
+Rivers: NOAA National Water Prediction Service.
+Radar: [RainViewer](https://www.rainviewer.com/).*
+
 > **Live Track Weather is one module of Live Track**, a family of Home
 > Assistant integrations that draw everything that moves, and the weather it
 > moves through, on one shared map: aircraft, ships, trains, and now weather.

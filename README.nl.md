@@ -12,6 +12,15 @@ gevaar. Stormen, aardbevingen, radar en verwachtingen gelden voor de hele
 wereld; de VS, Noorwegen en Spitsbergen zijn het meest gedetailleerd gedekt
 ([waar het werkt](#waar-het-werkt)).
 
+![Weerwaarschuwingen, radar en rivieren met hoogwater in het zuidoosten van de Verenigde Staten](docs/live-track-weather.png)
+
+*Weerwaarschuwingen, radar en rivieren met hoogwater in het zuidoosten van de
+Verenigde Staten. Kaart ©
+[OpenStreetMap-bijdragers](https://www.openstreetmap.org/copyright).
+Waarschuwingen: National Weather Service. Onweersverwachting: NOAA Storm
+Prediction Center. Rivieren: NOAA National Water Prediction Service. Radar:
+[RainViewer](https://www.rainviewer.com/).*
+
 > **Live Track Weather is één module van Live Track**, een familie van Home
 > Assistant-integraties die alles wat beweegt, en het weer waar het doorheen
 > beweegt, op één gedeelde kaart tekenen: vliegtuigen, schepen, treinen, en nu

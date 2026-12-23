@@ -9,6 +9,10 @@ Home Assistant 地图上，并为你的家、家人的手机和你的房车监�
 雷达和天气预报覆盖全世界；美国、挪威和斯瓦尔巴的覆盖最为详细
 （[适用地区](#适用地区)）。
 
+![美国东南部的天气警报、雷达和洪水河流](docs/live-track-weather.png)
+
+*美国东南部的天气警报、雷达和洪水河流。地图 © [OpenStreetMap 贡献者](https://www.openstreetmap.org/copyright)。警报：National Weather Service。强对流展望：NOAA Storm Prediction Center。河流：NOAA National Water Prediction Service。雷达：[RainViewer](https://www.rainviewer.com/)。*
+
 > **Live Track Weather 是 Live Track 的一个模块**。Live Track 是一组 Home
 > Assistant 集成，把所有移动的东西以及它们穿越的天气画在同一张共享地图上：
 > 飞机、船舶、火车，现在还有天气。可以单独安装，也可以和其他模块一起安装

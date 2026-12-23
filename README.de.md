@@ -12,6 +12,14 @@ Gefahren. Stürme, Erdbeben, Radar und Vorhersagen gibt es für die ganze Welt;
 am ausführlichsten sind die USA, Norwegen und Svalbard abgedeckt
 ([wo es funktioniert](#wo-es-funktioniert)).
 
+![Wetterwarnungen, Radar und Flüsse mit Hochwasser im Südosten der USA](docs/live-track-weather.png)
+
+*Wetterwarnungen, Radar und Flüsse mit Hochwasser im Südosten der USA. Karte ©
+[OpenStreetMap-Mitwirkende](https://www.openstreetmap.org/copyright). Warnungen:
+National Weather Service. Unwetterausblick: NOAA Storm Prediction Center.
+Flüsse: NOAA National Water Prediction Service. Radar:
+[RainViewer](https://www.rainviewer.com/).*
+
 > **Live Track Weather ist ein Modul von Live Track**, einer Familie von
 > Home-Assistant-Integrationen, die alles, was sich bewegt, und das Wetter,
 > durch das es sich bewegt, auf einer gemeinsamen Karte zeigen: Flugzeuge,

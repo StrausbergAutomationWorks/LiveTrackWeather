@@ -11,6 +11,14 @@ din families telefoner og din autocamper. Storme, jordskælv, radar og
 vejrudsigter dækker hele verden; USA, Norge og Svalbard er dækket mest
 detaljeret ([hvor den virker](#hvor-den-virker)).
 
+![Vejrvarsler, radar og floder med oversvømmelse i det sydøstlige USA](docs/live-track-weather.png)
+
+*Vejrvarsler, radar og floder med oversvømmelse i det sydøstlige USA. Kort ©
+[OpenStreetMaps bidragydere](https://www.openstreetmap.org/copyright). Varsler:
+National Weather Service. Uvejrsprognose: NOAA Storm Prediction Center. Floder:
+NOAA National Water Prediction Service. Radar:
+[RainViewer](https://www.rainviewer.com/).*
+
 > **Live Track Weather er ét modul i Live Track**, en familie af Home
 > Assistant-integrationer, der tegner alt, hvad der bevæger sig, og det vejr,
 > det bevæger sig igennem, på ét fælles kort: fly, skibe, tog og nu vejret.

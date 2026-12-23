@@ -13,6 +13,14 @@ tempêtes, les séismes, le radar et les prévisions couvrent le monde entier ;
 les États-Unis, la Norvège et le Svalbard sont couverts avec le plus de détail
 ([où il fonctionne](#où-il-fonctionne)).
 
+![Alertes météo, radar et rivières en crue dans le sud-est des États-Unis](docs/live-track-weather.png)
+
+*Alertes météo, radar et rivières en crue dans le sud-est des États-Unis. Carte
+© [les contributeurs d'OpenStreetMap](https://www.openstreetmap.org/copyright).
+Alertes : National Weather Service. Prévision des orages : NOAA Storm Prediction
+Center. Rivières : NOAA National Water Prediction Service. Radar :
+[RainViewer](https://www.rainviewer.com/).*
+
 > **Live Track Weather est un module de Live Track**, une famille
 > d'intégrations Home Assistant qui dessinent tout ce qui bouge, et la météo
 > que cela traverse, sur une carte partagée : avions, navires, trains, et

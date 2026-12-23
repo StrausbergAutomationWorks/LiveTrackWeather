@@ -12,6 +12,15 @@ tu casa, los teléfonos de tu familia y tu autocaravana. Las tormentas, los
 terremotos, el radar y las previsiones cubren todo el mundo; EE. UU., Noruega
 y Svalbard son los que tienen más detalle ([dónde funciona](#dónde-funciona)).
 
+![Avisos meteorológicos, radar y ríos crecidos en el sureste de Estados Unidos](docs/live-track-weather.png)
+
+*Avisos meteorológicos, radar y ríos crecidos en el sureste de Estados Unidos.
+Mapa © [colaboradores de
+OpenStreetMap](https://www.openstreetmap.org/copyright). Avisos: National
+Weather Service. Previsión de tormentas: NOAA Storm Prediction Center. Ríos:
+NOAA National Water Prediction Service. Radar:
+[RainViewer](https://www.rainviewer.com/).*
+
 > **Live Track Weather es un módulo de Live Track**, una familia de
 > integraciones de Home Assistant que dibujan todo lo que se mueve, y el tiempo
 > que atraviesa, en un mapa compartido: aviones, barcos, trenes y ahora el

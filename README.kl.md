@@ -17,6 +17,14 @@ takutinneqarput. Live Track Weather Home Assistant-imut ilassutaavoq:
 angerlarsimaffippit, ilaquttavit oqarasuaataasa angallatillu sumiiffii
 ulorianartunut nakkutigai.
 
+![Vejrvarsler, radar og floder i det sydøstlige USA · Weather alerts, radar and rivers in the southeastern United States](docs/live-track-weather.png)
+
+*Vejrvarsler, radar og floder i det sydøstlige USA · Weather alerts, radar and
+rivers in the southeastern United States. Kort / Map ©
+[OpenStreetMap](https://www.openstreetmap.org/copyright). Data: National Weather
+Service; NOAA Storm Prediction Center; NOAA National Water Prediction Service.
+Radar: [RainViewer](https://www.rainviewer.com/).*
+
 **Killiffik: 0.1.12, saqqummiussaq.**
 
 > ⛔ **Ikke tilgængelig i Rusland og Belarus.** Opsætningen afvises, når landet

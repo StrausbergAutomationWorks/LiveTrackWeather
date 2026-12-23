@@ -12,6 +12,14 @@ famiglia e il tuo camper. Tempeste, terremoti, radar e previsioni coprono
 tutto il mondo; Stati Uniti, Norvegia e Svalbard sono coperti con più
 dettaglio ([dove funziona](#dove-funziona)).
 
+![Allerte meteo, radar e fiumi in piena nel sud-est degli Stati Uniti](docs/live-track-weather.png)
+
+*Allerte meteo, radar e fiumi in piena nel sud-est degli Stati Uniti. Mappa ©
+[collaboratori di OpenStreetMap](https://www.openstreetmap.org/copyright).
+Allerte: National Weather Service. Previsione dei temporali: NOAA Storm
+Prediction Center. Fiumi: NOAA National Water Prediction Service. Radar:
+[RainViewer](https://www.rainviewer.com/).*
+
 > **Live Track Weather è un modulo di Live Track**, una famiglia di
 > integrazioni di Home Assistant che disegnano tutto ciò che si muove, e il
 > tempo che attraversa, su una mappa condivisa: aerei, navi, treni, e ora il

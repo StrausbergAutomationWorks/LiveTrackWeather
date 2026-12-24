@@ -32,7 +32,7 @@ Prediction Center. Fiumi: NOAA National Water Prediction Service. Radar:
 > meteo e pericoli. Manca il tuo? [Suggeriscilo](#aiutaci-a-farlo-crescere),
 > o aggiungilo tu: ti aiuteremo a farlo.
 
-**Stato: 0.1.12, pubblicato.** Nel catalogo del Marketplace ([installalo più
+**Stato: 0.1.13, pubblicato.** Nel catalogo del Marketplace ([installalo più
 sotto](#installazione-passo-dopo-passo)).
 
 Opera originale di StrausbergAutomationWorks. Non affiliato a, né approvato

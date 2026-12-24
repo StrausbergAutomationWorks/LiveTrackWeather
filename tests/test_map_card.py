@@ -24,7 +24,7 @@ CARD = os.path.join(FRONTEND, "live-track-map-card.js")
 # LiveTrackCore reference/shared_map_card.py at 76ca971, SHA-256 of its LF text (bin\lt_reference_drift.py)
 REFERENCE_SHA12 = "15251d6fcc54"
 # LiveTrackMapCard release v0.1.8 (tools/vendor_card.py checks the asset's .sha256)
-RELEASE_SHA12, RELEASE_VERSION, RELEASE_SIZE = "6441c3d9e85e", "0.1.17+b2fef30", 1358574
+RELEASE_SHA12, RELEASE_VERSION, RELEASE_SIZE = "e65992de4165", "0.1.23+e1ca974", 1452013
 
 
 def _tree():

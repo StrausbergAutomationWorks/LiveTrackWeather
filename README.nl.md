@@ -33,7 +33,7 @@ Prediction Center. Rivieren: NOAA National Water Prediction Service. Radar:
 > gevaren toe. Ontbreekt de jouwe? [Stel het voor](#help-het-groeien), of voeg
 > het zelf toe: we helpen je daarbij.
 
-**Status: 0.1.12, uitgebracht.** In de catalogus van de Marketplace ([installeer
+**Status: 0.1.13, uitgebracht.** In de catalogus van de Marketplace ([installeer
 het hieronder](#installeren-stap-voor-stap)).
 
 Eigen werk van StrausbergAutomationWorks. Niet verbonden met, of

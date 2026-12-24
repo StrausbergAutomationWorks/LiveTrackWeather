@@ -25,7 +25,7 @@ rivers in the southeastern United States. Kort / Map ©
 Service; NOAA Storm Prediction Center; NOAA National Water Prediction Service.
 Radar: [RainViewer](https://www.rainviewer.com/).*
 
-**Killiffik: 0.1.12, saqqummiussaq.**
+**Killiffik: 0.1.13, saqqummiussaq.**
 
 > ⛔ **Ikke tilgængelig i Rusland og Belarus.** Opsætningen afvises, når landet
 > i Home Assistant er Rusland eller Belarus, eller hjemmet ligger der. Et hjem

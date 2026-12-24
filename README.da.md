@@ -31,7 +31,7 @@ NOAA National Water Prediction Service. Radar:
 > [Foreslå det](#hjælp-den-med-at-vokse), eller tilføj det selv: vi hjælper
 > dig med det.
 
-**Status: 0.1.12, udgivet.** I Marketplaces katalog ([installer den
+**Status: 0.1.13, udgivet.** I Marketplaces katalog ([installer den
 nedenfor](#installation-trin-for-trin)).
 
 Eget værk af StrausbergAutomationWorks. Ikke tilknyttet eller godkendt af

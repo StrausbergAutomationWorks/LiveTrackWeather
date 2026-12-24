@@ -33,7 +33,7 @@ NOAA National Water Prediction Service. Radar:
 > meteorológicos y peligros. ¿Falta el tuyo? [Sugiérelo](#ayúdanos-a-hacerlo-crecer),
 > o añádelo tú mismo: te ayudaremos a hacerlo.
 
-**Estado: 0.1.12, publicado.** En el catálogo del Marketplace ([instálalo más
+**Estado: 0.1.13, publicado.** En el catálogo del Marketplace ([instálalo más
 abajo](#instalación-paso-a-paso)).
 
 Obra original de StrausbergAutomationWorks. Sin relación con, ni respaldo de,

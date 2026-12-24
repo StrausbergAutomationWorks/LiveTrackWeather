@@ -32,7 +32,7 @@ Flüsse: NOAA National Water Prediction Service. Radar:
 > Gefahren hinzu. Fehlt Ihres? [Schlagen Sie es vor](#helfen-sie-mit-es-zu-erweitern),
 > oder fügen Sie es selbst hinzu: Wir helfen Ihnen dabei.
 
-**Status: 0.1.12, veröffentlicht.** Im Katalog des Marketplace ([Installation
+**Status: 0.1.13, veröffentlicht.** Im Katalog des Marketplace ([Installation
 unten](#installation-schritt-für-schritt)).
 
 Eigenes Werk von StrausbergAutomationWorks. Nicht verbunden mit oder

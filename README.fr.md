@@ -34,7 +34,7 @@ Center. Rivières : NOAA National Water Prediction Service. Radar :
 > [Proposez-le](#aidez-le-à-grandir), ou ajoutez-le vous-même : nous vous
 > aiderons à le faire.
 
-**État : 0.1.12, publié.** Dans le catalogue du Marketplace ([l'installer
+**État : 0.1.13, publié.** Dans le catalogue du Marketplace ([l'installer
 ci-dessous](#installation-pas-à-pas)).
 
 Œuvre originale de StrausbergAutomationWorks. Sans lien avec, ni approbation
